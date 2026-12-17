@@ -1,4 +1,4 @@
-{# MoM 시리즈 배너: 세 사이트(mom-handbook·csr-handbook·dfi-handbook)가 같은 파일을 쓴다. 자기 사이트 배너는 자동으로 빠진다. #}
+{# MoM 시리즈 배너: 다섯 사이트(mom·csr·dfi·bsa·cir-handbook)가 같은 파일을 쓴다. 자기 사이트 배너는 자동으로 빠진다. #}
 {% set su = config.site_url or '' %}
 <nav class="mom-series" aria-label="MoM 시리즈">
   <p class="ms-h">MoM 시리즈</p>
@@ -93,6 +93,47 @@
         <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#5d7a92" font-family="var(--mom-sans)">MoM · DIGITAL FORENSICS</text>
         <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">디지털포렌식</text>
         <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">수사 핸드북</text>
+      </g>
+    </svg>
+  </a>
+  {% endif %}
+  {% if 'bsa-handbook' not in su %}
+  <a class="ms-card" href="https://ekfxhr.github.io/bsa-handbook/">
+    <svg viewBox="0 0 240 132" role="img" aria-label="범죄분석·수사심리 핸드북">
+      <defs>
+        <linearGradient id="msg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f1"/><stop offset="1" stop-color="#d3e3dc"/></linearGradient>
+        <clipPath id="msc3"><rect width="240" height="132" rx="4"/></clipPath>
+      </defs>
+      <g clip-path="url(#msc3)">
+        <rect width="240" height="132" fill="url(#msg3)"/>
+        <g fill="none" stroke="#2f7d6d" stroke-width="1.4" opacity=".7">
+          <circle cx="196" cy="66" r="14"/><circle cx="196" cy="66" r="30" opacity=".6"/><circle cx="196" cy="66" r="46" opacity=".35"/>
+        </g>
+        <g fill="#1b1b1f"><circle cx="176" cy="40" r="3"/><circle cx="214" cy="52" r="3"/><circle cx="188" cy="98" r="3"/><circle cx="222" cy="88" r="3"/></g>
+        <path d="M176 40L214 52L222 88L188 98Z" fill="none" stroke="#1b1b1f" stroke-width=".8" stroke-dasharray="3 3"/>
+        <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#2f6b5e" font-family="var(--mom-sans)">MoM · BEHAVIORAL</text>
+        <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">범죄분석·</text>
+        <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">수사심리 핸드북</text>
+      </g>
+    </svg>
+  </a>
+  {% endif %}
+  {% if 'cir-handbook' not in su %}
+  <a class="ms-card" href="https://ekfxhr.github.io/cir-handbook/">
+    <svg viewBox="0 0 240 132" role="img" aria-label="교통사고 조사·재구성 핸드북">
+      <defs>
+        <linearGradient id="msg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6efe8"/><stop offset="1" stop-color="#e7d6c5"/></linearGradient>
+        <clipPath id="msc4"><rect width="240" height="132" rx="4"/></clipPath>
+      </defs>
+      <g clip-path="url(#msc4)">
+        <rect width="240" height="132" fill="url(#msg4)"/>
+        <path d="M150 132L210 0H236L176 132Z" fill="#4a4e53"/>
+        <path d="M193 132L223 0" stroke="#e0b52e" stroke-width="2" stroke-dasharray="8 6"/>
+        <path d="M166 104q18-30 40-42" fill="none" stroke="#1b1b1f" stroke-width="3" stroke-linecap="round"/>
+        <rect x="198" y="48" width="22" height="12" rx="3" transform="rotate(-28 209 54)" fill="#2d6cb0"/>
+        <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#8a5a2b" font-family="var(--mom-sans)">MoM · CRASH</text>
+        <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">교통사고 조사·</text>
+        <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">재구성 핸드북</text>
       </g>
     </svg>
   </a>
