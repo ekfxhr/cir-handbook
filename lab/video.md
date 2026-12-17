@@ -1,6 +1,6 @@
 ---
 title: "영상 속도 분석"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 영상 속도 분석

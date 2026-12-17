@@ -1,6 +1,6 @@
 ---
 title: "사건 생성기·문제 은행"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 사건 생성기·문제 은행

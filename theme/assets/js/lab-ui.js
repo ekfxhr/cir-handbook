@@ -219,8 +219,8 @@
         var g = LD.side(ctx, Wd, Hd, {});
         V.poles.forEach(function (px, i) { LD.pole(ctx, sx(px), Hd * 0.08, g.curb, i ? 'B' : 'A'); });
         if (ped) { var tc = ped.tImp - (ped.yCurb - ped.yImp) / ped.vp, ty = ped.y0 - Math.max(0, t - tc + (ped.y0 - ped.yCurb) / ped.vp) * ped.vp; ty = Math.max(ped.yImp, Math.min(ped.y0, ty));
-          var py = g.curb + (ped.yCurb - ty) * (g.base - g.curb) / (ped.yCurb - ped.yImp + 1.2); LD.person(ctx, sx(ped.x), py, Hd * 0.09); }
-        LD.sideCar(ctx, sx(carX), g.base + Hd * 0.03, V.carLen * S, V.carLen > 6 ? ['#e6e2d6', '#8d8a80'] : ['#9fb4c8', '#3f566c']);
+          var py = g.curb + (ped.yCurb - ty) * (g.base - g.curb) / (ped.yCurb - ped.yImp + 1.2); LD.person(ctx, sx(ped.x), py, Hd * 0.12); }
+        LD.sideCar(ctx, sx(carX), g.base + Hd * 0.03, Math.max(V.carLen * S, Wd * 0.13), V.carLen > 6 ? ['#e6e2d6', '#8d8a80'] : ['#9fb4c8', '#3f566c']);
         ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.fillRect(8, 8, 172, 24); ctx.fillStyle = '#fff'; ctx.font = '600 13px ui-monospace, Menlo, Consolas, monospace'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
         var ts = (c.type === 'PED' ? 19 * 3600 + 20 * 60 : 22 * 3600 + 40 * 60) + 7 + t, hh = Math.floor(ts / 3600), mm = Math.floor(ts % 3600 / 60), ss = (ts % 60);
         ctx.fillText(String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0') + ':' + ss.toFixed(2).padStart(5, '0'), 16, 20);

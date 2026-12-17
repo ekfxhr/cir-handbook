@@ -1,6 +1,6 @@
 ---
 title: "견인 시험"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 견인 시험

@@ -1,6 +1,6 @@
 ---
 title: "충돌 시뮬레이터"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 충돌 시뮬레이터

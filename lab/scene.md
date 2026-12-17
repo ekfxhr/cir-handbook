@@ -1,6 +1,6 @@
 ---
 title: "현장 측정"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 현장 측정

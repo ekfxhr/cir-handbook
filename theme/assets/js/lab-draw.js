@@ -60,7 +60,7 @@
     var g = ctx.createLinearGradient(x - 4, 0, x + 4, 0); g.addColorStop(0, '#6d747a'); g.addColorStop(0.5, '#b7bec4'); g.addColorStop(1, '#6d747a');
     ctx.fillStyle = g; ctx.fillRect(x - 4, top, 8, bottom - top); ctx.fillStyle = '#9aa1a7'; ctx.fillRect(x - 16, top + 6, 32, 3);
     var gl = ctx.createRadialGradient(x, top + 4, 2, x, top + 4, 60); gl.addColorStop(0, 'rgba(255,226,160,.55)'); gl.addColorStop(1, 'rgba(255,226,160,0)'); ctx.fillStyle = gl; ctx.fillRect(x - 60, top - 56, 120, 120);
-    ctx.fillStyle = '#e8eef5'; ctx.font = '700 13px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(label, x, top - 8);
+    ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.fillRect(x - 11, bottom - 34, 22, 20); ctx.fillStyle = '#ffe08a'; ctx.font = '700 13px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, x, bottom - 24); ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
   }
   function sideCar(ctx, xf, y, L, col) {
     var x = xf - L, hgt = L * 0.3;

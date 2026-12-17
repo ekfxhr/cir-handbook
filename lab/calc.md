@@ -1,6 +1,6 @@
 ---
 title: "재구성 계산기"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # 재구성 계산기

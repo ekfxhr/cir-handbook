@@ -1,6 +1,6 @@
 ---
 title: "EDR 판독"
-hide: ["toc"]
+hide: ["navigation", "toc"]
 ---
 
 # EDR 판독

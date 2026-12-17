@@ -44,7 +44,7 @@
       gate.className = 'lab-gate ' + (miss.length ? 'no' : 'ok');
     }
     var Wc, Hc, ctx, anim = null, n = 0;
-    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(520, Wc * 0.68)); ctx = U.hidpi(cv, Wc, Hc); }
+    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(600, Wc * 0.62)); ctx = U.hidpi(cv, Wc, Hc); }
     function simulate() {
       var d = Math.PI / 180, v1 = L.ms(val('v1')), v2 = L.ms(val('v2'));
       var V1 = [v1 * Math.cos(val('a1') * d), v1 * Math.sin(val('a1') * d)], V2 = [v2 * Math.cos(val('a2') * d), v2 * Math.sin(val('a2') * d)];
@@ -64,7 +64,7 @@
     // 입체 보기: 노면을 비스듬히 눕히고(아핀 변환), 차체는 층을 쌓아 높이를 낸다
     function plane(lift, flat) {
       ctx.setTransform(DPR, 0, 0, DPR, 0, 0); if (flat || !view3d) return;
-      ctx.translate(0, -lift); ctx.translate(Wc / 2, Hc * 0.56); ctx.scale(1, 0.56); ctx.rotate(-0.5); ctx.translate(-Wc / 2, -Hc / 2);
+      ctx.translate(0, -lift); ctx.translate(Wc / 2, Hc * 0.6); ctx.scale(1, 0.56); ctx.rotate(-0.5); ctx.translate(-Wc / 2, -Hc / 2);
     }
     function scene(X, Y, sc) {
       plane(0, true);
@@ -76,6 +76,7 @@
       ctx.strokeStyle = '#e0b52e'; ctx.lineWidth = 2; [[[-400, cy], [cx - 4, cy]], [[cx + 4, cy], [400, cy]], [[cx, -400], [cx, cy - 4]], [[cx, cy + 4], [cx, 400]]].forEach(function (p) { ctx.beginPath(); ctx.moveTo(X(p[0][0]), Y(p[0][1])); ctx.lineTo(X(p[1][0]), Y(p[1][1])); ctx.stroke(); });
       ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 2; [[cy - 3.5], [cy + 3.5]].forEach(function (y) { ctx.beginPath(); ctx.moveTo(X(-400), Y(y[0])); ctx.lineTo(X(cx - 3.5), Y(y[0])); ctx.moveTo(X(cx + 3.5), Y(y[0])); ctx.lineTo(X(400), Y(y[0])); ctx.stroke(); });
       [cx - 3.5, cx + 3.5].forEach(function (x) { ctx.beginPath(); ctx.moveTo(X(x), Y(-400)); ctx.lineTo(X(x), Y(cy - 3.5)); ctx.moveTo(X(x), Y(cy + 3.5)); ctx.lineTo(X(x), Y(400)); ctx.stroke(); });
+      if (view3d) { plane(0, true); var fg = ctx.createLinearGradient(0, 0, 0, Hc * 0.42); fg.addColorStop(0, 'rgba(178,198,218,1)'); fg.addColorStop(0.35, 'rgba(205,218,228,.85)'); fg.addColorStop(1, 'rgba(225,232,238,0)'); ctx.fillStyle = fg; ctx.fillRect(0, 0, Wc, Hc * 0.42); plane(0); }
       // 횡단보도 줄무늬
       ctx.fillStyle = 'rgba(255,255,255,.8)'; for (var k = -3; k <= 3; k += 1) { ctx.fillRect(X(cx - 6), Y(cy + k + 0.25), sc * 1.6, sc * 0.5); ctx.fillRect(X(cx + 4.4), Y(cy + k + 0.25), sc * 1.6, sc * 0.5); }
     }
@@ -83,7 +84,7 @@
       var LD = W.LabDraw, col = st === 'b' ? ['#7a3b18', '#9c4f24'] : ['#183a5e', '#24527f'];
       if (!view3d) { LD.car(ctx, x, y, hd, Lp, Wp, st, label); return; }
       plane(0); LD.shadow(ctx, x, y, hd, Lp, Wp);
-      var Hpx = Math.max(10, Lp * 0.28), n = 7;
+      var Hpx = Math.max(10, Lp * 0.33), n = 9;
       for (var i = 0; i < n; i++) { plane(Hpx * i / n); LD.carBase(ctx, x, y, hd, Lp, Wp, i < n / 2 ? col[0] : col[1]); }
       plane(Hpx); LD.car(ctx, x, y, hd, Lp, Wp, st, label);
     }
@@ -98,9 +99,14 @@
     function animate(V1, V2, out, tgt, still) {
       if (anim) cancelAnimationFrame(anim); last = [V1, V2, out, tgt];
       var pre = 1.2, T = Math.max(out[0].t, out[1].t), t0 = performance.now();
-      var pts = [[-V1[0] * pre, -V1[1] * pre], [-V2[0] * pre, -V2[1] * pre], out[0].rest, out[1].rest, tgt[0], tgt[1], [0, 0]];
-      var x0 = Math.min.apply(0, pts.map(function (p) { return p[0]; })) - 6, x1 = Math.max.apply(0, pts.map(function (p) { return p[0]; })) + 6, y0 = Math.min.apply(0, pts.map(function (p) { return p[1]; })) - 6, y1 = Math.max.apply(0, pts.map(function (p) { return p[1]; })) + 6;
-      var sc = Math.min(Wc / (x1 - x0), Hc / (y1 - y0)), ox = Wc / 2 - sc * (x0 + x1) / 2, oy = Hc / 2 + sc * (y0 + y1) / 2;
+      var pts = [[-V1[0] * 0.7, -V1[1] * 0.7], [-V2[0] * 0.7, -V2[1] * 0.7], out[0].rest, out[1].rest, tgt[0], tgt[1], [0, 0]];
+      var x0 = Math.min.apply(0, pts.map(function (p) { return p[0]; })) - 4, x1 = Math.max.apply(0, pts.map(function (p) { return p[0]; })) + 4, y0 = Math.min.apply(0, pts.map(function (p) { return p[1]; })) - 4, y1 = Math.max.apply(0, pts.map(function (p) { return p[1]; })) + 4;
+      var sc, ox, oy;
+      if (!view3d) { sc = Math.min(Wc / (x1 - x0), Hc / (y1 - y0)); }
+      else { var cs = Math.cos(-0.5), sn = Math.sin(-0.5), ex = 0, ey = 0, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+        [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].forEach(function (q) { var a = q[0] - mx, b = -(q[1] - my); ex = Math.max(ex, Math.abs(a * cs - b * sn)); ey = Math.max(ey, Math.abs((a * sn + b * cs) * 0.56)); });
+        sc = Math.min(Wc * 0.47 / ex, Hc * 0.36 / ey); }
+      ox = Wc / 2 - sc * (x0 + x1) / 2; oy = Hc / 2 + sc * (y0 + y1) / 2;
       function X(x) { return ox + sc * x; } function Y(y) { return oy - sc * y; }
       function pos(i, t) { var V = i ? V2 : V1, q = out[i]; if (t < 0) return [V[0] * t, V[1] * t]; var tt = Math.min(t, q.t), f = val(i ? 'f2' : 'f1'), s = Math.max(0, q.s * tt - 0.5 * G * f * tt * tt); return q.s > 0 ? [q.u[0] / q.s * s, q.u[1] / q.s * s] : [0, 0]; }
       function frame(now) {
