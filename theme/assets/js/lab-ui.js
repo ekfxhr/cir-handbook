@@ -138,9 +138,9 @@
     function near(px, py) { var best = null, bd = 14; snaps.forEach(function (s) { var k = s.f.kind, pri = (k === 'gouge' || k === 'veh' || k === 'ref' || k === 'pole') ? 10 : 0, d = Math.hypot(X(s.p[0]) - px, Y(s.p[1]) - py); if (d < 14 + pri && d - pri < bd) { bd = d - pri; best = s; } }); return best; }
     function nm(s) { return s.f.label; }
     var drag = null;
-    cv.addEventListener('pointerdown', function (e) { drag = { x: e.offsetX, y: e.offsetY, ox: ox, oy: oy, moved: false }; cv.setPointerCapture(e.pointerId); });
+    cv.addEventListener('pointerdown', function (e) { drag = { x: e.clientX, y: e.clientY, ox: ox, oy: oy, moved: false }; cv.setPointerCapture(e.pointerId); });
     cv.addEventListener('pointermove', function (e) {
-      if (drag) { var dx = e.offsetX - drag.x, dy = e.offsetY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 4) drag.moved = true; if (drag.moved) { ox = drag.ox + dx; oy = drag.oy + dy; draw(); return; } }
+      if (drag) { var dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 4) drag.moved = true; if (drag.moved) { ox = drag.ox + dx; oy = drag.oy + dy; draw(); return; } }
       hov = near(e.offsetX, e.offsetY); hover.textContent = hov ? hov.f.label + (c.level >= 2 || c.type === 'FALL' ? '' : '') : ' '; draw();
     });
     cv.addEventListener('pointerup', function (e) { var d = drag; drag = null; if (d && d.moved) return; var s = near(e.offsetX, e.offsetY); if (!s) return; picks.push(s); act(); draw(); });

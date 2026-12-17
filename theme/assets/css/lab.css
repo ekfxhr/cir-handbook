@@ -127,3 +127,6 @@ body:has(.lab-app) .md-typeset>p{max-width:46rem}
 .lab-badge{font-size:.66rem;font-weight:700;padding:.1rem .45rem;border-radius:4px;background:#fbeee5;color:#9c4f24;border:1px solid #ecc7ad}
 .lab-simside .lab-toolbar{position:sticky;bottom:-.7rem;background:var(--lab-panel);padding:.5rem 0;margin-bottom:-.2rem;z-index:2;border-top:1px solid var(--lab-line)}
 .lab-form em{white-space:nowrap}
+.lab-hover{height:1.4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+[data-md-color-scheme="slate"] .lab-gate.ok{color:#8fd6ae;background:#1e3a2b}
+[data-md-color-scheme="slate"] .lab-gate.no{color:#f0b48c;background:#3d2618}

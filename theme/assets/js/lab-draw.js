@@ -19,22 +19,24 @@
     if (c) xroad(ctx, X, Y, sc, c);
   }
   // 교차로: 한 방향 2차로(차로 3.25 m, 차도 13 m), 양쪽 보도 2 m, 네 접근로 횡단보도(폭 4 m)·정지선
-  var XR = { half: 6.5, lane: 3.25, walk: 2, cw0: 7.5, cw1: 11.5, stop: 12.5 };
+  var XR = { half: 6.75, lane: 3.25, cl: 0.25, walk: 2, cw0: 7.75, cw1: 11.75, stop: 12.75 };
   function xroad(ctx, X, Y, sc, c) {
     var cx = c[0], cy = c[1], H = XR.half, Wk = H + XR.walk, B = 400;
     function box(x0, x1, y0, y1, fill) { ctx.fillStyle = fill; ctx.fillRect(Math.min(X(x0), X(x1)), Math.min(Y(y0), Y(y1)), Math.abs(X(x1) - X(x0)), Math.abs(Y(y1) - Y(y0))); }
     box(-B, B, cy - Wk, cy + Wk, '#cfccc4'); box(cx - Wk, cx + Wk, -B, B, '#cfccc4');
+    // 북동쪽 모퉁이: 노면 높이가 같은 상가 주차장(포장, 연석 없음)
+    box(cx + H, cx + 60, cy + H, cy + 60, '#7b7f84'); ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = Math.max(1, sc * 0.1); for (var pk = cx + Wk + 2; pk < cx + 58; pk += 2.5) { ctx.beginPath(); ctx.moveTo(X(pk), Y(cy + 40)); ctx.lineTo(X(pk), Y(cy + 45)); ctx.stroke(); }
     strip(ctx, X, Y, -B, B, cy - H, cy + H); strip(ctx, X, Y, cx - H, cx + H, -B, B);
     function ln(x0, y0, x1, y1, col, w, dash) { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(X(x0), Y(y0)); ctx.lineTo(X(x1), Y(y1)); ctx.stroke(); ctx.setLineDash([]); }
     var lw = Math.max(1.2, sc * 0.15), dsh = [sc * 3, sc * 5], S = XR.stop;
     // 연석 선
     [-1, 1].forEach(function (k) {
-      ln(-B, cy + k * H, cx - H, cy + k * H, '#8d8a82', lw); ln(cx + H, cy + k * H, B, cy + k * H, '#8d8a82', lw);
-      ln(cx + k * H, -B, cx + k * H, cy - H, '#8d8a82', lw); ln(cx + k * H, cy + H, cx + k * H, B, '#8d8a82', lw);
+      ln(-B, cy + k * H, cx - H, cy + k * H, '#8d8a82', lw); if (k < 0) ln(cx + H, cy + k * H, B, cy + k * H, '#8d8a82', lw);
+      ln(cx + k * H, -B, cx + k * H, cy - H, '#8d8a82', lw); if (k < 0) ln(cx + k * H, cy + H, cx + k * H, B, '#8d8a82', lw);
     });
     // 중앙선(노랑 두 줄)과 차로 경계(흰 점선): 정지선 바깥에만
-    [-0.12, 0.12].forEach(function (o) { ln(-B, cy + o, cx - S, cy + o, '#e0b52e', lw); ln(cx + S, cy + o, B, cy + o, '#e0b52e', lw); ln(cx + o, -B, cx + o, cy - S, '#e0b52e', lw); ln(cx + o, cy + S, cx + o, B, '#e0b52e', lw); });
-    [-1, 1].forEach(function (k) { var o = k * XR.lane; ln(-B, cy + o, cx - S, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + S, cy + o, B, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, -B, cx + o, cy - S, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, cy + S, cx + o, B, 'rgba(255,255,255,.85)', lw, dsh); });
+    [-XR.cl, XR.cl].forEach(function (o) { ln(-B, cy + o, cx - S, cy + o, '#e0b52e', lw); ln(cx + S, cy + o, B, cy + o, '#e0b52e', lw); ln(cx + o, -B, cx + o, cy - S, '#e0b52e', lw); ln(cx + o, cy + S, cx + o, B, '#e0b52e', lw); });
+    [-1, 1].forEach(function (k) { var o = k * (XR.cl + XR.lane); ln(-B, cy + o, cx - S, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + S, cy + o, B, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, -B, cx + o, cy - S, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, cy + S, cx + o, B, 'rgba(255,255,255,.85)', lw, dsh); });
     // 정지선: 오른쪽 통행 차로 쪽에만
     var sw = Math.max(2, sc * 0.45);
     ln(cx - S, cy - H, cx - S, cy, '#fff', sw); ln(cx + S, cy, cx + S, cy + H, '#fff', sw); ln(cx, cy - S, cx + H, cy - S, '#fff', sw); ln(cx - H, cy + S, cx, cy + S, '#fff', sw);
