@@ -16,7 +16,34 @@
   function ground(ctx, w, h, X, Y, sc, opt) {
     verge(ctx, w, h); opt = opt || {};
     var c = opt.cross;
-    if (c) { strip(ctx, X, Y, -400, 400, c[1] - 3.5, c[1] + 3.5); strip(ctx, X, Y, c[0] - 3.5, c[0] + 3.5, -400, 400); lane(ctx, X, Y, [[-400, c[1]], [c[0] - 4, c[1]]]); lane(ctx, X, Y, [[c[0] + 4, c[1]], [400, c[1]]]); lane(ctx, X, Y, [[c[0], -400], [c[0], c[1] - 4]]); lane(ctx, X, Y, [[c[0], c[1] + 4], [c[0], 400]]); }
+    if (c) xroad(ctx, X, Y, sc, c);
+  }
+  // 교차로: 한 방향 2차로(차로 3.25 m, 차도 13 m), 양쪽 보도 2 m, 네 접근로 횡단보도(폭 4 m)·정지선
+  var XR = { half: 6.5, lane: 3.25, walk: 2, cw0: 7.5, cw1: 11.5, stop: 12.5 };
+  function xroad(ctx, X, Y, sc, c) {
+    var cx = c[0], cy = c[1], H = XR.half, Wk = H + XR.walk, B = 400;
+    function box(x0, x1, y0, y1, fill) { ctx.fillStyle = fill; ctx.fillRect(Math.min(X(x0), X(x1)), Math.min(Y(y0), Y(y1)), Math.abs(X(x1) - X(x0)), Math.abs(Y(y1) - Y(y0))); }
+    box(-B, B, cy - Wk, cy + Wk, '#cfccc4'); box(cx - Wk, cx + Wk, -B, B, '#cfccc4');
+    strip(ctx, X, Y, -B, B, cy - H, cy + H); strip(ctx, X, Y, cx - H, cx + H, -B, B);
+    function ln(x0, y0, x1, y1, col, w, dash) { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(X(x0), Y(y0)); ctx.lineTo(X(x1), Y(y1)); ctx.stroke(); ctx.setLineDash([]); }
+    var lw = Math.max(1.2, sc * 0.15), dsh = [sc * 3, sc * 5], S = XR.stop;
+    // 연석 선
+    [-1, 1].forEach(function (k) {
+      ln(-B, cy + k * H, cx - H, cy + k * H, '#8d8a82', lw); ln(cx + H, cy + k * H, B, cy + k * H, '#8d8a82', lw);
+      ln(cx + k * H, -B, cx + k * H, cy - H, '#8d8a82', lw); ln(cx + k * H, cy + H, cx + k * H, B, '#8d8a82', lw);
+    });
+    // 중앙선(노랑 두 줄)과 차로 경계(흰 점선): 정지선 바깥에만
+    [-0.12, 0.12].forEach(function (o) { ln(-B, cy + o, cx - S, cy + o, '#e0b52e', lw); ln(cx + S, cy + o, B, cy + o, '#e0b52e', lw); ln(cx + o, -B, cx + o, cy - S, '#e0b52e', lw); ln(cx + o, cy + S, cx + o, B, '#e0b52e', lw); });
+    [-1, 1].forEach(function (k) { var o = k * XR.lane; ln(-B, cy + o, cx - S, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + S, cy + o, B, cy + o, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, -B, cx + o, cy - S, 'rgba(255,255,255,.85)', lw, dsh); ln(cx + o, cy + S, cx + o, B, 'rgba(255,255,255,.85)', lw, dsh); });
+    // 정지선: 오른쪽 통행 차로 쪽에만
+    var sw = Math.max(2, sc * 0.45);
+    ln(cx - S, cy - H, cx - S, cy, '#fff', sw); ln(cx + S, cy, cx + S, cy + H, '#fff', sw); ln(cx, cy - S, cx + H, cy - S, '#fff', sw); ln(cx - H, cy + S, cx, cy + S, '#fff', sw);
+    // 횡단보도 줄무늬(0.5 m 폭, 0.5 m 간격)
+    ctx.fillStyle = 'rgba(255,255,255,.88)';
+    for (var q = -H + 0.25; q < H - 0.2; q += 1) {
+      box(cx - XR.cw1, cx - XR.cw0, cy + q, cy + q + 0.5, ctx.fillStyle); box(cx + XR.cw0, cx + XR.cw1, cy + q, cy + q + 0.5, ctx.fillStyle);
+      box(cx + q, cx + q + 0.5, cy - XR.cw1, cy - XR.cw0, ctx.fillStyle); box(cx + q, cx + q + 0.5, cy + XR.cw0, cy + XR.cw1, ctx.fillStyle);
+    }
   }
   function lane(ctx, X, Y, p) { ctx.strokeStyle = '#e0b52e'; ctx.lineWidth = 2; ctx.setLineDash([]); ctx.beginPath(); ctx.moveTo(X(p[0][0]), Y(p[0][1])); ctx.lineTo(X(p[1][0]), Y(p[1][1])); ctx.stroke(); }
   function rr(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
@@ -24,7 +51,7 @@
   function car(ctx, x, y, hd, L, Wd, style, label) {
     L = Math.max(L, 14); Wd = Math.max(Wd, 7);
     ctx.save(); ctx.translate(x, y); ctx.rotate(-hd);
-    if (style === 'ghost') { ctx.setLineDash([5, 4]); ctx.strokeStyle = 'rgba(29,26,33,.55)'; ctx.lineWidth = 1.5; rr(ctx, -L / 2, -Wd / 2, L, Wd, Wd * 0.25); ctx.stroke(); ctx.setLineDash([]); if (label) { ctx.rotate(hd); ctx.fillStyle = 'rgba(29,26,33,.7)'; ctx.font = '600 11px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(label + ' 현장', 0, 4); } ctx.restore(); return; }
+    if (style === 'ghost') { ctx.setLineDash([5, 4]); ctx.strokeStyle = 'rgba(29,26,33,.55)'; ctx.lineWidth = 1.5; rr(ctx, -L / 2, -Wd / 2, L, Wd, Wd * 0.25); ctx.stroke(); ctx.setLineDash([]); if (label) { ctx.rotate(hd); ctx.fillStyle = 'rgba(29,26,33,.7)'; ctx.font = '700 13px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(label + '번 현장', 0, 4); } ctx.restore(); return; }
     var c = COL[style] || COL.c;
     ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 6; ctx.shadowOffsetX = 2; ctx.shadowOffsetY = 3;
     ctx.fillStyle = '#1b1b1d'; [[-0.32, -0.5], [0.3, -0.5], [-0.32, 0.5], [0.3, 0.5]].forEach(function (p) { ctx.fillRect(p[0] * L - L * 0.08, p[1] * Wd - Wd * 0.1, L * 0.16, Wd * 0.2); });
@@ -36,7 +63,7 @@
     var g2 = ctx.createLinearGradient(-L * 0.25, 0, L * 0.08, 0); g2.addColorStop(0, 'rgba(255,255,255,.08)'); g2.addColorStop(1, 'rgba(255,255,255,.28)'); ctx.fillStyle = g2; rr(ctx, -L * 0.25, -Wd * 0.38, L * 0.33, Wd * 0.76, 4); ctx.fill();
     ctx.fillStyle = '#fff3c4'; ctx.fillRect(L / 2 - 3, -Wd * 0.38, 2.5, Wd * 0.16); ctx.fillRect(L / 2 - 3, Wd * 0.22, 2.5, Wd * 0.16);
     ctx.fillStyle = '#b3261e'; ctx.fillRect(-L / 2 + 0.5, -Wd * 0.38, 2, Wd * 0.14); ctx.fillRect(-L / 2 + 0.5, Wd * 0.24, 2, Wd * 0.14);
-    if (label) { ctx.rotate(hd); ctx.fillStyle = '#fff'; ctx.font = '700 12px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.strokeStyle = 'rgba(0,0,0,.5)'; ctx.lineWidth = 3; ctx.strokeText(label, 0, 0); ctx.fillText(label, 0, 0); }
+    if (label) { ctx.rotate(hd); ctx.fillStyle = '#fff'; ctx.font = '800 16px Pretendard Variable, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.strokeStyle = 'rgba(0,0,0,.6)'; ctx.lineWidth = 4; ctx.strokeText(label, 0, 0); ctx.fillText(label, 0, 0); }
     ctx.restore();
   }
   function carBase(ctx, x, y, hd, L, Wd, col) { L = Math.max(L, 14); Wd = Math.max(Wd, 7); ctx.save(); ctx.translate(x, y); ctx.rotate(-hd); ctx.fillStyle = col; rr(ctx, -L / 2, -Wd / 2, L, Wd, Wd * 0.28); ctx.fill(); ctx.restore(); }
@@ -76,5 +103,5 @@
   }
   function person(ctx, x, y, s) { ctx.fillStyle = '#d8d2c2'; ctx.beginPath(); ctx.arc(x, y - s * 1.7, s * 0.22, 0, 7); ctx.fill(); ctx.fillStyle = '#3f5c7a'; ctx.fillRect(x - s * 0.2, y - s * 1.45, s * 0.4, s * 0.75); ctx.fillStyle = '#2a2f36'; ctx.fillRect(x - s * 0.18, y - s * 0.72, s * 0.14, s * 0.72); ctx.fillRect(x + s * 0.04, y - s * 0.72, s * 0.14, s * 0.72); }
   function grain(ctx, w, h) { ctx.fillStyle = 'rgba(255,255,255,.025)'; for (var i = 0; i < 300; i++) ctx.fillRect(Math.random() * w, Math.random() * h, 1, 1); }
-  W.LabDraw = { carBase: carBase, shadow: shadow, asphalt: asphalt, verge: verge, strip: strip, ground: ground, car: car, hud: hud, side: side, pole: pole, sideCar: sideCar, person: person, grain: grain, rr: rr };
+  W.LabDraw = { xroad: xroad, XR: XR, carBase: carBase, shadow: shadow, asphalt: asphalt, verge: verge, strip: strip, ground: ground, car: car, hud: hud, side: side, pole: pole, sideCar: sideCar, person: person, grain: grain, rr: rr };
 })(window, document);

@@ -10,14 +10,20 @@
     // 입력 조건표: 조사로 채우는 값
     var COND = [
       ['m1', '1번 차 질량(제원+탑승자)', 'kg', '사건 개요'], ['m2', '2번 차 질량(제원+탑승자)', 'kg', '사건 개요'],
-      ['l1', '1번 차 길이', 'm', '제원'], ['w1', '1번 차 폭', 'm', '제원'], ['l2', '2번 차 길이', 'm', '제원'], ['w2', '2번 차 폭', 'm', '제원'],
-      ['a1', '1번 차 진입 각도(동쪽 기준)', '°', '도로·흔적'], ['a2', '2번 차 진입 각도(동쪽 기준)', '°', '도로·흔적'],
+      ['l1', '1번 차 길이(그림용)', 'm', '제원'], ['w1', '1번 차 폭(그림용)', 'm', '제원'], ['l2', '2번 차 길이(그림용)', 'm', '제원'], ['w2', '2번 차 폭(그림용)', 'm', '제원'],
+      ['a1', '1번 차 진입 각도(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'], ['a2', '2번 차 진입 각도(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'],
       ['al', '접촉면 법선 각도(1번 → 2번)', '°', '차량 감식'],
-      ['f1', '1번 차 충돌 후 견인계수', '', '견인 시험'], ['f2', '2번 차 충돌 후 견인계수', '', '견인 시험'],
+      ['f1', '1번 차 충돌 후 견인계수', '', '견인 시험(평균)'], ['f2', '2번 차 충돌 후 견인계수', '', '견인 시험(평균)'],
       ['d1', '충돌 지점 → 1번 차 정지 거리', 'm', '현장 측정'], ['b1', '충돌 지점 → 1번 차 정지 각도', '°', '현장 측정'],
       ['d2', '충돌 지점 → 2번 차 정지 거리', 'm', '현장 측정'], ['b2', '충돌 지점 → 2번 차 정지 각도', '°', '현장 측정']
     ];
     var TRY = [['v1', '1번 차 충돌 속도', 'km/h', 50], ['v2', '2번 차 충돌 속도', 'km/h', 50], ['e', '반발계수(연습용 범위 0–0.3)', '', 0.1], ['mu', '차량 간 마찰(연습용 범위 0.3–0.7)', '', 0.5]];
+    // 값의 범위: [최소, 최대, 이름]. 각도는 범위 없이 0–360°로 맞춘다
+    var RULE = { m1: [300, 40000], m2: [300, 40000], l1: [1, 20], w1: [0.5, 3], l2: [1, 20], w2: [0.5, 3], f1: [0.1, 1.2], f2: [0.1, 1.2], d1: [0, 200], d2: [0, 200], v1: [1, 250], v2: [1, 250], e: [0, 1], mu: [0, 1.5] };
+    var SOFT = { e: [0, 0.3], mu: [0.3, 0.7] };
+    var ALL = COND.concat(TRY);
+    function bad(k) { var v = parseFloat(inp[k].value); if (!isFinite(v)) return '빈 칸'; var r = RULE[k]; if (r && (v < r[0] || v > r[1])) return r[0] + '–' + r[1] + ' 밖'; return ''; }
+    function ang(k) { var v = parseFloat(inp[k].value) % 360; return v < 0 ? v + 360 : v; }
     var saved = {}; try { saved = JSON.parse(L.store.get('sim-' + c.code) || '{}'); } catch (e) { }
     var inp = {};
     function field(x, cls) { var i = h('input', { type: 'number', step: 'any', value: saved[x[0]] != null ? saved[x[0]] : (x[3] != null && typeof x[3] === 'number' ? x[3] : '') }); inp[x[0]] = i; i.addEventListener('input', state); return h('label', { class: cls || '' }, [h('span', { text: x[1] }), i, h('em', { text: x[2] }), typeof x[3] === 'string' ? h('small', { text: x[3] }) : null]); }
@@ -25,7 +31,7 @@
     var tryBox = h('div', { class: 'lab-form' }, TRY.map(function (x) { return field(x); }));
     var gate = h('p', { class: 'lab-gate' });
     var run = h('button', { class: 'lab-btn lab-btn-p', text: '▶ 실행', onclick: simulate });
-    var view3d = true, last = null;
+    var view3d = true, last = null, n = 0;
     var vb2 = h('button', { class: 'lab-btn', text: '평면', onclick: function () { view3d = false; vb2.classList.add('on'); vb3.classList.remove('on'); if (last) animate.apply(null, last.concat([true])); else idle(); } });
     var vb3 = h('button', { class: 'lab-btn on', text: '입체', onclick: function () { view3d = true; vb3.classList.add('on'); vb2.classList.remove('on'); if (last) animate.apply(null, last.concat([true])); else idle(); } });
     var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate.apply(null, last); } });
@@ -35,31 +41,38 @@
     var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '보기' }), vb2, vb3, h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log]);
     root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
     function val(k) { return parseFloat(inp[k].value); }
+    function logRow(row) { log.appendChild(h('tr', {}, row.map(function (x) { return h('td', { text: String(x) }); }))); }
+    var logs = []; try { logs = JSON.parse(L.store.get('simlog-' + c.code) || '[]'); } catch (e) { logs = []; }
+    logs.forEach(logRow); n = logs.length;
     function state() {
       var sv = {}; Object.keys(inp).forEach(function (k) { sv[k] = inp[k].value; }); L.store.set('sim-' + c.code, JSON.stringify(sv));
-      var miss = COND.filter(function (x) { return !isFinite(val(x[0])); });
-      condBox.querySelectorAll('label').forEach(function (lb, i) { lb.classList.toggle('miss', !isFinite(val(COND[i][0]))); });
-      run.disabled = miss.length > 0;
-      gate.textContent = miss.length ? '조건표에 빈 칸 ' + miss.length + '개 — 조사해 온 값을 모두 넣어야 실행된다' : '조건표 완성';
-      gate.className = 'lab-gate ' + (miss.length ? 'no' : 'ok');
+      var probs = [];
+      [[condBox, COND], [tryBox, TRY]].forEach(function (g) { g[0].querySelectorAll('label').forEach(function (lb, i) { var b = bad(g[1][i][0]); lb.classList.toggle('miss', !!b); if (b) probs.push(g[1][i][1] + ' — ' + b); }); });
+      run.disabled = probs.length > 0;
+      gate.textContent = probs.length ? '실행 전에 고칠 칸 ' + probs.length + '개: ' + probs.slice(0, 3).join(' · ') + (probs.length > 3 ? ' 외' : '') : '조건표 완성';
+      gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
     }
-    var Wc, Hc, ctx, anim = null, n = 0;
+    var Wc, Hc, ctx, anim = null;
     function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(600, Wc * 0.62)); ctx = U.hidpi(cv, Wc, Hc); }
     function simulate() {
       var d = Math.PI / 180, v1 = L.ms(val('v1')), v2 = L.ms(val('v2'));
-      var V1 = [v1 * Math.cos(val('a1') * d), v1 * Math.sin(val('a1') * d)], V2 = [v2 * Math.cos(val('a2') * d), v2 * Math.sin(val('a2') * d)];
-      var o = L.impulse(val('m1'), val('m2'), V1, V2, val('al') * d, val('e'), val('mu'));
+      var V1 = [v1 * Math.cos(ang('a1') * d), v1 * Math.sin(ang('a1') * d)], V2 = [v2 * Math.cos(ang('a2') * d), v2 * Math.sin(ang('a2') * d)];
+      var o = L.impulse(val('m1'), val('m2'), V1, V2, ang('al') * d, val('e'), val('mu'));
+      if (o.sep) { res.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '충돌하지 않음 — 두 차가 접촉면 법선 방향으로 서로 다가가지 않는다. 진입 각도와 접촉면 법선 각도를 확인한다' })])); return; }
       var P = [0, 0], out = [o.u1, o.u2].map(function (u, i) { var s = Math.hypot(u[0], u[1]), f = val(i ? 'f2' : 'f1'), dd = s * s / (2 * G * f); return { u: u, s: s, d: dd, rest: s > 0 ? [dd * u[0] / s, dd * u[1] / s] : [0, 0], t: s / (G * f) }; });
-      var tgt = [[val('d1') * Math.cos(val('b1') * d), val('d1') * Math.sin(val('b1') * d)], [val('d2') * Math.cos(val('b2') * d), val('d2') * Math.sin(val('b2') * d)]];
+      var tgt = [[val('d1') * Math.cos(ang('b1') * d), val('d1') * Math.sin(ang('b1') * d)], [val('d2') * Math.cos(ang('b2') * d), val('d2') * Math.sin(ang('b2') * d)]];
       var err = out.map(function (q, i) { return Math.hypot(q.rest[0] - tgt[i][0], q.rest[1] - tgt[i][1]); });
+      var soft = Object.keys(SOFT).filter(function (k) { return val(k) < SOFT[k][0] || val(k) > SOFT[k][1]; }).map(function (k) { return (k === 'e' ? '반발계수 ' : '차량 간 마찰 ') + val(k); });
       res.innerHTML = '';
-      [['1번 차 이탈 속도·방향', r2(q2k(out[0].s), 1) + ' km/h · ' + r2(Math.atan2(out[0].u[1], out[0].u[0]) / d, 1) + '°'], ['2번 차 이탈 속도·방향', r2(q2k(out[1].s), 1) + ' km/h · ' + r2(Math.atan2(out[1].u[1], out[1].u[0]) / d, 1) + '°'],
-        ['1번 차 정지 위치 오차', r2(err[0], 2) + ' m'], ['2번 차 정지 위치 오차', r2(err[1], 2) + ' m'], ['판정', err[0] < 0.5 && err[1] < 0.5 ? '두 차 모두 0.5 m 안 — 현장과 맞음' : '현장과 어긋남 — 시험 값을 조정한다']]
+      [['1번 차 충돌 직후 속도·방향', r2(q2k(out[0].s), 1) + ' km/h · ' + r2(Math.atan2(out[0].u[1], out[0].u[0]) / d, 1) + '°'], ['2번 차 충돌 직후 속도·방향', r2(q2k(out[1].s), 1) + ' km/h · ' + r2(Math.atan2(out[1].u[1], out[1].u[0]) / d, 1) + '°'],
+        ['1번 차 정지 위치 오차', r2(err[0], 2) + ' m (동 ' + sg(out[0].rest[0] - tgt[0][0]) + ' m, 북 ' + sg(out[0].rest[1] - tgt[0][1]) + ' m)'], ['2번 차 정지 위치 오차', r2(err[1], 2) + ' m (동 ' + sg(out[1].rest[0] - tgt[1][0]) + ' m, 북 ' + sg(out[1].rest[1] - tgt[1][1]) + ' m)'],
+        ['판정', err[0] < 0.5 && err[1] < 0.5 ? '두 차 모두 허용 오차(0.5 m) 안 — 이 범위에 드는 속도 조합은 여럿일 수 있다' : '허용 오차 밖 — 시험 값을 조정한다']].concat(soft.length ? [['연습 범위', soft.join(' · ') + ' — 연습용 범위 밖 값으로 계산했다']] : [])
         .forEach(function (p) { res.appendChild(h('tr', {}, [h('th', { text: p[0] }), h('td', { text: p[1] })])); });
-      n++; log.appendChild(h('tr', {}, [n, val('v1'), val('v2'), val('e'), val('mu'), r2(err[0], 2), r2(err[1], 2)].map(function (x) { return h('td', { text: String(x) }); })));
+      n++; var row = [n, val('v1'), val('v2'), val('e'), val('mu'), r2(err[0], 2), r2(err[1], 2)]; logRow(row); logs.push(row); L.store.set('simlog-' + c.code, JSON.stringify(logs.slice(-200)));
       animate(V1, V2, out, tgt);
     }
     function q2k(s) { return s * 3.6; }
+    function sg(x) { x = r2(x, 2); return (x > 0 ? '+' : '') + x; }
     var DPR = W.devicePixelRatio || 1;
     // 입체 보기: 노면을 비스듬히 눕히고(아핀 변환), 차체는 층을 쌓아 높이를 낸다
     function plane(lift, flat) {
@@ -72,13 +85,8 @@
       plane(0);
       var LD = W.LabDraw, big = Math.max(Wc, Hc) * 2;
       if (view3d) { ctx.fillStyle = '#c3cdb2'; ctx.fillRect(-big, -big, big * 3, big * 3); } else LD.verge(ctx, Wc, Hc);
-      var cx = -S.poi[0], cy = -S.poi[1]; LD.strip(ctx, X, Y, -400, 400, cy - 3.5, cy + 3.5); LD.strip(ctx, X, Y, cx - 3.5, cx + 3.5, -400, 400);
-      ctx.strokeStyle = '#e0b52e'; ctx.lineWidth = 2; [[[-400, cy], [cx - 4, cy]], [[cx + 4, cy], [400, cy]], [[cx, -400], [cx, cy - 4]], [[cx, cy + 4], [cx, 400]]].forEach(function (p) { ctx.beginPath(); ctx.moveTo(X(p[0][0]), Y(p[0][1])); ctx.lineTo(X(p[1][0]), Y(p[1][1])); ctx.stroke(); });
-      ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 2; [[cy - 3.5], [cy + 3.5]].forEach(function (y) { ctx.beginPath(); ctx.moveTo(X(-400), Y(y[0])); ctx.lineTo(X(cx - 3.5), Y(y[0])); ctx.moveTo(X(cx + 3.5), Y(y[0])); ctx.lineTo(X(400), Y(y[0])); ctx.stroke(); });
-      [cx - 3.5, cx + 3.5].forEach(function (x) { ctx.beginPath(); ctx.moveTo(X(x), Y(-400)); ctx.lineTo(X(x), Y(cy - 3.5)); ctx.moveTo(X(x), Y(cy + 3.5)); ctx.lineTo(X(x), Y(400)); ctx.stroke(); });
+      var cx = -S.poi[0], cy = -S.poi[1]; LD.xroad(ctx, X, Y, sc, [cx, cy]);
       if (view3d) { plane(0, true); var fg = ctx.createLinearGradient(0, 0, 0, Hc * 0.42); fg.addColorStop(0, 'rgba(178,198,218,1)'); fg.addColorStop(0.35, 'rgba(205,218,228,.85)'); fg.addColorStop(1, 'rgba(225,232,238,0)'); ctx.fillStyle = fg; ctx.fillRect(0, 0, Wc, Hc * 0.42); plane(0); }
-      // 횡단보도 줄무늬
-      ctx.fillStyle = 'rgba(255,255,255,.8)'; for (var k = -3; k <= 3; k += 1) { ctx.fillRect(X(cx - 6), Y(cy + k + 0.25), sc * 1.6, sc * 0.5); ctx.fillRect(X(cx + 4.4), Y(cy + k + 0.25), sc * 1.6, sc * 0.5); }
     }
     function vehicle(x, y, hd, Lp, Wp, st, label) {
       var LD = W.LabDraw, col = st === 'b' ? ['#7a3b18', '#9c4f24'] : ['#183a5e', '#24527f'];
@@ -95,11 +103,12 @@
       var xi = x + w * pre / (T + pre); ctx.fillStyle = '#fff'; ctx.fillRect(xi - 1, y - 7, 2, 14); ctx.font = '600 10px Pretendard Variable, sans-serif'; ctx.fillText('충돌', xi + 4, y - 4);
       ctx.beginPath(); ctx.arc(x + w * f, y, 6, 0, 7); ctx.fill();
     }
-    function idle() { var sc = 7, X = function (x) { return Wc / 2 + x * sc; }, Y = function (y) { return Hc / 2 - y * sc; }; scene(X, Y, sc); plane(0, true); W.LabDraw.hud(ctx, Wc, '조건표를 채우고 실행'); }
+    function idle() { var sc = Math.min(Wc, Hc) / 40, X = function (x) { return Wc / 2 + x * sc; }, Y = function (y) { return Hc / 2 - y * sc; }; scene(X, Y, sc); plane(0, true); W.LabDraw.hud(ctx, Wc, '조건표를 채우고 실행'); }
     function animate(V1, V2, out, tgt, still) {
       if (anim) cancelAnimationFrame(anim); last = [V1, V2, out, tgt];
       var pre = 1.2, T = Math.max(out[0].t, out[1].t), t0 = performance.now();
-      var pts = [[-V1[0] * 0.7, -V1[1] * 0.7], [-V2[0] * 0.7, -V2[1] * 0.7], out[0].rest, out[1].rest, tgt[0], tgt[1], [0, 0]];
+      var cx0 = -S.poi[0], cy0 = -S.poi[1], RW = W.LabDraw.XR.half + W.LabDraw.XR.walk + 1;
+      var pts = [[-V1[0] * 0.7, -V1[1] * 0.7], [-V2[0] * 0.7, -V2[1] * 0.7], out[0].rest, out[1].rest, tgt[0], tgt[1], [0, 0], [cx0 - RW - 6, cy0 - RW - 6], [cx0 + RW + 6, cy0 + RW + 6]];
       var x0 = Math.min.apply(0, pts.map(function (p) { return p[0]; })) - 4, x1 = Math.max.apply(0, pts.map(function (p) { return p[0]; })) + 4, y0 = Math.min.apply(0, pts.map(function (p) { return p[1]; })) - 4, y1 = Math.max.apply(0, pts.map(function (p) { return p[1]; })) + 4;
       var sc, ox, oy;
       if (!view3d) { sc = Math.min(Wc / (x1 - x0), Hc / (y1 - y0)); }
