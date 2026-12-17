@@ -111,16 +111,18 @@
     var fp1 = 0.4 + 0.2 * r(), fp2 = 0.4 + 0.2 * r();
     var s1 = Math.hypot(u1[0], u1[1]), s2 = Math.hypot(u2[0], u2[1]);
     var d1 = s1 * s1 / (2 * G * fp1), d2 = s2 * s2 / (2 * G * fp2);
-    var poi = [r2(-0.5 + 2 * r(), 2), r2(-2.4 + 1.6 * r(), 2)];
+    // 충돌 지점: 1번 차(동쪽 진행)는 남쪽 두 차로, 2번 차(북쪽 진행)는 동쪽 두 차로 중 한 차로 중심 근처(차로 3.25 m)
+    function laneC(u) { return (u < 0.5 ? 1.625 : 4.875) + ((u * 2) % 1 - 0.5) * 0.8; }
+    var poi = [r2(laneC(r()), 2), r2(-laneC(r()), 2)];
     var R1 = [poi[0] + d1 * u1[0] / s1, poi[1] + d1 * u1[1] / s1], R2 = [poi[0] + d2 * u2[0] / s2, poi[1] + d2 * u2[1] / s2];
     var F = [
-      { id: 'e1', kind: 'edge', label: '', pts: [[-60, 3.5, 0], [-3.5, 3.5, 0]], nosnap: true }, { id: 'e2', kind: 'edge', label: '', pts: [[3.5, 3.5, 0], [60, 3.5, 0]], nosnap: true },
-      { id: 'e3', kind: 'edge', label: '', pts: [[-60, -3.5, 0], [-3.5, -3.5, 0]], nosnap: true }, { id: 'e4', kind: 'edge', label: '', pts: [[3.5, -3.5, 0], [60, -3.5, 0]], nosnap: true },
-      { id: 'e5', kind: 'edge', label: '', pts: [[-3.5, -60, 0], [-3.5, -3.5, 0]], nosnap: true }, { id: 'e6', kind: 'edge', label: '', pts: [[-3.5, 3.5, 0], [-3.5, 60, 0]], nosnap: true },
-      { id: 'e7', kind: 'edge', label: '', pts: [[3.5, -60, 0], [3.5, -3.5, 0]], nosnap: true }, { id: 'e8', kind: 'edge', label: '', pts: [[3.5, 3.5, 0], [3.5, 60, 0]], nosnap: true },
-      { id: 'c1', kind: 'center', label: '', pts: [[-60, 0, 0], [-4, 0, 0]], nosnap: true }, { id: 'c2', kind: 'center', label: '', pts: [[4, 0, 0], [60, 0, 0]], nosnap: true },
-      { id: 'c3', kind: 'center', label: '', pts: [[0, -60, 0], [0, -4, 0]], nosnap: true }, { id: 'c4', kind: 'center', label: '', pts: [[0, 4, 0], [0, 60, 0]], nosnap: true },
-      { id: 'RP1', kind: 'ref', label: '기준점 RP1(남서 모서리)', pts: [[-4.2, -4.2, 0]] }, { id: 'RP2', kind: 'ref', label: '기준점 RP2(남동 모서리)', pts: [[4.2, -4.2, 0]] },
+      { id: 'e1', kind: 'edge', label: '', pts: [[-60, 6.5, 0], [-6.5, 6.5, 0]], nosnap: true }, { id: 'e2', kind: 'edge', label: '', pts: [[6.5, 6.5, 0], [60, 6.5, 0]], nosnap: true },
+      { id: 'e3', kind: 'edge', label: '', pts: [[-60, -6.5, 0], [-6.5, -6.5, 0]], nosnap: true }, { id: 'e4', kind: 'edge', label: '', pts: [[6.5, -6.5, 0], [60, -6.5, 0]], nosnap: true },
+      { id: 'e5', kind: 'edge', label: '', pts: [[-6.5, -60, 0], [-6.5, -6.5, 0]], nosnap: true }, { id: 'e6', kind: 'edge', label: '', pts: [[-6.5, 6.5, 0], [-6.5, 60, 0]], nosnap: true },
+      { id: 'e7', kind: 'edge', label: '', pts: [[6.5, -60, 0], [6.5, -6.5, 0]], nosnap: true }, { id: 'e8', kind: 'edge', label: '', pts: [[6.5, 6.5, 0], [6.5, 60, 0]], nosnap: true },
+      { id: 'c1', kind: 'center', label: '', pts: [[-60, 0, 0], [-12.5, 0, 0]], nosnap: true }, { id: 'c2', kind: 'center', label: '', pts: [[12.5, 0, 0], [60, 0, 0]], nosnap: true },
+      { id: 'c3', kind: 'center', label: '', pts: [[0, -60, 0], [0, -12.5, 0]], nosnap: true }, { id: 'c4', kind: 'center', label: '', pts: [[0, 12.5, 0], [0, 60, 0]], nosnap: true },
+      { id: 'RP1', kind: 'ref', label: '기준점 RP1(남서 보도 모서리)', pts: [[-7, -7, 0]] }, { id: 'RP2', kind: 'ref', label: '기준점 RP2(남동 보도 모서리)', pts: [[7, -7, 0]] },
       { id: 'POI', kind: 'gouge', label: '충돌 지점(노면 패임·파편 집중)', pts: [[poi[0], poi[1], 0]] },
       { id: 'V1', kind: 'veh', label: '1번 차 최종 정지(차체 중심)', pts: [[R1[0], R1[1], 0]], len: 4.7, wid: 1.85, head: Math.atan2(u1[1], u1[0]) + 0.6 },
       { id: 'V2', kind: 'veh', label: '2번 차 최종 정지(차체 중심)', pts: [[R2[0], R2[1], 0]], len: 4.6, wid: 1.85, head: Math.PI / 2 - 0.7 },
@@ -150,7 +152,7 @@
       title: '신호 없는 교차로 직각 충돌', vehicles: [{ name: '1번 차(동쪽으로 진행)', mass: m1 }, { name: '2번 차(북쪽으로 진행)', mass: m2 }],
       brief: ['14시 10분, 신호기가 없는 교차로에서 동쪽으로 가던 1번 차와 북쪽으로 가던 2번 차가 직각으로 부딪혔다. 두 운전자 모두 "상대가 빨랐다"고 진술한다.',
         '차량 제원과 탑승자를 더한 질량: 1번 차 ' + m1 + ' kg, 2번 차 ' + m2 + ' kg(제원표 공차중량 + 탑승자 체중).',
-        '차량 제원: 1번 차 길이 4.70 m·폭 1.85 m, 2번 차 길이 4.60 m·폭 1.85 m.',
+        '차량 제원: 1번 차 길이 4.70 m·폭 1.85 m, 2번 차 길이 4.60 m·폭 1.85 m.', '교차로: 두 도로 모두 한 방향 2차로(차로 폭 3.25 m, 차도 13 m), 양쪽 보도 2 m, 네 접근로에 횡단보도와 정지선이 있다.',
         '충돌 지점은 노면 패임과 파편 집중으로 특정되었다. 두 차는 충돌 뒤 미끄러져 멈췄다.',
         '차량 감식: 1번 차 앞면이 2번 차 오른쪽 옆면을 눌렀다. 찌그러짐 방향으로 본 접촉면 법선(1번 차 → 2번 차)은 동쪽 기준 ' + r2(al * 180 / Math.PI, 0) + '°이다.',
         L >= 2 ? '두 차 모두 에어백이 전개되었고 사고기록장치를 추출했다.' : '1번 차의 에어백이 전개되었고 사고기록장치를 추출했다.'],
