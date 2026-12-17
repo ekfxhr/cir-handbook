@@ -30,6 +30,39 @@
     var condBox = h('div', { class: 'lab-form lab-cond' }, COND.map(function (x) { return field(x); }));
     var tryBox = h('div', { class: 'lab-form' }, TRY.map(function (x) { return field(x); }));
     var gate = h('p', { class: 'lab-gate' });
+    // 자동 정보 추출: 사건 개요·견인 시험·현장 측정 자료에서 15칸 값을 뽑아 출처와 함께 채운다
+    function extract() {
+      var B = c.brief, find = function (re) { for (var i = 0; i < B.length; i++) if (re.test(B[i])) return B[i]; return ''; };
+      var mL = find(/질량/), sL = find(/차량 제원:/), nL = find(/법선/), gL = find(/동쪽으로 가던 1번 차/);
+      var mm = /1번 차 (\d+) kg, 2번 차 (\d+) kg/.exec(mL) || [], ss = /1번 차 길이 ([\d.]+) m·폭 ([\d.]+) m, 2번 차 길이 ([\d.]+) m·폭 ([\d.]+) m/.exec(sL) || [], nn = /동쪽 기준 (-?[\d.]+)°/.exec(nL) || [];
+      var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; });
+      function sled(i) { var t = c.sled[i], a = t.readings.reduce(function (x, y) { return x + y; }, 0) / t.readings.length; return [r2(a / t.weight, 3), '견인 시험', t.readings.join(' · ') + ' ' + t.unit + ' → 평균 ' + r2(a, 1) + ' ÷ 무게 ' + t.weight + ' ' + t.unit]; }
+      function rest(id) { var p = F.POI, q = F[id], dx = q[0] - p[0], dy = q[1] - p[1]; return { d: r2(Math.hypot(dx, dy), 2), b: r2(Math.atan2(dy, dx) * 180 / Math.PI, 1), t: '충돌 지점 (' + r2(p[0], 2) + ', ' + r2(p[1], 2) + ') → 정지 (' + r2(q[0], 2) + ', ' + r2(q[1], 2) + ') m' }; }
+      var R1 = rest('V1'), R2 = rest('V2'), s1 = sled(0), s2 = sled(1);
+      return [
+        ['m1', mm[1], '사건 개요', '「1번 차 ' + mm[1] + ' kg」(제원 + 탑승자)'], ['m2', mm[2], '사건 개요', '「2번 차 ' + mm[2] + ' kg」(제원 + 탑승자)'],
+        ['l1', ss[1], '사건 개요', '「1번 차 길이 ' + ss[1] + ' m」'], ['w1', ss[2], '사건 개요', '「1번 차 폭 ' + ss[2] + ' m」'], ['l2', ss[3], '사건 개요', '「2번 차 길이 ' + ss[3] + ' m」'], ['w2', ss[4], '사건 개요', '「2번 차 폭 ' + ss[4] + ' m」'],
+        ['a1', 0, '사건 개요', '1번 차 동쪽 진행 → 0°'], ['a2', 90, '사건 개요', '2번 차 북쪽 진행 → 90°'],
+        ['al', nn[1], '사건 개요(차량 감식)', '「접촉면 법선(1번 차 → 2번 차)은 동쪽 기준 ' + nn[1] + '°」'],
+        ['f1', s1[0], s1[1], s1[2]], ['f2', s2[0], s2[1], s2[2]],
+        ['d1', R1.d, '현장 측정(줄자)', R1.t], ['b1', R1.b, '현장 측정(각도)', R1.t], ['d2', R2.d, '현장 측정(줄자)', R2.t], ['b2', R2.b, '현장 측정(각도)', R2.t]
+      ].filter(function (x) { return x[1] != null && x[1] !== ''; });
+    }
+    var autoBox = h('div', { class: 'lab-autobox' });
+    var magic = h('button', { class: 'lab-btn lab-magic', text: '✦ 자동 정보 추출', onclick: function () {
+      var list = extract(), i = 0; magic.disabled = true; autoBox.innerHTML = '';
+      var tbl = h('table', { class: 'lab-tbl lab-autotbl' }, [h('tr', {}, ['칸', '값', '어디서', '근거'].map(function (t) { return h('th', { text: t }); }))]); autoBox.appendChild(tbl);
+      (function step() {
+        if (i >= list.length) { magic.disabled = false; return; }
+        var x = list[i++], el = inp[x[0]], lb = el.parentNode, nm = COND.filter(function (q) { return q[0] === x[0]; })[0][1];
+        el.value = x[1]; el.dispatchEvent(new Event('input'));
+        lb.classList.remove('auto'); void lb.offsetWidth; lb.classList.add('auto');
+        var note = lb.querySelector('.lab-autonote') || lb.appendChild(h('div', { class: 'lab-autonote' })); note.textContent = '← ' + x[2] + ': ' + x[3];
+        tbl.appendChild(h('tr', {}, [nm, String(x[1]), x[2], x[3]].map(function (t) { return h('td', { text: t }); })));
+        try { lb.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { }
+        setTimeout(step, 180);
+      })();
+    } });
     var run = h('button', { class: 'lab-btn lab-btn-p', text: '▶ 실행', onclick: simulate });
     var view3d = true, last = null, n = 0, ran = false;
     var vb2 = h('button', { class: 'lab-btn', text: '평면', onclick: function () { view3d = false; vb2.classList.add('on'); vb3.classList.remove('on'); if (last) animate.apply(null, last.concat([true])); else idle(); } });
@@ -37,7 +70,7 @@
     var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate.apply(null, last); } });
     var cv = h('canvas', { class: 'lab-simcv', 'aria-label': '시뮬레이션 화면' }), res = h('table', { class: 'lab-tbl lab-res' });
     var log = h('table', { class: 'lab-tbl lab-log' }, [h('tr', {}, ['회', 'v1(km/h)', 'v2(km/h)', '반발계수 e', 'μ', '견인계수 f1', 'f2', '1번 오차(m)', '2번 오차(m)'].map(function (t) { return h('th', { text: t }); }))]);
-    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), condBox, gate, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
+    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, gate, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
     var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '보기' }), vb2, vb3, h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log, h('div', { class: 'lab-toolbar' }, [h('button', { class: 'lab-btn', text: '기록 지우기', onclick: function () { if (!W.confirm('이 사건의 시도 기록을 지울까요?')) return; logs = []; n = 0; L.store.set('simlog-' + c.code, '[]'); while (log.rows.length > 1) log.deleteRow(1); } })])]);
     root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
     function val(k) { return parseFloat(inp[k].value); }
