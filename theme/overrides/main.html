@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {%- if config.extra.langs_on %}
+  {%- set path = page.url if page and page.url and page.url != '404.html' else '' %}
+  {%- for l in ['ko'] + config.extra.langs_on %}
+  <link rel="alternate" hreflang="{{ l }}" href="{{ config.extra.lang_base[l] ~ path }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ config.extra.lang_base['ko'] ~ path }}">
+  {%- endif %}
+  {% if page.meta and page.meta.chap %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": page.title, "description": page.meta.description, "inLanguage": "ko", "url": page.canonical_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon OH"}, "isPartOf": {"@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "url": config.site_url}, "citation": page.meta.cites} | tojson }}</script>
+  {% elif page.meta and page.meta.home %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "alternateName": "Crash/Collision Investigation and Reconstruction Handbook", "description": config.site_description, "inLanguage": "ko", "url": config.site_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon OH"}, "isPartOf": {"@type": "BookSeries", "name": "MoM — Manual of Manuals"}} | tojson }}</script>
+  {% endif %}
+  {% if config.extra.google_site_verification %}<meta name="google-site-verification" content="{{ config.extra.google_site_verification }}">{% endif %}
+  {% if config.extra.naver_site_verification %}<meta name="naver-site-verification" content="{{ config.extra.naver_site_verification }}">{% endif %}
+  {% if config.extra.bing_site_verification %}<meta name="msvalidate.01" content="{{ config.extra.bing_site_verification }}">{% endif %}
+  <meta name="claude:search" content="MoM(Manual of Manuals) · 교통사고 조사·재구성 핸드북 웹판입니다. 현장 조사·차량 감식·EDR·영상·재구성·법정을 Part별로 읽고, 브라우저 연습 시뮬레이터로 실습한다. MoM 시리즈와 같은 문서형 디자인.">
+{% endblock %}
+{% block announce %}
+  <p class="mom-notice">이 사이트와 책은 저자 개인의 저작물이며 저작권법에 의해 보호받습니다.</p>
+{% endblock %}
+{% block content %}
+  {% if page.meta.chap %}
+    <header class="ch-open">
+      <div class="ch-num" aria-hidden="true">{{ page.meta.chap }}</div>
+      <div class="ch-meta">
+        <p class="ch-part"><i style="background:{{ page.meta.pcolor }}"></i>Part {{ page.meta.part }} · {{ page.meta.partname }}</p>
+        <p class="ch-lv" aria-label="이 장의 수준"><span class="lv"><b>{{ page.meta.level }}</b>{{ page.meta.uk }} · {{ page.meta.iai }}</span></p>
+      </div>
+    </header>
+  {% elif page.meta.kicker %}
+    <p class="kicker">{{ page.meta.kicker }}</p>
+  {% endif %}
+  {{ super() }}
+  {% if page.meta.home %}{% include "partials/series.html" %}{% endif %}
+  {% if page.meta.source_file %}
+    <p class="src-note">{% if page.meta.unk %}이 장에 남은 [확인 필요] {{ page.meta.unk }}곳{% endif %}</p>
+  {% endif %}
+{% endblock %}
+{% block scripts %}
+  {{ super() }}
+  <script data-goatcounter="https://momhandbook.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{% endblock %}

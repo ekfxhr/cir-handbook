@@ -1,0 +1,10 @@
+docs/
+dist/
+shots/
+.build.log
+__pycache__/
+shots/
+docs_en/
+docs_es/
+mkdocs.en.yml
+mkdocs.es.yml

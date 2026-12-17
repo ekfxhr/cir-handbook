@@ -1,0 +1,19 @@
+{#- 언어 메뉴: 표지가 아니라 같은 쪽의 다른 언어판으로 간다(시리즈 주소·연결 규격 v1). -#}
+{%- set path = page.url if page and page.url and page.url != '404.html' else '' -%}
+<div class="md-header__option">
+  <div class="md-select">
+    {% set icon = config.theme.icon.alternate or "material/translate" %}
+    <button class="md-header__button md-icon" aria-label="{{ lang.t('select.language') }}">
+      {% include ".icons/" ~ icon ~ ".svg" %}
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        {% for l in ['ko'] + config.extra.langs_on %}
+          <li class="md-select__item">
+            <a href="{{ config.extra.lang_base[l] ~ path }}" hreflang="{{ l }}" lang="{{ l }}" class="md-select__link">{{ config.extra.lang_names[l] }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>

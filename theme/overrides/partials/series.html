@@ -1,0 +1,100 @@
+{# MoM 시리즈 배너: 세 사이트(mom-handbook·csr-handbook·dfi-handbook)가 같은 파일을 쓴다. 자기 사이트 배너는 자동으로 빠진다. #}
+{% set su = config.site_url or '' %}
+<nav class="mom-series" aria-label="MoM 시리즈">
+  <p class="ms-h">MoM 시리즈</p>
+  {% if 'mom-handbook' not in su %}
+  <a class="ms-card" href="https://ekfxhr.github.io/mom-handbook/">
+    <svg viewBox="0 0 240 132" role="img" aria-label="잠재지문·혈흔 현출 시약 핸드북">
+      <defs>
+        <linearGradient id="msg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f2fc"/><stop offset="1" stop-color="#e6ddf5"/></linearGradient>
+        <clipPath id="msc0"><rect width="240" height="132" rx="4"/></clipPath>
+      </defs>
+      <g clip-path="url(#msc0)">
+        <rect width="240" height="132" fill="url(#msg0)"/>
+        <g stroke-linecap="round" stroke-width="5">
+          <path d="M150 30H196" stroke="#5b3fd6"/><path d="M168 42H226" stroke="#2f8fd0"/>
+          <path d="M160 54H210" stroke="#1aa37a"/><path d="M186 66H240" stroke="#7cc24a"/>
+          <path d="M176 78H232" stroke="#e8a317"/><path d="M196 90H240" stroke="#e5602b"/>
+          <path d="M146 102H182" stroke="#7a4fe0" opacity=".45"/><path d="M204 114H240" stroke="#c9372c"/>
+        </g>
+        <path d="M188 18V126" stroke="#1b1b1f" stroke-width="1.2"/>
+        <rect x="172" y="10" width="32" height="12" rx="2" fill="#fff" stroke="#1b1b1f" stroke-width=".8"/>
+        <text x="188" y="19" text-anchor="middle" font-size="7" font-weight="700" fill="#1b1b1f" font-family="var(--mom-sans)">450 nm</text>
+        <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#6f5a9c" font-family="var(--mom-sans)">MoM · REAGENTS</text>
+        <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">잠재지문·혈흔</text>
+        <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">시약 핸드북</text>
+      </g>
+    </svg>
+  </a>
+  {% endif %}
+  {% if 'csr-handbook' not in su %}
+  <a class="ms-card" href="https://ekfxhr.github.io/csr-handbook/">
+    <svg viewBox="0 0 240 132" role="img" aria-label="현장감식 핸드북">
+      <defs>
+        <linearGradient id="msg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcf4e4"/><stop offset="1" stop-color="#f2e0bd"/></linearGradient>
+        <clipPath id="msc1"><rect width="240" height="132" rx="4"/></clipPath>
+      </defs>
+      <g clip-path="url(#msc1)">
+        <rect width="240" height="132" fill="url(#msg1)"/>
+        <g opacity=".35" stroke="#d9ccb4" stroke-width=".6">
+          <path d="M0 22H240M0 44H240M0 66H240M0 88H240M0 110H240M40 0V132M80 0V132M120 0V132M160 0V132M200 0V132"/>
+        </g>
+        <path d="M44 112 c-4 -14 8 -20 4 -32 m6 34 c-3 -12 9 -18 5 -30" fill="none" stroke="#a8842a" stroke-width="1" opacity=".5" stroke-dasharray="2 3"/>
+        <g transform="translate(20 92)">
+          <path d="M0 26 L10 0 L20 26 Z" fill="#f2c200"/><path d="M10 0 L20 26 L24 24 L13 0 Z" fill="#c79d00"/>
+          <text x="10" y="21" text-anchor="middle" font-size="11" font-weight="800" fill="#111" font-family="var(--mom-sans)">1</text>
+        </g>
+        <g transform="translate(176 104) rotate(-34)">
+          <rect x="-130" y="-11" width="260" height="22" fill="#f2c200"/>
+          <rect x="-130" y="-11" width="260" height="2.5" fill="#111" opacity=".85"/><rect x="-130" y="8.5" width="260" height="2.5" fill="#111" opacity=".85"/>
+          <text x="0" y="4.2" text-anchor="middle" font-size="9.5" font-weight="800" letter-spacing="1.2" fill="#111" font-family="var(--mom-sans)">POLICE LINE · DO NOT CROSS · POLICE LINE · DO NOT CROSS</text>
+        </g>
+        <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#8a7a5c" font-family="var(--mom-sans)">MoM · CRIME SCENE</text>
+        <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">현장감식</text>
+        <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">핸드북</text>
+      </g>
+    </svg>
+  </a>
+  {% endif %}
+  {% if 'dfi-handbook' not in su %}
+  <a class="ms-card" href="https://ekfxhr.github.io/dfi-handbook/">
+    <svg viewBox="0 0 240 132" role="img" aria-label="디지털포렌식 수사 핸드북">
+      <defs>
+        <linearGradient id="msg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef1fb"/><stop offset="1" stop-color="#d8def5"/></linearGradient>
+        <clipPath id="msc2"><rect width="240" height="132" rx="4"/></clipPath>
+        <clipPath id="mslens"><circle cx="186" cy="66" r="27"/></clipPath>
+      </defs>
+      <g clip-path="url(#msc2)">
+        <rect width="240" height="132" fill="url(#msg2)"/>
+        <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#2f6f97" opacity=".28">
+          <text x="150" y="16">0000 89 50 4E 47 0D 0A 1A 0A</text>
+          <text x="150" y="28">0010 00 00 00 0D 49 48 44 52</text>
+          <text x="150" y="40">0020 FF D8 FF E1 45 78 69 66</text>
+          <text x="150" y="52">0030 50 4B 03 04 14 00 06 00</text>
+          <text x="150" y="64">0040 25 50 44 46 2D 31 2E 37</text>
+          <text x="150" y="76">0050 53 51 4C 69 74 65 20 66</text>
+          <text x="150" y="88">0060 6F 72 6D 61 74 20 33 00</text>
+          <text x="150" y="100">0070 E4 B8 AD 7F 45 4C 46 02</text>
+          <text x="150" y="112">0080 D0 CF 11 E0 A1 B1 1A E1</text>
+          <text x="150" y="124">0090 00 01 00 00 00 FF 3C 21</text>
+        </g>
+        <g clip-path="url(#mslens)">
+          <circle cx="186" cy="66" r="27" fill="#ffffff"/>
+          <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#1d5f8a" text-anchor="middle">
+            <text x="186" y="57">50 4B 03</text><text x="186" y="70" fill="#0f8a5f">25 50 44</text><text x="186" y="83">53 51 4C</text>
+          </g>
+        </g>
+        <circle cx="186" cy="66" r="27" fill="none" stroke="#2b4a63" stroke-width="3"/>
+        <path d="M205 85 L222 102" stroke="#2b4a63" stroke-width="6" stroke-linecap="round"/>
+        <g transform="translate(16 92)">
+          <rect width="70" height="18" rx="3" fill="#ffffff" stroke="#0f8a5f" stroke-width="1"/>
+          <text x="8" y="12.5" font-size="8.5" font-weight="700" fill="#0f8a5f" font-family="ui-monospace, Menlo, Consolas, monospace">SHA-256 ✓</text>
+        </g>
+        <text x="16" y="26" font-size="9" letter-spacing=".8" fill="#5d7a92" font-family="var(--mom-sans)">MoM · DIGITAL FORENSICS</text>
+        <text x="16" y="52" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">디지털포렌식</text>
+        <text x="16" y="75" font-size="19" font-weight="800" fill="#1b1b1f" font-family="var(--mom-sans)">수사 핸드북</text>
+      </g>
+    </svg>
+  </a>
+  {% endif %}
+</nav>
