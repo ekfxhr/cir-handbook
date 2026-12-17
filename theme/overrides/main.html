@@ -8,9 +8,9 @@
   <link rel="alternate" hreflang="x-default" href="{{ config.extra.lang_base['ko'] ~ path }}">
   {%- endif %}
   {% if page.meta and page.meta.chap %}
-  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": page.title, "description": page.meta.description, "inLanguage": "ko", "url": page.canonical_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon OH"}, "isPartOf": {"@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "url": config.site_url}, "citation": page.meta.cites} | tojson }}</script>
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": page.title, "description": page.meta.description, "inLanguage": "ko", "url": page.canonical_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon Oh"}, "isPartOf": {"@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "url": config.site_url}, "citation": page.meta.cites} | tojson }}</script>
   {% elif page.meta and page.meta.home %}
-  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "alternateName": "Crash/Collision Investigation and Reconstruction Handbook", "description": config.site_description, "inLanguage": "ko", "url": config.site_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon OH"}, "isPartOf": {"@type": "BookSeries", "name": "MoM — Manual of Manuals"}} | tojson }}</script>
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Book", "name": "MoM — 교통사고 조사·재구성 핸드북", "alternateName": "Crash/Collision Investigation and Reconstruction Handbook", "description": config.site_description, "inLanguage": "ko", "url": config.site_url, "author": {"@type": "Person", "name": "오익준", "alternateName": "Ikjoon Oh"}, "isPartOf": {"@type": "BookSeries", "name": "MoM — Manual of Manuals"}} | tojson }}</script>
   {% endif %}
   {% if config.extra.google_site_verification %}<meta name="google-site-verification" content="{{ config.extra.google_site_verification }}">{% endif %}
   {% if config.extra.naver_site_verification %}<meta name="naver-site-verification" content="{{ config.extra.naver_site_verification }}">{% endif %}

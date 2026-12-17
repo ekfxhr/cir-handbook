@@ -35,7 +35,7 @@
     bank.appendChild(tb); root.appendChild(bank); root.appendChild(out);
     function render(c) {
       out.innerHTML = '';
-      out.appendChild(h('p', { class: 'lab-kicker', html: '<b>' + c.code + '</b> · ' + c.typeName + ' · ' + c.levelName }));
+      out.appendChild(h('p', { class: 'lab-kicker', html: '<b>' + c.code + '</b> · ' + c.typeName + ' · ' + c.levelName + ' <span class="lab-badge">교육용 가상 값</span>' }));
       out.appendChild(h('h2', { text: c.title }));
       out.appendChild(h('h3', { text: '사건 개요' }));
       out.appendChild(h('ul', {}, c.brief.map(function (b) { return h('li', { text: b }); })));

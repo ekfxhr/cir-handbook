@@ -256,7 +256,7 @@
   function theme() { var s = getComputedStyle(document.body); return { ink: s.getPropertyValue('--mom-ink').trim() || '#1d1a21', mut: s.getPropertyValue('--mom-mut').trim() || '#5f5868', rule: s.getPropertyValue('--mom-rule').trim() || '#e4e0e8', pan: s.getPropertyValue('--mom-pan').trim() || '#f6f4f8', paper: s.getPropertyValue('--mom-paper').trim() || '#fff', acc: s.getPropertyValue('--mom-acc').trim() || '#2d5f8f' }; }
   function caseBar(el, c, tool) {
     if (!el) return;
-    el.innerHTML = c ? '<span class="lab-case-code">' + c.code + '</span><span>' + c.typeName + ' · ' + c.levelName + ' — ' + c.title + '</span><a href="case.html#c=' + c.code + '">사건 기록으로</a>'
+    el.innerHTML = c ? '<span class="lab-case-code">' + c.code + '</span><span class="lab-badge">교육용 가상 값</span><span>' + c.typeName + ' · ' + c.levelName + ' — ' + c.title + '</span><a href="case.html#c=' + c.code + '">사건 기록으로</a>'
       : '<span>불러온 사건이 없다.</span><a href="case.html">사건 생성기에서 사건을 고른다</a>';
   }
   W.CIRLab = { impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
