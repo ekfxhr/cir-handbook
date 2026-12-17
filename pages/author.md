@@ -1,6 +1,6 @@
 ---
 title: 저자 소개
-description: "MoM 교통사고 조사·재구성 핸드북 저자 오익준(Ikjoon Oh) — 서울지방경찰청 과학수사계 행동과학분석실장·현장감식실장 역임."
+description: "MoM 교통사고 조사·재구성 핸드북 저자 오익준(Ikjoon Oh) — 전 서울경찰청 범죄분석실·과학수사실장."
 ---
 
 # 저자 소개
@@ -9,7 +9,7 @@ description: "MoM 교통사고 조사·재구성 핸드북 저자 오익준(Ikjo
 <img class="author-photo" src="../assets/img-site/author-ikjoon-oh.jpg" alt="저자 오익준" width="180" height="231" loading="lazy">
 <div class="author-head" markdown>
 <p class="author-name">오익준 <span>Ikjoon Oh</span></p>
-<p class="author-role">전 서울지방경찰청 과학수사계 행동과학분석실장·현장감식실장</p>
+<p class="author-role">전 서울경찰청 범죄분석실·과학수사실장</p>
 </div>
 </div>
 
