@@ -162,6 +162,15 @@ def main():
             cells += (f'<li><a href="{url[code]}">{inner}</a></li>' if code in drafts
                       else f'<li><span class="life-todo">{inner}<em>준비 중</em></span></li>')
         cols.append(f'<section class="life-part" id="part-{p["chapters"][0]["n"]:02d}" style="--pc:{c}"><h3><span class="pn">Part {p["roman"]}</span>{html.escape(p["name"])}</h3><ol>{cells}</ol></section>')
+    # Part Ⅴ 연습실: 장과 같은 모양의 열
+    labs = [('case', '사건 생성기·문제 은행'), ('scene', '현장 측정'), ('sled', '견인 시험'), ('video', '영상 속도 분석'),
+            ('edr', 'EDR 판독'), ('calc', '재구성 계산기'), ('sim', '충돌 시뮬레이터')]
+    lc = '#2f7d6d'; cells = ''
+    for i, (slug, title) in enumerate(labs, 1):
+        cells += (f'<li><a href="lab/{slug}.html"><span class="n">L{i}</span><span class="t">{html.escape(title)}</span>'
+                  f'<span class="lvl">연습</span></a></li>')
+    cols.append(f'<section class="life-part" id="part-lab" style="--pc:{lc}"><h3><span class="pn">Part Ⅴ</span>'
+                f'<a class="life-ph" href="lab/index.html">연습실</a></h3><ol>{cells}</ol></section>')
     life = '<div class="life" aria-label="출동에서 법정까지 순서로 놓은 장 목록">' + ''.join(cols) + '</div>'
     front = ''.join(li(f['code'], '', f['title']) for f in toc['front'])
     app = ''.join(li(a['code'], a['code'], a['title']) for a in toc['appendix'])

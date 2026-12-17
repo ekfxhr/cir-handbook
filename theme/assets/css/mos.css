@@ -427,6 +427,7 @@ body { word-break: keep-all; overflow-wrap: anywhere; }
 .life-part .life-todo { background: transparent; border: 1px dashed color-mix(in srgb, var(--pc) 35%, transparent); color: var(--mom-mut); }
 .life-part .n { display: block; font-weight: 700; color: var(--pc); font-size: .6rem; }
 .life-part .t { display: block; font-size: .64rem; }
+.md-typeset .life-part h3 a.life-ph { display: inline; padding: 0; background: none; color: inherit; }
 .life-part .lvl { display: block; font-size: .55rem; color: var(--mom-mut); margin-top: .15rem; }
 .life-part .life-todo em { display: block; font-style: normal; font-size: .52rem; margin-top: .1rem; }
 @media (max-width: 76em) { .life { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 1.1rem; } }

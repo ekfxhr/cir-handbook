@@ -14,15 +14,3 @@ home: true
 </div>
 {{COVER_LIFE}}
 </div>
-
-<section class="home-toc" aria-labelledby="toc-h">
-<h2 id="toc-h">연습실</h2>
-<div class="lab-cards">
-<a href="lab/case.html"><b>사건 생성기·문제 은행</b><span>사건 번호로 시나리오를 받는다.</span></a>
-<a href="lab/scene.html"><b>현장 측정</b><span>흔적과 차량 위치를 재고 기록한다.</span></a>
-<a href="lab/video.html"><b>영상 속도 분석</b><span>프레임을 넘겨 속도를 범위로 구한다.</span></a>
-<a href="lab/edr.html"><b>EDR 판독</b><span>사전 사고 자료와 속도 변화량을 읽는다.</span></a>
-<a href="lab/calc.html"><b>재구성 계산기</b><span>스키드·곡선·낙하·운동량·시간–거리.</span></a>
-<a href="lab/sim.html"><b>충돌 시뮬레이터</b><span>입력 조건표를 채워 충돌을 다시 돌린다.</span></a>
-</div>
-</section>
