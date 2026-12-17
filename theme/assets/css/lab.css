@@ -125,3 +125,5 @@ body:has(.lab-app) .md-typeset>p{max-width:46rem}
 .lab-simside .lab-form label small{grid-column:1;margin:0}
 .md-typeset [data-lab]{max-width:none!important;width:100%}
 .lab-badge{font-size:.66rem;font-weight:700;padding:.1rem .45rem;border-radius:4px;background:#fbeee5;color:#9c4f24;border:1px solid #ecc7ad}
+.lab-simside .lab-toolbar{position:sticky;bottom:-.7rem;background:var(--lab-panel);padding:.5rem 0;margin-bottom:-.2rem;z-index:2;border-top:1px solid var(--lab-line)}
+.lab-form em{white-space:nowrap}

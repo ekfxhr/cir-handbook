@@ -135,7 +135,7 @@
     }
     function lab(t, p, T) { if (!t) return; ctx.font = '600 11px ' + getComputedStyle(D.body).fontFamily; var tw = ctx.measureText(t).width, x = X(p[0]) + 9, y = Y(p[1]) - 18; ctx.fillStyle = 'rgba(255,255,255,.88)'; W.LabDraw.rr(ctx, x - 4, y, tw + 8, 16, 4); ctx.fill(); ctx.fillStyle = '#1d1a21'; ctx.textBaseline = 'middle'; ctx.fillText(t, x, y + 8); ctx.textBaseline = 'alphabetic'; }
     var hov = null;
-    function near(px, py) { var best = null, bd = 14; snaps.forEach(function (s) { var d = Math.hypot(X(s.p[0]) - px, Y(s.p[1]) - py); if (d < bd) { bd = d; best = s; } }); return best; }
+    function near(px, py) { var best = null, bd = 14; snaps.forEach(function (s) { var k = s.f.kind, pri = (k === 'gouge' || k === 'veh' || k === 'ref' || k === 'pole') ? 10 : 0, d = Math.hypot(X(s.p[0]) - px, Y(s.p[1]) - py); if (d < 14 + pri && d - pri < bd) { bd = d - pri; best = s; } }); return best; }
     function nm(s) { return s.f.label; }
     var drag = null;
     cv.addEventListener('pointerdown', function (e) { drag = { x: e.offsetX, y: e.offsetY, ox: ox, oy: oy, moved: false }; cv.setPointerCapture(e.pointerId); });

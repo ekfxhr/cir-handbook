@@ -12,10 +12,10 @@
       ['m1', '1번 차 질량(제원+탑승자)', 'kg', '사건 개요'], ['m2', '2번 차 질량(제원+탑승자)', 'kg', '사건 개요'],
       ['l1', '1번 차 길이(그림용)', 'm', '제원'], ['w1', '1번 차 폭(그림용)', 'm', '제원'], ['l2', '2번 차 길이(그림용)', 'm', '제원'], ['w2', '2번 차 폭(그림용)', 'm', '제원'],
       ['a1', '1번 차 진입 각도(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'], ['a2', '2번 차 진입 각도(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'],
-      ['al', '접촉면 법선 각도(1번 → 2번)', '°', '차량 감식'],
+      ['al', '접촉면 법선 각도(1번 → 2번, 동쪽 0°, 반시계 +)', '°', '차량 감식'],
       ['f1', '1번 차 충돌 후 견인계수', '', '견인 시험(평균)'], ['f2', '2번 차 충돌 후 견인계수', '', '견인 시험(평균)'],
-      ['d1', '충돌 지점 → 1번 차 정지 거리', 'm', '현장 측정'], ['b1', '충돌 지점 → 1번 차 정지 각도', '°', '현장 측정'],
-      ['d2', '충돌 지점 → 2번 차 정지 거리', 'm', '현장 측정'], ['b2', '충돌 지점 → 2번 차 정지 각도', '°', '현장 측정']
+      ['d1', '충돌 지점 → 1번 차 정지 거리', 'm', '현장 측정'], ['b1', '충돌 지점 → 1번 차 정지 각도(동쪽 0°, 반시계 +)', '°', '현장 측정'],
+      ['d2', '충돌 지점 → 2번 차 정지 거리', 'm', '현장 측정'], ['b2', '충돌 지점 → 2번 차 정지 각도(동쪽 0°, 반시계 +)', '°', '현장 측정']
     ];
     var TRY = [['v1', '1번 차 충돌 속도', 'km/h', 50], ['v2', '2번 차 충돌 속도', 'km/h', 50], ['e', '반발계수(연습용 범위 0–0.3)', '', 0.1], ['mu', '차량 간 마찰(연습용 범위 0.3–0.7)', '', 0.5]];
     // 값의 범위: [최소, 최대, 이름]. 각도는 범위 없이 0–360°로 맞춘다
@@ -26,17 +26,17 @@
     function ang(k) { var v = parseFloat(inp[k].value) % 360; return v < 0 ? v + 360 : v; }
     var saved = {}; try { saved = JSON.parse(L.store.get('sim-' + c.code) || '{}'); } catch (e) { }
     var inp = {};
-    function field(x, cls) { var i = h('input', { type: 'number', step: 'any', value: saved[x[0]] != null ? saved[x[0]] : (x[3] != null && typeof x[3] === 'number' ? x[3] : '') }); inp[x[0]] = i; i.addEventListener('input', state); return h('label', { class: cls || '' }, [h('span', { text: x[1] }), i, h('em', { text: x[2] }), typeof x[3] === 'string' ? h('small', { text: x[3] }) : null]); }
+    function field(x, cls) { var i = h('input', { type: 'number', step: 'any', value: saved[x[0]] != null ? saved[x[0]] : (x[3] != null && typeof x[3] === 'number' ? x[3] : '') }); inp[x[0]] = i; i.addEventListener('input', state); i.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && !run.disabled) { ev.preventDefault(); simulate(); } }); return h('label', { class: cls || '' }, [h('span', { text: x[1] }), i, h('em', { text: x[2] }), typeof x[3] === 'string' ? h('small', { text: x[3] }) : null]); }
     var condBox = h('div', { class: 'lab-form lab-cond' }, COND.map(function (x) { return field(x); }));
     var tryBox = h('div', { class: 'lab-form' }, TRY.map(function (x) { return field(x); }));
     var gate = h('p', { class: 'lab-gate' });
     var run = h('button', { class: 'lab-btn lab-btn-p', text: '▶ 실행', onclick: simulate });
-    var view3d = true, last = null, n = 0;
+    var view3d = true, last = null, n = 0, ran = false;
     var vb2 = h('button', { class: 'lab-btn', text: '평면', onclick: function () { view3d = false; vb2.classList.add('on'); vb3.classList.remove('on'); if (last) animate.apply(null, last.concat([true])); else idle(); } });
     var vb3 = h('button', { class: 'lab-btn on', text: '입체', onclick: function () { view3d = true; vb3.classList.add('on'); vb2.classList.remove('on'); if (last) animate.apply(null, last.concat([true])); else idle(); } });
     var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate.apply(null, last); } });
     var cv = h('canvas', { class: 'lab-simcv', 'aria-label': '시뮬레이션 화면' }), res = h('table', { class: 'lab-tbl lab-res' });
-    var log = h('table', { class: 'lab-tbl lab-log' }, [h('tr', {}, ['회', 'v1', 'v2', 'e', 'μ', '1번 오차', '2번 오차'].map(function (t) { return h('th', { text: t }); }))]);
+    var log = h('table', { class: 'lab-tbl lab-log' }, [h('tr', {}, ['회', 'v1(km/h)', 'v2(km/h)', '반발계수 e', '차량 간 마찰 μ', '1번 오차(m)', '2번 오차(m)'].map(function (t) { return h('th', { text: t }); }))]);
     var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), condBox, gate, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
     var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '보기' }), vb2, vb3, h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log]);
     root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
@@ -49,6 +49,7 @@
       var probs = [];
       [[condBox, COND], [tryBox, TRY]].forEach(function (g) { g[0].querySelectorAll('label').forEach(function (lb, i) { var b = bad(g[1][i][0]); lb.classList.toggle('miss', !!b); if (b) probs.push(g[1][i][1] + ' — ' + b); }); });
       run.disabled = probs.length > 0;
+      if (ran) { ran = false; res.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
       gate.textContent = probs.length ? '실행 전에 고칠 칸 ' + probs.length + '개: ' + probs.slice(0, 3).join(' · ') + (probs.length > 3 ? ' 외' : '') : '조건표 완성';
       gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
     }
@@ -62,14 +63,15 @@
       var P = [0, 0], out = [o.u1, o.u2].map(function (u, i) { var s = Math.hypot(u[0], u[1]), f = val(i ? 'f2' : 'f1'), dd = s * s / (2 * G * f); return { u: u, s: s, d: dd, rest: s > 0 ? [dd * u[0] / s, dd * u[1] / s] : [0, 0], t: s / (G * f) }; });
       var tgt = [[val('d1') * Math.cos(ang('b1') * d), val('d1') * Math.sin(ang('b1') * d)], [val('d2') * Math.cos(ang('b2') * d), val('d2') * Math.sin(ang('b2') * d)]];
       var err = out.map(function (q, i) { return Math.hypot(q.rest[0] - tgt[i][0], q.rest[1] - tgt[i][1]); });
+      var dang = out.map(function (q, i) { var a = Math.atan2(q.rest[1], q.rest[0]) - Math.atan2(tgt[i][1], tgt[i][0]); a = Math.atan2(Math.sin(a), Math.cos(a)); return r2(Math.abs(a) / d, 1); });
       var soft = Object.keys(SOFT).filter(function (k) { return val(k) < SOFT[k][0] || val(k) > SOFT[k][1]; }).map(function (k) { return (k === 'e' ? '반발계수 ' : '차량 간 마찰 ') + val(k); });
       res.innerHTML = '';
       [['1번 차 충돌 직후 속도·방향', r2(q2k(out[0].s), 1) + ' km/h · ' + r2(Math.atan2(out[0].u[1], out[0].u[0]) / d, 1) + '°'], ['2번 차 충돌 직후 속도·방향', r2(q2k(out[1].s), 1) + ' km/h · ' + r2(Math.atan2(out[1].u[1], out[1].u[0]) / d, 1) + '°'],
-        ['1번 차 정지 위치 오차', r2(err[0], 2) + ' m (동 ' + sg(out[0].rest[0] - tgt[0][0]) + ' m, 북 ' + sg(out[0].rest[1] - tgt[0][1]) + ' m)'], ['2번 차 정지 위치 오차', r2(err[1], 2) + ' m (동 ' + sg(out[1].rest[0] - tgt[1][0]) + ' m, 북 ' + sg(out[1].rest[1] - tgt[1][1]) + ' m)'],
+        ['1번 차 정지 위치 오차', r2(err[0], 2) + ' m (동 ' + sg(out[0].rest[0] - tgt[0][0]) + ' m, 북 ' + sg(out[0].rest[1] - tgt[0][1]) + ' m, 방향 차이 ' + dang[0] + '°)'], ['2번 차 정지 위치 오차', r2(err[1], 2) + ' m (동 ' + sg(out[1].rest[0] - tgt[1][0]) + ' m, 북 ' + sg(out[1].rest[1] - tgt[1][1]) + ' m, 방향 차이 ' + dang[1] + '°)'],
         ['판정', err[0] < 0.5 && err[1] < 0.5 ? '두 차 모두 허용 오차(0.5 m) 안 — 이 범위에 드는 속도 조합은 여럿일 수 있다' : '허용 오차 밖 — 시험 값을 조정한다']].concat(soft.length ? [['연습 범위', soft.join(' · ') + ' — 연습용 범위 밖 값으로 계산했다']] : [])
         .forEach(function (p) { res.appendChild(h('tr', {}, [h('th', { text: p[0] }), h('td', { text: p[1] })])); });
       n++; var row = [n, val('v1'), val('v2'), val('e'), val('mu'), r2(err[0], 2), r2(err[1], 2)]; logRow(row); logs.push(row); L.store.set('simlog-' + c.code, JSON.stringify(logs.slice(-200)));
-      animate(V1, V2, out, tgt);
+      ran = true; animate(V1, V2, out, tgt);
     }
     function q2k(s) { return s * 3.6; }
     function sg(x) { x = r2(x, 2); return (x > 0 ? '+' : '') + x; }
