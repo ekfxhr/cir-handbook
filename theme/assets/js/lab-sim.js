@@ -297,7 +297,7 @@
         if (A.length < 20) { row('속도 범위', '맞은 표본이 ' + A.length + '개뿐이다 — 시험 값을 먼저 현장에 맞춘 뒤 다시 구한다'); mcBox.appendChild(t); return; }
         function pc(arr, f) { arr = arr.slice().sort(function (x, y) { return x - y; }); return arr[Math.floor(f * (arr.length - 1))]; }
         function band(key, sc, dg) { var a = A.map(function (o) { return key(o) * sc; }); return r2(pc(a, 0.05), dg) + ' – ' + r2(pc(a, 0.95), dg) + ' (가운데 ' + r2(pc(a, 0.5), dg) + ')'; }
-        row('속도 범위(4단계)', '측정값을 오차 분포에서 ' + N + '번 뽑아 정지 위치에 다시 맞춘 결과, 위치 0.5 m·방향 10° 안으로 맞은 표본 ' + A.length + '개');
+        row('속도 범위(4단계)', '교육용 가정 오차 — 실제 감정 범위 아님. 측정값을 오차 분포에서 ' + N + '번 뽑아 정지 위치에 다시 맞춘 결과, 위치 0.5 m·방향 10° 안으로 맞은 표본 ' + A.length + '개');
         row('1번 차 충돌 속도(5–95%)', band(function (o) { return o.v[0]; }, 3.6, 1) + ' km/h');
         row('2번 차 충돌 속도(5–95%)', band(function (o) { return o.v[1]; }, 3.6, 1) + ' km/h');
         row('맞은 표본의 반발계수', band(function (o) { return o.e; }, 1, 2));
