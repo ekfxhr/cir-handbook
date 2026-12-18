@@ -280,6 +280,35 @@
     var crushBox = h('div', { class: 'lab-crush' }); right.insertBefore(crushBox, res.nextSibling);
     var mcBtn = h('button', { class: 'lab-btn', text: '◆ 속도 범위 구하기(측정 오차 400회)', onclick: monte }), mcBox = h('div', { class: 'lab-mc' }), mcBar = h('div', { class: 'lab-toolbar' }, [mcBtn]);
     right.insertBefore(mcBox, crushBox.nextSibling); right.insertBefore(mcBar, mcBox);
+    /* 5단계: 공개 충돌 시험 대조 — NHTSA NCAP 정면 고정벽 56 km/h 시험 보고서 Data Sheet 13 값(미국 정부 공개 자료).
+       되튐 속도 = Δv − 충돌 속도, 흡수 에너지 = ½m(v² − 되튐²), 에너지 등가 속도 EBS = √(2E/m).
+       b0 = 8 km/h 가정, b1 = (EBS − b0)/평균 찌그러짐(사다리꼴), A·B는 3단계와 같은 식. 한 대씩 빼고 나머지 네 대 평균 b1로 그 차의 EBS를 추정한다. */
+    var NCAP = [
+      ['2023 Honda CR-V', 'v14439', 1805.5, 56.53, 67.2, [487, 611, 600, 609, 597, 435], 1612],
+      ['2019 Nissan Armada', 'v10562', 2933.0, 56.61, 63.06, [350, 470, 480, 475, 485, 302], 1524],
+      ['2025 Nissan Murano', 'v15406', 2144.0, 56.66, 67.32, [403, 431, 447, 434, 420, 422], 1220],
+      ['2023 Honda Accord', 'v15005', 1647.5, 56.24, 66.8, [315, 417, 377, 383, 405, 301], 1524],
+      ['2024 Kia Seltos', 'v15046', 1590.4, 56.55, 64.53, [353, 399, 414, 406, 397, 382], 1220]];
+    var vBox = h('div', { class: 'lab-mc' }), vBtn = h('button', { class: 'lab-btn', text: '◇ 공개 충돌 시험으로 모형 점검(NCAP 5건)', onclick: valid });
+    right.insertBefore(vBox, mcBox.nextSibling); right.insertBefore(h('div', { class: 'lab-toolbar' }, [vBtn]), vBox);
+    function valid() {
+      vBox.innerHTML = ''; var b0 = 8 / 3.6;
+      var R = NCAP.map(function (q) {
+        var m = q[2], v = q[3] / 3.6, vr = (q[4] - q[3]) / 3.6, E = 0.5 * m * (v * v - vr * vr), C = q[5].map(function (x) { return x / 1000; }), w = q[6] / 1000, ca = 0;
+        for (var i = 0; i < 5; i++) ca += (C[i] + C[i + 1]) / 10;
+        var ebs = Math.sqrt(2 * E / m); return { q: q, m: m, E: E, C: C, w: w, ebs: ebs, b1: (ebs - b0) / ca, vr: vr };
+      });
+      var t = h('table', { class: 'lab-tbl lab-res' }, [h('tr', {}, ['NCAP 정면 고정벽 시험(NHTSA 보고서)', '질량(kg)', '충돌 · 되튐(km/h)', '실측 EBS(km/h)', '이 차 b1(1/s)', '다른 네 대 평균 강성으로 추정한 EBS', '차이'].map(function (x) { return h('th', { text: x }); }))]);
+      var ab = 0;
+      R.forEach(function (r, i) {
+        var b1 = 0; R.forEach(function (o, j) { if (j !== i) b1 += o.b1 / 4; });
+        var A = r.m * b0 * b1 / r.w, B = r.m * b1 * b1 / r.w, est = Math.sqrt(2 * L.crushE(A, B, r.w, r.C) / r.m) * 3.6, d = est - r.ebs * 3.6; ab += Math.abs(d) / 5;
+        t.appendChild(h('tr', {}, [r.q[0] + ' (' + r.q[1] + ')', String(r.m), r2(r.q[3], 1) + ' · ' + r2(r.vr * 3.6, 1), r2(r.ebs * 3.6, 1), r2(r.b1, 1), r2(est, 1), (d >= 0 ? '+' : '') + r2(d, 1) + ' km/h (' + (d >= 0 ? '+' : '') + r2(d / r.ebs / 3.6 * 100, 0) + '%)'].map(function (x) { return h('td', { text: x }); })));
+      });
+      t.appendChild(h('tr', {}, [h('th', { text: '평균 절대 차이' }), h('td', { text: r2(ab, 1) + ' km/h', colspan: 6 })]));
+      vBox.appendChild(t);
+      vBox.appendChild(h('p', { class: 'lab-note', text: '같은 시험 속도(약 56 km/h)에서도 차마다 b1이 크게 다르다. 강성계수를 같은 차종의 시험에서 구하면 에너지가 시험값과 맞지만, 다른 차의 평균 강성을 쓰면 EBS가 차에 따라 2–35% 어긋난다(이 다섯 건 기준). 감정에서는 그 차종의 공개 시험 자료로 강성계수를 구하고, 출처를 적는다. 이 사건 차의 강성계수도 같은 방법으로 만든 교육용 값이다. b0(손상 없는 한계 속도)는 8 km/h로 가정했다.' }));
+    }
     function monte() {
       if (run.disabled) { mcBox.innerHTML = ''; mcBox.appendChild(h('p', { class: 'lab-gate no', text: '조건표를 먼저 완성한다' })); return; }
       var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; }); var Pp = F.POI;
