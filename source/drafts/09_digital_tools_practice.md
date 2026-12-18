@@ -30,7 +30,7 @@
 | 현장도면(제14조) | 평면도는 400분의 1 축척 원칙, 필요하면 입체도, 방위 표시, 가해자 진로 지점 1·2·3, 피해자 진로 지점 가·나·다, 이동 지점은 점선·정차 지점은 실선, 작성자 계급·성명 [1] | 디지털 도면도 축척·방위·부호를 같은 규칙으로 쓴다. 3D 모형은 입체도에 해당한다 |
 | 현장조사시스템(제4조의2) | 현장출동경찰관이 업무용 휴대전화로 현장도면 작성·사진 촬영 사항을 입력, 교통경찰업무관리시스템(TCS)과 연동 [1] | 휴대전화로 찍은 사진·도면도 원본으로 보존하고 입력 시각을 남긴다 |
 
-- 경찰청은 2025년부터 블랙박스 영상·현장 사진·주변 CCTV를 인공지능으로 분석해 사고 상황을 3차원으로 재구성하는 「AI 기반 교통사고 분석 시스템」 연구개발을 시작했다고 보도되었다 [7]. 이런 도구가 들어와도 결과의 근거(입력 자료, 처리, 검증)를 적어야 하는 원칙은 같다.
+- 과학기술정보통신부와 경찰청은 2025년 「치안현장 맞춤형 연구개발(폴리스랩 3.0)」의 첫해 과제로 인공지능 기반 교통사고 분석 체계 연구를 시작했다. 블랙박스, 현장 사진 같은 단편적인 정보를 종합해 사고 당시 상황을 3차원으로 재현하는 것이 목표다. 사업 기간은 2025–2030년, 투입 예정액은 약 360억 원이다 [7]. 이런 도구가 들어와도 결과의 근거(입력 자료, 처리, 검증)를 적어야 하는 원칙은 같다.
 
 ## 2. 도구 비교
 
@@ -123,7 +123,7 @@
 | 규정상 장비 | 줄자·굴림자 등(조사규칙 제3조) [1] | 기관별 | 기관별 |
 | 측정 방식 | 2점·3점 방식, 도면 400분의 1 원칙 [1] | 곡선 흔적 측정에 토털스테이션·레이저 스캔 권고 [9] | 토털스테이션·스캐너·드론을 기관별로 사용 |
 | 방법 검증 | 공개 기준 없음 | 방법 검증과 그 상태 기재 요구, 영상 속도 추정 통지 [4] [5] | 기관·인증 기준별 |
-| 연구개발 | AI 기반 교통사고 분석 시스템 연구 착수(2025) [7] | — | — |
+| 연구개발 | 인공지능 기반 교통사고 분석 체계 연구 착수(2025, 폴리스랩 3.0) [7] | — | — |
 
 ## 흔한 실수
 
@@ -170,6 +170,6 @@
 - [4] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.
 - [5] Forensic Science Regulator (2024). [Forensic science providers: validation (FSR-G-201), Issue 2](https://www.gov.uk/government/publications/forensic-science-providers-validation). GOV.UK.
 - [6] JCGM (2008). [JCGM 100:2008 Evaluation of measurement data — Guide to the expression of uncertainty in measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e). BIPM.
-- [7] 헤럴드경제 (2025. 7. 21.). [오토바이가 쾅! 알고보니 보험사기…이제는 AI가 잡아낸다](https://www.heraldk.com/article/2025072102450089073). — 경찰청 폴리스랩 3.0 신규과제 착수 보도(2차 확인: 경찰청 보도자료 원문 미확인).
+- [7] 과학기술정보통신부, 경찰청 (2025. 7. 21.). [치안현장 맞춤형 연구개발(폴리스랩3.0) 신규과제 착수보고회 개최](https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3186021). 보도자료(2025. 7. 22. 조간).
 - [8] SWGDE (2025). [Best Practices for Maintaining the Integrity of Imagery, 17-I-001-1.1](https://www.swgde.org/wp-content/uploads/2025/03/2025-03-03-Best-Practices-for-Maintaining-the-Integrity-of-Imagery-17-I-001-1.1.pdf). SWGDE.
 - [9] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — 곡선 흔적 반지름 측정.
