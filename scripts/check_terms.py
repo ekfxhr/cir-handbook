@@ -11,12 +11,13 @@ GROUPS = {
     '조사 과정 표현': [r'열지 못', r'접속(이)? 차단', r'검색 결과 없', r'URL 확보 실패', r'원문을 열'],
     '표기': [r'1회성'],
     '풀어 쓴 말(저자 금지)': [r'넘[기긴겨길]', r'거두[어었]?|거둔|거둬', r'약포지'],
+    '판단 주체(담당→저자)': [r'담당 계산', r'담당 정리', r'담당 작성', r'담당의 (추론|판단|비교|해석|정리)', r'담당이 (그림|흐름도|표로|만든)'],
 }
 for name, pats in GROUPS.items():
     hits = {}
     for dp, _, fs in os.walk(root):
         for f in fs:
-            if f.endswith(('.html', '.json')) and 'search' not in dp:
+            if f.endswith(('.html', '.json', '.svg')) and 'search' not in dp:
                 t = open(os.path.join(dp, f), encoding='utf-8', errors='ignore').read()
                 t = re.sub(r'서울청 권고문\(2013\)', '', t)  # 저자 작성 권고문(허용) — 2013 시약 매뉴얼만 금지
                 n = sum(len(re.findall(p, t)) for p in pats)
