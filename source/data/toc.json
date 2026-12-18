@@ -105,6 +105,12 @@
      "slug": "10-human-factors",
      "title": "인적 요인 — 인지·반응·시야",
      "level": "관리자"
+    },
+    {
+     "n": 11,
+     "slug": "11-reconstruction-experiments",
+     "title": "사고 재현실험 — 설계·측정·보고",
+     "level": "관리자"
     }
    ]
   },
@@ -114,14 +120,14 @@
    "color": "#5f5868",
    "chapters": [
     {
-     "n": 11,
-     "slug": "11-court-case-law",
+     "n": 12,
+     "slug": "12-court-case-law",
      "title": "법정 제출과 판례",
      "level": "관리자"
     },
     {
-     "n": 12,
-     "slug": "12-training-development",
+     "n": 13,
+     "slug": "13-training-development",
      "title": "교육 체계와 국내 발전 과제",
      "level": "관리자"
     }
