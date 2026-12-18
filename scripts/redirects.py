@@ -1,12 +1,16 @@
-"""옛 장 주소를 새 주소로 자동 연결하는 작은 HTML을 dist/에 쓴다(2026-12-18 차례 13장→15장 재편).
+"""옛 장 주소를 새 주소로 자동 연결하는 작은 HTML을 dist/에 쓴다(2026-12-18 차례 13장→15장→16장 재편).
 
 옛 주소는 이미 게시·인용되었으므로 지우지 않는다. 장 번호를 또 바꾸면 여기에 줄을 더한다.
 """
 import os, sys, html
 
 REDIRECTS = {
-    'book/07-speed-momentum.html': 'book/09-speed-momentum.html',
-    'book/11-reconstruction-experiments.html': 'book/13-reconstruction-experiments.html',
+    # 2026-12-18 13장→15장 재편 때 옮긴 주소(이어서 16장 재편으로 새 주소 갱신)
+    'book/07-speed-momentum.html': 'book/10-speed-momentum.html',
+    'book/11-reconstruction-experiments.html': 'book/14-reconstruction-experiments.html',
+    # 2026-12-18 15장→16장 재편(8장 고의·위장 사고 판별 조사 신설)
+    'book/09-speed-momentum.html': 'book/10-speed-momentum.html',
+    'book/13-reconstruction-experiments.html': 'book/14-reconstruction-experiments.html',
 }
 
 PAGE = '''<!doctype html>

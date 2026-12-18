@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18",
+ "version": "2026-12-18b",
  "levels": {
   "입문": {
    "uk": "IPTM 현장 조사(At-Scene)",
@@ -54,7 +54,7 @@
   },
   {
    "roman": "Ⅱ",
-   "name": "차량·디지털 증거와 수사",
+   "name": "차량·디지털 증거와 특수 사고 조사",
    "color": "#2d5f8f",
    "chapters": [
     {
@@ -78,12 +78,18 @@
     {
      "n": 7,
      "slug": "07-hit-and-run",
-     "title": "뺑소니(도주) 사고 수사",
+     "title": "도주 사고 조사 — 가해 차량 특정 증거",
      "level": "실무"
     },
     {
      "n": 8,
-     "slug": "08-digital-tools-practice",
+     "slug": "08-staged-crash",
+     "title": "고의·위장 사고 판별 조사",
+     "level": "실무"
+    },
+    {
+     "n": 9,
+     "slug": "09-digital-tools-practice",
      "title": "디지털 분석 도구 실습 — 측량·도면·영상·EDR 판독",
      "level": "실무"
     }
@@ -95,32 +101,32 @@
    "color": "#a4552b",
    "chapters": [
     {
-     "n": 9,
-     "slug": "09-speed-momentum",
+     "n": 10,
+     "slug": "10-speed-momentum",
      "title": "사고 재구성 — 속도·시간·거리 계산",
      "level": "관리자"
     },
     {
-     "n": 10,
-     "slug": "10-pedestrian-reconstruction",
+     "n": 11,
+     "slug": "11-pedestrian-reconstruction",
      "title": "보행자 충돌 재구성",
      "level": "관리자"
     },
     {
-     "n": 11,
-     "slug": "11-simulation-software",
+     "n": 12,
+     "slug": "12-simulation-software",
      "title": "충돌 시뮬레이션 프로그램 — PC-Crash·마디모의 원리와 한계",
      "level": "관리자"
     },
     {
-     "n": 12,
-     "slug": "12-human-factors",
+     "n": 13,
+     "slug": "13-human-factors",
      "title": "인적 요인 — 인지·반응·시야",
      "level": "관리자"
     },
     {
-     "n": 13,
-     "slug": "13-reconstruction-experiments",
+     "n": 14,
+     "slug": "14-reconstruction-experiments",
      "title": "사고 재현실험 — 설계·측정·보고",
      "level": "관리자"
     }
@@ -132,14 +138,14 @@
    "color": "#5f5868",
    "chapters": [
     {
-     "n": 14,
-     "slug": "14-court-case-law",
+     "n": 15,
+     "slug": "15-court-case-law",
      "title": "법정 제출과 판례",
      "level": "관리자"
     },
     {
-     "n": 15,
-     "slug": "15-training-development",
+     "n": 16,
+     "slug": "16-training-development",
      "title": "교육 체계와 국내 발전 과제",
      "level": "관리자"
     }
