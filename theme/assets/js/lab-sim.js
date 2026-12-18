@@ -83,7 +83,7 @@
       var probs = [];
       [[condBox, COND], [tryBox, TRY]].forEach(function (g) { g[0].querySelectorAll('label').forEach(function (lb, i) { var b = bad(g[1][i][0]); lb.classList.toggle('miss', !!b); if (b) probs.push(g[1][i][1] + ' — ' + b); }); });
       run.disabled = probs.length > 0;
-      if (ran) { ran = false; res.innerHTML = ''; if (typeof crushBox !== 'undefined') crushBox.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
+      if (ran) { ran = false; res.innerHTML = ''; if (typeof crushBox !== 'undefined') crushBox.innerHTML = ''; if (typeof mcBox !== 'undefined') mcBox.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
       gate.textContent = probs.length ? '실행 전에 고칠 칸 ' + probs.length + '개: ' + probs.slice(0, 3).join(' · ') + (probs.length > 3 ? ' 외' : '') : '조건표 완성';
       gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
     }
@@ -278,6 +278,34 @@
       last = { R: R, tg: tg, p: p }; animate(last);
     }
     var crushBox = h('div', { class: 'lab-crush' }); right.insertBefore(crushBox, res.nextSibling);
+    var mcBtn = h('button', { class: 'lab-btn', text: '◆ 속도 범위 구하기(측정 오차 400회)', onclick: monte }), mcBox = h('div', { class: 'lab-mc' }), mcBar = h('div', { class: 'lab-toolbar' }, [mcBtn]);
+    right.insertBefore(mcBox, crushBox.nextSibling); right.insertBefore(mcBar, mcBox);
+    function monte() {
+      if (run.disabled) { mcBox.innerHTML = ''; mcBox.appendChild(h('p', { class: 'lab-gate no', text: '조건표를 먼저 완성한다' })); return; }
+      var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; }); var Pp = F.POI;
+      var base = { m1: val('m1'), m2: val('m2'), I1: val('I1'), I2: val('I2'), L1: val('L1'), L2: val('L2'), W1: val('W1'), W2: val('W2'), wb1: val('wb1'), wb2: val('wb2'), tr1: val('tr1'), tr2: val('tr2'), h1: val('a1') * d, h2: val('a2') * d, P: [Pp[0], Pp[1]], al: val('al') * d, o1: val('o1'), s2: val('s2'), v1: 0, v2: 0, e: 0, mu: 0, muRoad: val('mr'), wh1: P0.wh1, wh2: P0.wh2 };
+      var meas = { d1: val('d1'), b1: val('b1') * d, h1: val('h1f') * d, d2: val('d2'), b2: val('b2') * d, h2: val('h2f') * d }, v0 = [L.ms(val('v1')), L.ms(val('v2'))];
+      var seed = 20261218, rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }, N = 400, i = 0, A = [];
+      mcBtn.disabled = true; mcBox.innerHTML = ''; var prog = h('p', { class: 'lab-note' }); mcBox.appendChild(prog);
+      (function chunk() {
+        for (var k = 0; k < 8 && i < N; k++, i++) { var o = L.xMonteOne(base, meas, base.P, v0, rnd); if (o && o.ok) A.push(o); }
+        prog.textContent = '계산 중 ' + i + ' / ' + N + ' (맞은 표본 ' + A.length + ')';
+        if (i < N) { setTimeout(chunk, 0); return; }
+        mcBtn.disabled = false; mcBox.innerHTML = '';
+        var t = h('table', { class: 'lab-tbl lab-res' });
+        function row(a, b) { t.appendChild(h('tr', {}, [h('th', { text: a }), h('td', { text: b })])); }
+        if (A.length < 20) { row('속도 범위', '맞은 표본이 ' + A.length + '개뿐이다 — 시험 값을 먼저 현장에 맞춘 뒤 다시 구한다'); mcBox.appendChild(t); return; }
+        function pc(arr, f) { arr = arr.slice().sort(function (x, y) { return x - y; }); return arr[Math.floor(f * (arr.length - 1))]; }
+        function band(key, sc, dg) { var a = A.map(function (o) { return key(o) * sc; }); return r2(pc(a, 0.05), dg) + ' – ' + r2(pc(a, 0.95), dg) + ' (가운데 ' + r2(pc(a, 0.5), dg) + ')'; }
+        row('속도 범위(4단계)', '측정값을 오차 분포에서 ' + N + '번 뽑아 정지 위치에 다시 맞춘 결과, 위치 0.5 m·방향 10° 안으로 맞은 표본 ' + A.length + '개');
+        row('1번 차 충돌 속도(5–95%)', band(function (o) { return o.v[0]; }, 3.6, 1) + ' km/h');
+        row('2번 차 충돌 속도(5–95%)', band(function (o) { return o.v[1]; }, 3.6, 1) + ' km/h');
+        row('맞은 표본의 반발계수', band(function (o) { return o.e; }, 1, 2));
+        row('맞은 표본의 충격량비 μ', band(function (o) { return o.mu; }, 1, 2));
+        var S = L.MC_SD; row('넣은 오차(가정)', '정지 거리 표준편차 ' + S.d + ' m · 정지 각도 ' + S.b + '° · 정지 방향 ' + S.h + '° · 노면 마찰계수 ' + S.mr + ' · 질량 ' + S.m * 100 + '% · 법선 ' + S.al + '° · 찌그러짐 위치 ' + S.off + ' m, 반발계수 ' + S.e.join('–') + '·충격량비 ' + S.mu.join('–') + ' 고르게');
+        mcBox.appendChild(t);
+      })();
+    }
     function crushCheck(Eloss, p) {
       crushBox.innerHTML = ''; var K = c.pro.crush; if (!K) return;
       var t = h('table', { class: 'lab-tbl lab-res' }, [h('tr', {}, ['찌그러짐 에너지(3단계)', 'C1–C6(cm)', 'A(N/m) · B(N/m²) · 손상 폭(m)', '흡수 에너지'].map(function (x) { return h('th', { text: x }); }))]);

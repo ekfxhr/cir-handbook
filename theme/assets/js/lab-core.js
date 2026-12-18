@@ -312,6 +312,43 @@
     for (var k = 0; k < 80; k++) { var F = (lo + hi) / 2; if (Eu(S1, F) + Eu(S2, F) > Et) hi = F; else lo = F; }
     var e1 = Eu(S1, lo); return [e1, Et - e1];
   }
+  /* ---------- 4단계: 측정 오차를 넣은 속도 범위(몬테카를로) ----------
+     표본마다 측정값을 오차 분포에서 뽑고, 정지 위치 4개 좌표에 맞도록 v1·v2를 가우스–뉴턴법으로 다시 맞춘다.
+     맞춤 뒤 위치 오차 0.5 m·방향 차이 10° 안인 표본만 남겨 v1·v2의 분포를 낸다. */
+  function xFit(p, tg, v) {
+    var cur = [v[0], v[1]];
+    function res(vv) { var q = {}; for (var k in p) q[k] = p[k]; q.v1 = vv[0]; q.v2 = vv[1]; var R = xRun(q); if (R.sep) return null; return { e: [R.post[0].x - tg[0][0], R.post[0].y - tg[0][1], R.post[1].x - tg[1][0], R.post[1].y - tg[1][1]], R: R }; }
+    var f = res(cur); if (!f) return null;
+    for (var it = 0; it < 8; it++) {
+      var hstep = 0.15, J = [];
+      for (var j = 0; j < 2; j++) { var vv = cur.slice(); vv[j] += hstep; var g = res(vv); if (!g) return null; J.push(g.e.map(function (x, i) { return (x - f.e[i]) / hstep; })); }
+      var a = 0, b = 0, c = 0, ga = 0, gb = 0; for (var i = 0; i < 4; i++) { a += J[0][i] * J[0][i]; b += J[0][i] * J[1][i]; c += J[1][i] * J[1][i]; ga += J[0][i] * f.e[i]; gb += J[1][i] * f.e[i]; }
+      a += 1e-3; c += 1e-3; var det = a * c - b * b; if (Math.abs(det) < 1e-12) break;
+      var d0 = -(c * ga - b * gb) / det, d1 = -(-b * ga + a * gb) / det, lam = 1, ok = false;
+      for (var t = 0; t < 6; t++) { var nv = [Math.max(0.5, cur[0] + lam * d0), Math.max(0.5, cur[1] + lam * d1)], g2 = res(nv); if (g2 && norm(g2.e) < norm(f.e)) { cur = nv; f = g2; ok = true; break; } lam /= 2; }
+      if (!ok || norm(f.e) < 0.02) break;
+    }
+    return { v: cur, R: f.R, err: [Math.hypot(f.e[0], f.e[1]), Math.hypot(f.e[2], f.e[3])] };
+    function norm(e) { return e[0] * e[0] + e[1] * e[1] + e[2] * e[2] + e[3] * e[3]; }
+  }
+  // base: 조사값(p), meas: {d1,b1,h1,d2,b2,h2(라디안)}, P: 충돌 지점, SD: 오차 가정, v0: 시작 속도(m/s)
+  var MC_SD = { d: 0.05, b: 0.5, h: 2, mr: 0.03, m: 0.01, al: 2, off: 0.05, e: [0, 0.3], mu: [0.3, 0.8] };
+  function xSample(base, meas, P, rnd) {
+    function gauss() { var u = 1 - rnd(), v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+    var S = MC_SD, d = Math.PI / 180, q = {}; for (var k in base) q[k] = base[k];
+    q.m1 = base.m1 * (1 + S.m * gauss()); q.m2 = base.m2 * (1 + S.m * gauss()); q.muRoad = base.muRoad + S.mr * gauss();
+    q.al = base.al + S.al * d * gauss(); q.o1 = base.o1 + S.off * gauss(); q.s2 = base.s2 + S.off * gauss();
+    q.e = S.e[0] + (S.e[1] - S.e[0]) * rnd(); q.mu = S.mu[0] + (S.mu[1] - S.mu[0]) * rnd();
+    var d1 = meas.d1 + S.d * gauss(), b1 = meas.b1 + S.b * d * gauss(), d2 = meas.d2 + S.d * gauss(), b2 = meas.b2 + S.b * d * gauss();
+    var tg = [[P[0] + d1 * Math.cos(b1), P[1] + d1 * Math.sin(b1), meas.h1 + S.h * d * gauss()], [P[0] + d2 * Math.cos(b2), P[1] + d2 * Math.sin(b2), meas.h2 + S.h * d * gauss()]];
+    return { p: q, tg: tg };
+  }
+  function angDiff(a, b) { var x = a - b; return Math.abs(Math.atan2(Math.sin(x), Math.cos(x))); }
+  function xMonteOne(base, meas, P, v0, rnd) {
+    var s = xSample(base, meas, P, rnd), f = xFit(s.p, s.tg, v0); if (!f) return null;
+    var okp = f.err[0] < 0.5 && f.err[1] < 0.5, okh = angDiff(f.R.post[0].h, s.tg[0][2]) < 10 * Math.PI / 180 && angDiff(f.R.post[1].h, s.tg[1][2]) < 10 * Math.PI / 180;
+    return { v: f.v, ok: okp && okh, e: s.p.e, mu: s.p.mu };
+  }
   function genXCROSS(r, L) {
     var m1 = Math.round(1350 + 500 * r()) + 75, m2 = Math.round(1450 + 600 * r()) + 75;
     var L1 = 4.7, W1 = 1.85, L2 = 4.6, W2 = 1.85, wb1 = 2.80, wb2 = 2.75, tr1 = 1.60, tr2 = 1.60;
@@ -407,5 +444,5 @@
     el.innerHTML = c ? '<span class="lab-case-code">' + c.code + '</span><span class="lab-badge">교육용 가상 값</span><span>' + c.typeName + ' · ' + c.levelName + ' — ' + c.title + '</span><a href="case.html#c=' + c.code + '">사건 기록으로</a>'
       : '<span>불러온 사건이 없다.</span><a href="case.html">사건 생성기에서 사건을 고른다</a>';
   }
-  W.CIRLab = { crushE: crushE, impact2D: impact2D, postRun: postRun, xRun: xRun, xGeom: xGeom, impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
+  W.CIRLab = { xFit: xFit, xMonteOne: xMonteOne, MC_SD: MC_SD, crushE: crushE, impact2D: impact2D, postRun: postRun, xRun: xRun, xGeom: xGeom, impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
 })(window);
