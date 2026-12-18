@@ -41,7 +41,7 @@
       out.appendChild(h('ul', {}, c.brief.map(function (b) { return h('li', { text: b }); })));
       out.appendChild(h('h3', { text: '조사 과제' }));
       out.appendChild(h('ol', { class: 'lab-tasks' }, c.tasks.map(function (t) { var m = /^(\w+): (.*)$/.exec(t); return h('li', {}, [h('a', { href: linkFor(m[1], c), class: 'lab-chip', text: TOOLNAME[m[1]] }), ' ' + m[2]]); })));
-      if (c.type === 'CROSS') out.appendChild(h('p', {}, [h('a', { href: linkFor('sim', c), class: 'lab-chip', text: TOOLNAME.sim }), ' 조사한 값으로 입력 조건표를 채우고 충돌을 다시 돌려 최종 정지 위치를 현장과 맞춰 본다']));
+      if (c.type === 'CROSS' || c.type === 'XCROSS') out.appendChild(h('p', {}, [h('a', { href: linkFor('sim', c), class: 'lab-chip', text: TOOLNAME.sim }), ' 조사한 값으로 입력 조건표를 채우고 충돌을 다시 돌려 최종 정지 위치를 현장과 맞춰 본다']));
       out.appendChild(h('h3', { text: '답안' }));
       var form = h('div', { class: 'lab-answers' }), res = h('div', { class: 'lab-result', 'aria-live': 'polite' }), inputs = {};
       var saved = {}; try { saved = JSON.parse(L.store.get('ans-' + c.code) || '{}'); } catch (e) { }
@@ -107,7 +107,7 @@
     function inv(px, py) { return [(px - ox) / sc, (oy - py) / sc]; }
     function draw() {
       var T = L.theme(), LD = W.LabDraw; LD.verge(ctx, W0, H0);
-      if (c.type === 'CROSS') LD.ground(ctx, W0, H0, X, Y, sc, { cross: [0, 0] });
+      if (c.type === 'CROSS' || c.type === 'XCROSS') LD.ground(ctx, W0, H0, X, Y, sc, { cross: [0, 0] });
       else { var ex = []; c.features.forEach(function (f) { if (f.kind === 'edge' && f.id !== 'EDGE') f.pts.forEach(function (p) { ex.push(p[0]); }); }); LD.strip(ctx, X, Y, Math.min.apply(0, ex), Math.max.apply(0, ex), -3.5, 3.5); }
       // 격자 5 m
       ctx.strokeStyle = 'rgba(255,255,255,.12)'; ctx.lineWidth = 0.5; var g0 = inv(0, H0), g1 = inv(W0, 0);
@@ -115,7 +115,7 @@
       for (var gy = Math.floor(g0[1] / 5) * 5; gy <= g1[1]; gy += 5) { ctx.beginPath(); ctx.moveTo(0, Y(gy)); ctx.lineTo(W0, Y(gy)); ctx.stroke(); }
       c.features.forEach(function (f) {
         var P = f.pts; ctx.setLineDash([]);
-        if (f.kind === 'edge' || f.kind === 'center') { if (c.type === 'CROSS' && f.kind === 'center') return; ctx.strokeStyle = f.kind === 'center' ? '#e0b52e' : '#f2f2ee'; ctx.lineWidth = f.kind === 'center' ? 2 : 2.5; if (f.kind === 'center') ctx.setLineDash([8, 6]); ctx.beginPath(); ctx.moveTo(X(P[0][0]), Y(P[0][1])); ctx.lineTo(X(P[1][0]), Y(P[1][1])); ctx.stroke(); ctx.setLineDash([]); }
+        if (f.kind === 'edge' || f.kind === 'center') { if ((c.type === 'CROSS' || c.type === 'XCROSS') && f.kind === 'center') return; ctx.strokeStyle = f.kind === 'center' ? '#e0b52e' : '#f2f2ee'; ctx.lineWidth = f.kind === 'center' ? 2 : 2.5; if (f.kind === 'center') ctx.setLineDash([8, 6]); ctx.beginPath(); ctx.moveTo(X(P[0][0]), Y(P[0][1])); ctx.lineTo(X(P[1][0]), Y(P[1][1])); ctx.stroke(); ctx.setLineDash([]); }
         else if (f.kind === 'mark' || f.kind === 'scuff') { ctx.strokeStyle = f.kind === 'mark' ? 'rgba(18,18,20,.92)' : 'rgba(230,200,160,.9)'; ctx.lineWidth = Math.max(1.5, sc * (f.kind === 'mark' ? 0.22 : 0.12)); if (f.kind === 'scuff') ctx.setLineDash([4, 4]); ctx.beginPath(); P.forEach(function (p, i) { i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1])); }); ctx.stroke(); ctx.setLineDash([]); }
         else if (f.kind === 'pole') { ctx.fillStyle = '#5f5868'; ctx.beginPath(); ctx.arc(X(P[0][0]), Y(P[0][1]), Math.max(4, sc * 0.2), 0, 7); ctx.fill(); lab(f.label, P[0], T); }
         else if (f.kind === 'ref') { var x = X(P[0][0]), y = Y(P[0][1]); ctx.fillStyle = '#2d5f8f'; ctx.beginPath(); ctx.moveTo(x, y - 7); ctx.lineTo(x + 6, y + 5); ctx.lineTo(x - 6, y + 5); ctx.closePath(); ctx.fill(); lab(f.label.split('(')[0], P[0], T); }

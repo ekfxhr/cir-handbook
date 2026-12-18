@@ -14,7 +14,8 @@
     YAW: '곡선 요마크 이탈 사고',
     CROSS: '교차로 직각 충돌',
     PED: '보행자 충돌',
-    FALL: '도로 밖 추락'
+    FALL: '도로 밖 추락',
+    XCROSS: '교차로 직각 충돌(실무 — 회전 포함)'
   };
   var LEVELS = { 1: '기초', 2: '중급', 3: '고급' };
 
@@ -224,8 +225,121 @@
     var J = [Jn * n[0] + Jt * t[0], Jn * n[1] + Jt * t[1]];
     return { u1: [v1[0] - J[0] / m1, v1[1] - J[1] / m1], u2: [v2[0] + J[0] / m2, v2[1] + J[1] / m2], J: J };
   }
-  var GEN = { SKID: genSKID, YAW: genYAW, CROSS: genCROSS, PED: genPED, FALL: genFALL };
-  function parse(code) { var m = /^(SKID|YAW|CROSS|PED|FALL)-([123])-(\d{1,7})$/.exec(String(code || '').trim().toUpperCase()); return m ? { type: m[1], level: +m[2], seed: +m[3] } : null; }
+  /* ---------- 실무 모형: 회전 포함 평면 충돌 + 충돌 뒤 바퀴 힘 적분 ----------
+     충돌: 강체 평면 충격 모형(Brach 1984; Scurlock·Ipser 2014, arXiv:1404.0250 식 31–34b).
+       충격점 P, 지렛대 팔 r = P − 무게중심, 접촉면 법선 n(1번 → 2번), 반발계수 e(법선 상대속도 비),
+       충격량비 μ(접선/법선 충격량). 충격점 상대 미끄럼이 멈추는 한계 μ0보다 크면 μ0로 제한(붙음).
+     충돌 뒤: 차체를 강체로, 바퀴 4개 노면 힘(잠긴 바퀴 = 미끄럼 마찰, 굴러가는 바퀴 = 구름 저항 + 옆 미끄럼 마찰)을 시간 적분. */
+  function cross2(a, b) { return a[0] * b[1] - a[1] * b[0]; }
+  function perp(r) { return [-r[1], r[0]]; }
+  function impact2D(A, B, P, al, e, mu) {
+    var n = [Math.cos(al), Math.sin(al)], t = [-n[1], n[0]];
+    var r1 = [P[0] - A.x, P[1] - A.y], r2_ = [P[0] - B.x, P[1] - B.y], p1 = perp(r1), p2 = perp(r2_);
+    var u = [A.vx + A.w * p1[0] - B.vx - B.w * p2[0], A.vy + A.w * p1[1] - B.vy - B.w * p2[1]];
+    var vn = u[0] * n[0] + u[1] * n[1], vt = u[0] * t[0] + u[1] * t[1];
+    if (vn <= 0) return { sep: true };
+    var k = 1 / A.m + 1 / B.m;
+    var K = [[k + p1[0] * p1[0] / A.I + p2[0] * p2[0] / B.I, p1[0] * p1[1] / A.I + p2[0] * p2[1] / B.I], [0, k + p1[1] * p1[1] / A.I + p2[1] * p2[1] / B.I]]; K[1][0] = K[0][1];
+    function Kv(J) { return [K[0][0] * J[0] + K[0][1] * J[1], K[1][0] * J[0] + K[1][1] * J[1]]; }
+    // 붙음 풀이: 충돌 뒤 법선 상대속도 = −e·vn, 접선 상대속도 = 0
+    var d = [u[0] - (-e * vn * n[0]), u[1] - (-e * vn * n[1])], det = K[0][0] * K[1][1] - K[0][1] * K[1][0];
+    var J = [(K[1][1] * d[0] - K[0][1] * d[1]) / det, (-K[1][0] * d[0] + K[0][0] * d[1]) / det];
+    var Jn = J[0] * n[0] + J[1] * n[1], Jt = J[0] * t[0] + J[1] * t[1], mu0 = Math.abs(Jt / Jn), mode = '붙음';
+    if (Math.abs(Jt) > mu * Jn) { var s = Jt >= 0 ? 1 : -1, dir = [n[0] + s * mu * t[0], n[1] + s * mu * t[1]], Kd = Kv(dir); Jn = (1 + e) * vn / (n[0] * Kd[0] + n[1] * Kd[1]); J = [Jn * dir[0], Jn * dir[1]]; Jt = s * mu * Jn; mode = '미끄럼'; }
+    var A2 = { vx: A.vx - J[0] / A.m, vy: A.vy - J[1] / A.m, w: A.w - cross2(r1, J) / A.I }, B2 = { vx: B.vx + J[0] / B.m, vy: B.vy + J[1] / B.m, w: B.w + cross2(r2_, J) / B.I };
+    var T0 = 0.5 * (A.m * (A.vx * A.vx + A.vy * A.vy) + A.I * A.w * A.w + B.m * (B.vx * B.vx + B.vy * B.vy) + B.I * B.w * B.w);
+    var T1 = 0.5 * (A.m * (A2.vx * A2.vx + A2.vy * A2.vy) + A.I * A2.w * A2.w + B.m * (B2.vx * B2.vx + B2.vy * B2.vy) + B.I * B2.w * B2.w);
+    return { A: A2, B: B2, J: J, Jn: Jn, Jt: Jt, mu0: mu0, mode: mode, Eloss: T0 - T1 };
+  }
+  // 차체: {m, I, wb(축간), tr(윤거), x, y, h(방향), vx, vy, w}, wheels: ['lock'(잠김·흔적)|'abs'(최대 제동·흔적 없음)|'roll'(구름)] × 4(왼앞·오른앞·왼뒤·오른뒤)
+  function postRun(V, wheels, mu, opt) {
+    opt = opt || {}; var dt = opt.dt || 0.004, crr = 0.015, eps = 0.25, Fz = V.m * G / 4, a = V.wb / 2, tr = V.tr / 2;
+    var WP = [[a, tr], [a, -tr], [-a, tr], [-a, -tr]], s = { x: V.x, y: V.y, h: V.h, vx: V.vx, vy: V.vy, w: V.w }, path = [[s.x, s.y, s.h]], marks = [[], [], [], []], t = 0;
+    function acc(q) {
+      var c = Math.cos(q.h), sn = Math.sin(q.h), Fx = 0, Fy = 0, M = 0;
+      for (var i = 0; i < 4; i++) {
+        var rx = WP[i][0] * c - WP[i][1] * sn, ry = WP[i][0] * sn + WP[i][1] * c, wx = q.vx - q.w * ry, wy = q.vy + q.w * rx, sp = Math.hypot(wx, wy), fx, fy;
+        if (wheels[i] === 'lock' || wheels[i] === 'abs') { var g = mu * Fz / Math.max(sp, eps); fx = -g * wx; fy = -g * wy; }
+        else { var vl = wx * c + wy * sn, vt = -wx * sn + wy * c, fl = -crr * Fz * vl / Math.max(Math.abs(vl), eps), ft = -mu * Fz * vt / Math.max(sp, eps); fx = fl * c - ft * sn; fy = fl * sn + ft * c; }
+        Fx += fx; Fy += fy; M += rx * fy - ry * fx;
+      }
+      return [Fx / V.m, Fy / V.m, M / V.I];
+    }
+    for (var k = 0; k < 6000; k++) {
+      var a1 = acc(s), mid = { x: s.x + s.vx * dt / 2, y: s.y + s.vy * dt / 2, h: s.h + s.w * dt / 2, vx: s.vx + a1[0] * dt / 2, vy: s.vy + a1[1] * dt / 2, w: s.w + a1[2] * dt / 2 }, a2 = acc(mid);
+      s = { x: s.x + mid.vx * dt, y: s.y + mid.vy * dt, h: s.h + mid.w * dt, vx: s.vx + a2[0] * dt, vy: s.vy + a2[1] * dt, w: s.w + a2[2] * dt }; t += dt;
+      if (k % 10 === 0) { path.push([s.x, s.y, s.h]); var c = Math.cos(s.h), sn = Math.sin(s.h); for (var i = 0; i < 4; i++) if (wheels[i] === 'lock') marks[i].push([s.x + WP[i][0] * c - WP[i][1] * sn, s.y + WP[i][0] * sn + WP[i][1] * c]); }
+      if (Math.hypot(s.vx, s.vy) < 0.05 && Math.abs(s.w) < 0.03) break;
+    }
+    path.push([s.x, s.y, s.h]);
+    return { x: s.x, y: s.y, h: s.h, t: t, path: path, marks: marks };
+  }
+  // 충돌 순간 차체 위치: 1번 앞면 중앙이 P에서 옆으로 o1, 2번 왼쪽 옆면이 P(차체 중심에서 앞쪽 s2)
+  function xGeom(P, h1, h2, L1, W2, o1, s2) {
+    var c1 = [P[0] - L1 / 2 * Math.cos(h1) - o1 * Math.sin(h1), P[1] - L1 / 2 * Math.sin(h1) + o1 * Math.cos(h1)];
+    var c2 = [P[0] + W2 / 2 * Math.sin(h2) - s2 * Math.cos(h2), P[1] - W2 / 2 * Math.cos(h2) - s2 * Math.sin(h2)];
+    return [c1, c2];
+  }
+  function xRun(p) {
+    // p: m1,m2,I1,I2,L1,L2,W1,W2,wb1,wb2,tr1,tr2,h1,h2,P,al,o1,s2,v1,v2,e,mu,muRoad,wh1,wh2
+    var C = xGeom(p.P, p.h1, p.h2, p.L1, p.W2, p.o1, p.s2);
+    var A = { m: p.m1, I: p.I1, x: C[0][0], y: C[0][1], vx: p.v1 * Math.cos(p.h1), vy: p.v1 * Math.sin(p.h1), w: 0 }, B = { m: p.m2, I: p.I2, x: C[1][0], y: C[1][1], vx: p.v2 * Math.cos(p.h2), vy: p.v2 * Math.sin(p.h2), w: 0 };
+    var o = impact2D(A, B, p.P, p.al, p.e, p.mu); if (o.sep) return { sep: true, C: C };
+    var r1 = postRun({ m: p.m1, I: p.I1, wb: p.wb1, tr: p.tr1, x: A.x, y: A.y, h: p.h1, vx: o.A.vx, vy: o.A.vy, w: o.A.w }, p.wh1, p.muRoad);
+    var r2_ = postRun({ m: p.m2, I: p.I2, wb: p.wb2, tr: p.tr2, x: B.x, y: B.y, h: p.h2, vx: o.B.vx, vy: o.B.vy, w: o.B.w }, p.wh2, p.muRoad);
+    return { C: C, imp: o, pre: [A, B], post: [r1, r2_] };
+  }
+  function genXCROSS(r, L) {
+    var m1 = Math.round(1350 + 500 * r()) + 75, m2 = Math.round(1450 + 600 * r()) + 75;
+    var L1 = 4.7, W1 = 1.85, L2 = 4.6, W2 = 1.85, wb1 = 2.80, wb2 = 2.75, tr1 = 1.60, tr2 = 1.60;
+    var k1 = 1.33 + 0.08 * r(), k2 = 1.30 + 0.08 * r(), I1 = Math.round(m1 * k1 * k1 / 10) * 10, I2 = Math.round(m2 * k2 * k2 / 10) * 10;
+    var v1 = ms(35 + 30 * r()), v2 = ms(30 + 30 * r()), al = (r() - 0.5) * 20 * Math.PI / 180, e = 0.05 + 0.15 * r(), mu = 0.3 + 0.4 * r();
+    var o1 = r2((r() - 0.5) * 0.8, 2), s2 = r2(-0.6 + 1.8 * r(), 2), muRoad = r2(0.68 + 0.12 * r(), 3);
+    function laneC(u) { return (u < 0.5 ? 1.875 : 5.125) + ((u * 2) % 1 - 0.5) * 0.8; }
+    var P = [r2(laneC(r()), 2), r2(-laneC(r()), 2)];
+    var wh1 = ['lock', 'lock', 'lock', 'lock'], wh2 = L >= 2 ? ['lock', 'abs', 'abs', 'abs'] : ['abs', 'abs', 'abs', 'abs'];
+    var p = { m1: m1, m2: m2, I1: I1, I2: I2, L1: L1, L2: L2, W1: W1, W2: W2, wb1: wb1, wb2: wb2, tr1: tr1, tr2: tr2, h1: 0, h2: Math.PI / 2, P: P, al: al, o1: o1, s2: s2, v1: v1, v2: v2, e: e, mu: mu, muRoad: muRoad, wh1: wh1, wh2: wh2 };
+    var R = xRun(p), q1 = R.post[0], q2 = R.post[1];
+    var deg = function (x) { return r2(x * 180 / Math.PI, 1); };
+    function marks(id, lab, M) { var out = []; M.forEach(function (m, i) { if (m.length > 2) out.push({ id: id + i, kind: 'mark', label: lab + ['왼앞', '오른앞', '왼뒤', '오른뒤'][i] + ' 바퀴 미끄럼 흔적', pts: m.map(function (q) { return [q[0], q[1], 0]; }) }); }); return out; }
+    function bump(id, lab, q, Lh, sgn) { return { id: id, kind: 'ref', label: lab, pts: [[q.x + sgn * Lh * Math.cos(q.h), q.y + sgn * Lh * Math.sin(q.h), 0]] }; }
+    var F = [
+      { id: 'e1', kind: 'edge', label: '', pts: [[-60, 6.75, 0], [-6.75, 6.75, 0]], nosnap: true }, { id: 'e2', kind: 'edge', label: '', pts: [[6.75, 6.75, 0], [60, 6.75, 0]], nosnap: true },
+      { id: 'e3', kind: 'edge', label: '', pts: [[-60, -6.75, 0], [-6.75, -6.75, 0]], nosnap: true }, { id: 'e4', kind: 'edge', label: '', pts: [[6.75, -6.75, 0], [60, -6.75, 0]], nosnap: true },
+      { id: 'e5', kind: 'edge', label: '', pts: [[-6.75, -60, 0], [-6.75, -6.75, 0]], nosnap: true }, { id: 'e6', kind: 'edge', label: '', pts: [[-6.75, 6.75, 0], [-6.75, 60, 0]], nosnap: true },
+      { id: 'e7', kind: 'edge', label: '', pts: [[6.75, -60, 0], [6.75, -6.75, 0]], nosnap: true }, { id: 'e8', kind: 'edge', label: '', pts: [[6.75, 6.75, 0], [6.75, 60, 0]], nosnap: true },
+      { id: 'RP1', kind: 'ref', label: '기준점 RP1(남서 보도 모서리)', pts: [[-7.25, -7.25, 0]] }, { id: 'RP2', kind: 'ref', label: '기준점 RP2(남동 보도 모서리)', pts: [[7.25, -7.25, 0]] },
+      { id: 'POI', kind: 'gouge', label: '충돌 지점(노면 패임·파편 집중)', pts: [[P[0], P[1], 0]] },
+      { id: 'V1', kind: 'veh', label: '1번 차 최종 정지(차체 중심)', pts: [[q1.x, q1.y, 0]], len: L1, wid: W1, head: q1.h },
+      { id: 'V2', kind: 'veh', label: '2번 차 최종 정지(차체 중심)', pts: [[q2.x, q2.y, 0]], len: L2, wid: W2, head: q2.h },
+      bump('V1F', '1번 차 앞 범퍼 중앙(정지)', q1, L1 / 2, 1), bump('V1R', '1번 차 뒤 범퍼 중앙(정지)', q1, L1 / 2, -1),
+      bump('V2F', '2번 차 앞 범퍼 중앙(정지)', q2, L2 / 2, 1), bump('V2R', '2번 차 뒤 범퍼 중앙(정지)', q2, L2 / 2, -1)
+    ].concat(marks('M1', '1번 차 ', q1.marks), marks('M2', '2번 차 ', q2.marks));
+    var dv1 = [R.imp.A.vx - v1, R.imp.A.vy], dv2 = [R.imp.B.vx, R.imp.B.vy - v2];
+    function pulse(dl, dt_) { var rows = []; for (var t = 0; t <= 250; t += 10) { var s = t >= 120 ? 1 : (1 - Math.cos(Math.PI * t / 120)) / 2; rows.push({ t: t, x: r2(kmh(dl) * s, 1), y: r2(kmh(dt_) * s, 1) }); } return rows; }
+    function preX(vImp, rr) { var rows = []; for (var i = -10; i <= 0; i++) { var tt = i / 2, br = -tt <= 0.8, sp = br ? vImp + 0.7 * G * (-tt) : vImp + 0.7 * G * 0.8; rows.push({ t: tt, v: Math.round(kmh(sp) + (rr() - 0.5)), acc: br ? 0 : 20, brake: br ? 'ON' : 'OFF', rpm: Math.round(sp * 3.6 * 28 + 600), steer: Math.round((rr() - 0.5) * 6), abs: '—' }); } return rows; }
+    var edr = [{ veh: '1번 차(승용, 2022년식)', event: '전개 사건(운전석 에어백)', lock: '잠김', pre: preX(v1, r), dv: pulse(dv1[0], -dv1[1]), belt: '착용' }];
+    var sol = '참값(실무 모형): 반발계수 ' + r2(e, 2) + ', 충격량비 ' + r2(mu, 2) + '(붙음 한계 μ0 ' + r2(R.imp.mu0, 2) + ', ' + R.imp.mode + '), 충돌 직후 회전 1번 ' + r2(R.imp.A.w * 180 / Math.PI, 1) + '°/s · 2번 ' + r2(R.imp.B.w * 180 / Math.PI, 1) + '°/s, 충돌 손실 에너지 ' + r2(R.imp.Eloss / 1000, 1) + ' kJ.';
+    var Q = [rangeQ('v1', '1번 차의 충돌 속도', 'km/h', kmh(v1), sol, 0.15), rangeQ('v2', '2번 차의 충돌 속도', 'km/h', kmh(v2), sol, 0.15)];
+    return {
+      title: '신호 없는 교차로 직각 충돌(실무 — 회전 포함)', vehicles: [{ name: '1번 차(동쪽으로 진행)', mass: m1 }, { name: '2번 차(북쪽으로 진행)', mass: m2 }],
+      brief: ['14시 10분, 신호기가 없는 교차로에서 동쪽으로 가던 1번 차와 북쪽으로 가던 2번 차가 직각으로 부딪혔다. 두 차는 부딪힌 뒤 돌면서 미끄러져 멈췄다.',
+        '차량 제원과 탑승자를 더한 질량: 1번 차 ' + m1 + ' kg, 2번 차 ' + m2 + ' kg(제원표 공차중량 + 탑승자 체중).',
+        '차량 제원: 1번 차 길이 4.70 m·폭 1.85 m·축간거리 2.80 m·윤거 1.60 m·요 관성 모멘트 ' + I1 + ' kg·m², 2번 차 길이 4.60 m·폭 1.85 m·축간거리 2.75 m·윤거 1.60 m·요 관성 모멘트 ' + I2 + ' kg·m²(무게중심은 축간 가운데로 본다).',
+        '교차로: 두 도로 모두 한 방향 2차로(차로 폭 3.25 m, 중앙선 두 줄 간격 0.5 m, 차도 13.5 m), 양쪽 보도 2 m, 네 접근로에 횡단보도와 정지선. 북동쪽 모퉁이는 노면 높이가 같은 상가 주차장(포장 노면)이다.',
+        '차량 감식: 1번 차 앞면이 2번 차 왼쪽 옆면을 눌렀다. 찌그러짐 중심은 1번 차 앞면 중앙에서 ' + (o1 >= 0 ? '오른쪽 ' : '왼쪽 ') + Math.abs(o1).toFixed(2) + ' m, 2번 차 옆면 차체 중심에서 ' + (s2 >= 0 ? '앞쪽 ' : '뒤쪽 ') + Math.abs(s2).toFixed(2) + ' m이다. 접촉면 법선(1번 차 → 2번 차)은 동쪽 기준 ' + r2(al * 180 / Math.PI, 0) + '°이다.',
+        '바퀴 상태: 1번 차는 충돌 때 바퀴가 잠긴 채 제동 중이었다(미끄럼 흔적 4줄). 2번 차 운전자는 충돌 직후 끝까지 제동했고 ABS가 작동해 흔적이 거의 남지 않았다' + (L >= 2 ? '. 다만 왼쪽 앞바퀴는 충돌로 휠이 휘어 잠겼다(흔적 1줄).' : '.') + ' 두 차 모두 충돌 뒤 노면 마찰을 다 쓰며 감속한 것으로 본다.',
+        '노면 마찰 시험: 사고 노면에서 시험용 타이어 썰매로 3회 끌었다.',
+        '1번 차의 에어백이 전개되었고 사고기록장치를 추출했다.'],
+      tasks: ['scene: 충돌 지점에서 두 차의 최종 정지 위치(차체 중심)까지 거리·각도와, 앞·뒤 범퍼 중앙으로 정지 방향(요각)을 잰다', 'sled: 노면 마찰계수를 구한다', 'edr: 1번 차 충돌 시점 속도와 Δv를 읽는다', 'sim: 실무 모드로 충돌 속도·반발계수·충격량비를 맞춘다'],
+      features: F,
+      sled: [sled(r, '노면 마찰 시험(시험용 타이어 썰매, 무게 기준)', 50, muRoad, 3)],
+      video: null, edr: edr, questions: Q,
+      pro: { p: p, out: { rest: [[q1.x, q1.y, q1.h], [q2.x, q2.y, q2.h]] }, imp: R.imp }
+    };
+  }
+  var GEN = { SKID: genSKID, YAW: genYAW, CROSS: genCROSS, PED: genPED, FALL: genFALL, XCROSS: genXCROSS };
+  function parse(code) { var m = /^(SKID|YAW|CROSS|PED|FALL|XCROSS)-([123])-(\d{1,7})$/.exec(String(code || '').trim().toUpperCase()); return m ? { type: m[1], level: +m[2], seed: +m[3] } : null; }
   function make(code) {
     var p = parse(code); if (!p) return null;
     var c = GEN[p.type](rng(p.seed * 7919 + p.level * 31), p.level);
@@ -261,5 +375,5 @@
     el.innerHTML = c ? '<span class="lab-case-code">' + c.code + '</span><span class="lab-badge">교육용 가상 값</span><span>' + c.typeName + ' · ' + c.levelName + ' — ' + c.title + '</span><a href="case.html#c=' + c.code + '">사건 기록으로</a>'
       : '<span>불러온 사건이 없다.</span><a href="case.html">사건 생성기에서 사건을 고른다</a>';
   }
-  W.CIRLab = { impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
+  W.CIRLab = { impact2D: impact2D, postRun: postRun, xRun: xRun, xGeom: xGeom, impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
 })(window);

@@ -5,7 +5,8 @@
   var L = W.CIRLab, U = W.CIRLabUI, h = U.h, r2 = L.r2, G = L.G;
   function page(root) {
     var c = L.current(); var bar = h('div', { class: 'lab-casebar' }); root.appendChild(bar); L.caseBar(bar, c);
-    if (!c || !c.sim) { root.appendChild(h('p', { class: 'lab-card', text: '충돌 시뮬레이터는 교차로 충돌 사건(CROSS)에서 쓴다. 사건 생성기에서 교차로 직각 충돌을 고른다.' })); return; }
+    if (c && c.pro) { pagePro(root, c); return; }
+    if (!c || !c.sim) { root.appendChild(h('p', { class: 'lab-card', text: '충돌 시뮬레이터는 교차로 충돌 사건에서 쓴다. 사건 생성기에서 「교차로 직각 충돌」(입문) 또는 「교차로 직각 충돌(실무 — 회전 포함)」을 고른다.' })); return; }
     var S = c.sim;
     // 입력 조건표: 조사로 채우는 값
     var COND = [
@@ -172,6 +173,133 @@
     }
     size(); state(); idle();
     new ResizeObserver(function () { var w = right.clientWidth; if (Math.abs(w - Wc) > 4) { size(); DPR = W.devicePixelRatio || 1; if (last) animate.apply(null, last.concat([true])); else idle(); } }).observe(right);
+  }
+  /* ---------- 실무 모드(XCROSS): 회전 포함 평면 충돌 + 바퀴 힘 적분 ---------- */
+  function pagePro(root, c) {
+    var P0 = c.pro.p, d = Math.PI / 180, LD = W.LabDraw;
+    var COND = [
+      ['m1', '1번 차 질량', 'kg', '사건 개요'], ['m2', '2번 차 질량', 'kg', '사건 개요'],
+      ['I1', '1번 차 요 관성 모멘트', 'kg·m²', '사건 개요(제원)'], ['I2', '2번 차 요 관성 모멘트', 'kg·m²', '사건 개요(제원)'],
+      ['L1', '1번 차 길이', 'm', '제원'], ['W1', '1번 차 폭', 'm', '제원'], ['wb1', '1번 차 축간거리', 'm', '제원'], ['tr1', '1번 차 윤거', 'm', '제원'],
+      ['L2', '2번 차 길이', 'm', '제원'], ['W2', '2번 차 폭', 'm', '제원'], ['wb2', '2번 차 축간거리', 'm', '제원'], ['tr2', '2번 차 윤거', 'm', '제원'],
+      ['a1', '1번 차 진입 방향(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'], ['a2', '2번 차 진입 방향(동쪽 0°, 반시계 +)', '°', '사건 개요(진행 방향)'],
+      ['al', '접촉면 법선(1번 → 2번, 동쪽 0°, 반시계 +)', '°', '차량 감식'],
+      ['o1', '1번 차 찌그러짐 중심(앞면 중앙에서 오른쪽 +)', 'm', '차량 감식'], ['s2', '2번 차 찌그러짐 중심(옆면 차체 중심에서 앞쪽 +)', 'm', '차량 감식'],
+      ['mr', '노면 마찰계수', '', '노면 마찰 시험(평균)'],
+      ['d1', '충돌 지점 → 1번 차 정지(차체 중심) 거리', 'm', '현장 측정'], ['b1', '충돌 지점 → 1번 차 정지 각도(동쪽 0°, 반시계 +)', '°', '현장 측정'], ['h1f', '1번 차 정지 방향(뒤 → 앞 범퍼, 동쪽 0°, 반시계 +)', '°', '현장 측정'],
+      ['d2', '충돌 지점 → 2번 차 정지(차체 중심) 거리', 'm', '현장 측정'], ['b2', '충돌 지점 → 2번 차 정지 각도(동쪽 0°, 반시계 +)', '°', '현장 측정'], ['h2f', '2번 차 정지 방향(뒤 → 앞 범퍼, 동쪽 0°, 반시계 +)', '°', '현장 측정']
+    ];
+    var TRY = [['v1', '1번 차 충돌 속도', 'km/h', 50], ['v2', '2번 차 충돌 속도', 'km/h', 50], ['e', '반발계수', '', 0.1], ['mu', '충격량비 μ(접선/법선, 붙음 한계를 넘으면 한계로 제한)', '', 0.5]];
+    var RULE = { m1: [300, 40000], m2: [300, 40000], I1: [200, 200000], I2: [200, 200000], L1: [1, 20], W1: [0.5, 3], wb1: [1, 10], tr1: [0.8, 3], L2: [1, 20], W2: [0.5, 3], wb2: [1, 10], tr2: [0.8, 3], o1: [-2, 2], s2: [-4, 4], mr: [0.1, 1.2], d1: [0, 200], d2: [0, 200], v1: [1, 250], v2: [1, 250], e: [0, 1], mu: [0, 2] };
+    var saved = {}; try { saved = JSON.parse(L.store.get('simx-' + c.code) || '{}'); } catch (e) { }
+    var inp = {}, ran = false;
+    function field(x) { var i = h('input', { type: 'number', step: 'any', value: saved[x[0]] != null ? saved[x[0]] : (typeof x[3] === 'number' ? x[3] : '') }); inp[x[0]] = i; i.addEventListener('input', state); i.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && !run.disabled) { ev.preventDefault(); simulate(); } }); return h('label', {}, [h('span', { text: x[1] }), i, h('em', { text: x[2] }), typeof x[3] === 'string' ? h('small', { text: x[3] }) : null]); }
+    function val(k) { return parseFloat(inp[k].value); }
+    function bad(k) { var v = val(k); if (!isFinite(v)) return '빈 칸'; var r = RULE[k]; if (r && (v < r[0] || v > r[1])) return r[0] + '–' + r[1] + ' 밖'; return ''; }
+    var condBox = h('div', { class: 'lab-form lab-cond' }, COND.map(field)), tryBox = h('div', { class: 'lab-form' }, TRY.map(field));
+    var whTxt = function (w) { return w.map(function (x, i) { return ['왼앞', '오른앞', '왼뒤', '오른뒤'][i] + ' ' + ({ lock: '잠김', abs: 'ABS 제동', roll: '구름' })[x]; }).join(' · '); };
+    var wheelNote = h('p', { class: 'lab-note', text: '바퀴 상태(사건 개요): 1번 차 — ' + whTxt(P0.wh1) + ' / 2번 차 — ' + whTxt(P0.wh2) });
+    var gate = h('p', { class: 'lab-gate' }), res = h('table', { class: 'lab-tbl lab-res' }), autoBox = h('div', { class: 'lab-autobox' });
+    var run = h('button', { class: 'lab-btn lab-btn-p', text: '▶ 실행', onclick: simulate });
+    var log = h('table', { class: 'lab-tbl lab-log' }, [h('tr', {}, ['회', 'v1', 'v2', 'e', 'μ', '1번 위치(m)', '1번 방향(°)', '2번 위치(m)', '2번 방향(°)'].map(function (t) { return h('th', { text: t }); }))]);
+    var logs = []; try { logs = JSON.parse(L.store.get('simxlog-' + c.code) || '[]'); } catch (e) { logs = []; }
+    function logRow(row) { log.appendChild(h('tr', {}, row.map(function (x) { return h('td', { text: String(x) }); }))); }
+    logs.forEach(logRow); var n = logs.length;
+    var magic = h('button', { class: 'lab-btn lab-magic', text: '✦ 자동 정보 추출', onclick: autoFill });
+    var cv = h('canvas', { class: 'lab-simcv', 'aria-label': '실무 모드 시뮬레이션 화면' });
+    var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate(last); } });
+    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, wheelNote, gate, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
+    var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '평면 · 실무 모드(회전 포함)' }), h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log,
+      h('div', { class: 'lab-toolbar' }, [h('button', { class: 'lab-btn', text: '기록 지우기', onclick: function () { if (!W.confirm('이 사건의 시도 기록을 지울까요?')) return; logs = []; n = 0; L.store.set('simxlog-' + c.code, '[]'); while (log.rows.length > 1) log.deleteRow(1); } })])]);
+    root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
+    function state() {
+      var sv = {}; Object.keys(inp).forEach(function (k) { sv[k] = inp[k].value; }); L.store.set('simx-' + c.code, JSON.stringify(sv));
+      var probs = []; [[condBox, COND], [tryBox, TRY]].forEach(function (g) { g[0].querySelectorAll('label').forEach(function (lb, i) { var b = bad(g[1][i][0]); lb.classList.toggle('miss', !!b); if (b) probs.push(g[1][i][1] + ' — ' + b); }); });
+      run.disabled = probs.length > 0;
+      gate.textContent = probs.length ? '실행 전에 고칠 칸 ' + probs.length + '개: ' + probs.slice(0, 3).join(' · ') + (probs.length > 3 ? ' 외' : '') : '조건표 완성';
+      gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
+      if (ran) { ran = false; res.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
+    }
+    function extract() {
+      var B = c.brief, find = function (re) { for (var i = 0; i < B.length; i++) if (re.test(B[i])) return B[i]; return ''; };
+      var mL = find(/질량/), sL = find(/차량 제원:/), kL = find(/차량 감식/);
+      var mm = /1번 차 (\d+) kg, 2번 차 (\d+) kg/.exec(mL) || [];
+      var g1 = /1번 차 길이 ([\d.]+) m·폭 ([\d.]+) m·축간거리 ([\d.]+) m·윤거 ([\d.]+) m·요 관성 모멘트 (\d+)/.exec(sL) || [], g2 = /2번 차 길이 ([\d.]+) m·폭 ([\d.]+) m·축간거리 ([\d.]+) m·윤거 ([\d.]+) m·요 관성 모멘트 (\d+)/.exec(sL) || [];
+      var oo = /1번 차 앞면 중앙에서 (오른쪽|왼쪽) ([\d.]+) m/.exec(kL) || [], ss = /옆면 차체 중심에서 (앞쪽|뒤쪽) ([\d.]+) m/.exec(kL) || [], nn = /동쪽 기준 (-?[\d.]+)°/.exec(kL) || [];
+      var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; });
+      var t = c.sled[0], av = t.readings.reduce(function (x, y) { return x + y; }, 0) / t.readings.length;
+      function rest(id) { var p = F.POI, q = F[id], dx = q[0] - p[0], dy = q[1] - p[1]; return { d: r2(Math.hypot(dx, dy), 2), b: r2(Math.atan2(dy, dx) / d, 1), t: '충돌 지점 → ' + (id === 'V1' ? '1' : '2') + '번 차 중심 (' + r2(dx, 2) + ', ' + r2(dy, 2) + ') m' }; }
+      function hd(f, r_) { var a = F[f], b = F[r_]; return { v: r2(Math.atan2(a[1] - b[1], a[0] - b[0]) / d, 1), t: '뒤 범퍼 중앙 → 앞 범퍼 중앙 각도' }; }
+      var R1 = rest('V1'), R2 = rest('V2'), H1 = hd('V1F', 'V1R'), H2 = hd('V2F', 'V2R');
+      return [['m1', mm[1], '사건 개요', '「1번 차 ' + mm[1] + ' kg」'], ['m2', mm[2], '사건 개요', '「2번 차 ' + mm[2] + ' kg」'],
+        ['I1', g1[5], '사건 개요(제원)', '「요 관성 모멘트 ' + g1[5] + ' kg·m²」'], ['I2', g2[5], '사건 개요(제원)', '「요 관성 모멘트 ' + g2[5] + ' kg·m²」'],
+        ['L1', g1[1], '제원', '「길이 ' + g1[1] + ' m」'], ['W1', g1[2], '제원', '「폭 ' + g1[2] + ' m」'], ['wb1', g1[3], '제원', '「축간거리 ' + g1[3] + ' m」'], ['tr1', g1[4], '제원', '「윤거 ' + g1[4] + ' m」'],
+        ['L2', g2[1], '제원', '「길이 ' + g2[1] + ' m」'], ['W2', g2[2], '제원', '「폭 ' + g2[2] + ' m」'], ['wb2', g2[3], '제원', '「축간거리 ' + g2[3] + ' m」'], ['tr2', g2[4], '제원', '「윤거 ' + g2[4] + ' m」'],
+        ['a1', 0, '사건 개요', '1번 차 동쪽 진행 → 0°'], ['a2', 90, '사건 개요', '2번 차 북쪽 진행 → 90°'], ['al', nn[1], '차량 감식', '「접촉면 법선 … 동쪽 기준 ' + nn[1] + '°」'],
+        ['o1', oo[1] === '왼쪽' ? -parseFloat(oo[2]) : oo[2], '차량 감식', '「앞면 중앙에서 ' + oo[1] + ' ' + oo[2] + ' m」 → 오른쪽 +'], ['s2', ss[1] === '뒤쪽' ? -parseFloat(ss[2]) : ss[2], '차량 감식', '「옆면 차체 중심에서 ' + ss[1] + ' ' + ss[2] + ' m」 → 앞쪽 +'],
+        ['mr', r2(av / t.weight, 3), '노면 마찰 시험', t.readings.join(' · ') + ' ' + t.unit + ' → 평균 ' + r2(av, 1) + ' ÷ 무게 ' + t.weight + ' ' + t.unit],
+        ['d1', R1.d, '현장 측정(줄자)', R1.t], ['b1', R1.b, '현장 측정(각도)', R1.t], ['h1f', H1.v, '현장 측정(각도)', H1.t],
+        ['d2', R2.d, '현장 측정(줄자)', R2.t], ['b2', R2.b, '현장 측정(각도)', R2.t], ['h2f', H2.v, '현장 측정(각도)', H2.t]].filter(function (x) { return x[1] != null && x[1] !== '' && !(typeof x[1] === 'number' && isNaN(x[1])); });
+    }
+    function autoFill() {
+      var list = extract(), i = 0; magic.disabled = true; autoBox.innerHTML = '';
+      var tbl = h('table', { class: 'lab-tbl lab-autotbl' }, [h('tr', {}, ['칸', '값', '어디서', '근거'].map(function (t) { return h('th', { text: t }); }))]); autoBox.appendChild(tbl);
+      (function step() {
+        if (i >= list.length) { magic.disabled = false; return; }
+        var x = list[i++], el = inp[x[0]], lb = el.parentNode, nm = COND.filter(function (q) { return q[0] === x[0]; })[0][1];
+        el.value = x[1]; el.dispatchEvent(new Event('input')); lb.classList.remove('auto'); void lb.offsetWidth; lb.classList.add('auto');
+        var note = lb.querySelector('.lab-autonote') || lb.appendChild(h('div', { class: 'lab-autonote' })); note.textContent = '← ' + x[2] + ': ' + x[3];
+        tbl.appendChild(h('tr', {}, [nm, String(x[1]), x[2], x[3]].map(function (t) { return h('td', { text: t }); })));
+        try { lb.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { }
+        setTimeout(step, 120);
+      })();
+    }
+    function angd(a, b) { var x = a - b; x = Math.atan2(Math.sin(x), Math.cos(x)); return Math.abs(x) / d; }
+    var last = null, Wc, Hc, ctx, anim = null;
+    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(620, Wc * 0.7)); ctx = U.hidpi(cv, Wc, Hc); }
+    function simulate() {
+      var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; }); var Pp = F.POI;
+      var p = { m1: val('m1'), m2: val('m2'), I1: val('I1'), I2: val('I2'), L1: val('L1'), L2: val('L2'), W1: val('W1'), W2: val('W2'), wb1: val('wb1'), wb2: val('wb2'), tr1: val('tr1'), tr2: val('tr2'),
+        h1: val('a1') * d, h2: val('a2') * d, P: [Pp[0], Pp[1]], al: val('al') * d, o1: val('o1'), s2: val('s2'), v1: L.ms(val('v1')), v2: L.ms(val('v2')), e: val('e'), mu: val('mu'), muRoad: val('mr'), wh1: P0.wh1, wh2: P0.wh2 };
+      var R = L.xRun(p); res.innerHTML = ''; ran = true;
+      if (R.sep) { res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '충돌하지 않음 — 충격점에서 두 차가 법선 방향으로 다가가지 않는다. 진입 방향·법선·찌그러짐 위치를 확인한다' })])); return; }
+      var tg = [[Pp[0] + val('d1') * Math.cos(val('b1') * d), Pp[1] + val('d1') * Math.sin(val('b1') * d), val('h1f') * d], [Pp[0] + val('d2') * Math.cos(val('b2') * d), Pp[1] + val('d2') * Math.sin(val('b2') * d), val('h2f') * d]];
+      var ep = R.post.map(function (q, i) { return Math.hypot(q.x - tg[i][0], q.y - tg[i][1]); }), eh = R.post.map(function (q, i) { return angd(q.h, tg[i][2]); });
+      var ok = ep[0] < 0.5 && ep[1] < 0.5 && eh[0] < 5 && eh[1] < 5, I = R.imp, k = function (v) { return r2(Math.hypot(v.vx, v.vy) * 3.6, 1); };
+      [['충돌 방식', I.mode + (I.mode === '붙음' ? ' — 충격점 미끄럼이 멈춤(μ0 ' + r2(I.mu0, 2) + ' ≤ μ)' : ' — 충격점이 끝까지 미끄러짐(μ < μ0 ' + r2(I.mu0, 2) + ')')],
+        ['충돌 직후 속도·회전', '1번 ' + k(I.A) + ' km/h · ' + r2(I.A.w / d, 0) + '°/s, 2번 ' + k(I.B) + ' km/h · ' + r2(I.B.w / d, 0) + '°/s'],
+        ['Δv(속도 변화)', '1번 ' + r2(Math.hypot(I.A.vx - p.v1 * Math.cos(p.h1), I.A.vy - p.v1 * Math.sin(p.h1)) * 3.6, 1) + ' km/h, 2번 ' + r2(Math.hypot(I.B.vx - p.v2 * Math.cos(p.h2), I.B.vy - p.v2 * Math.sin(p.h2)) * 3.6, 1) + ' km/h'],
+        ['충돌 손실 에너지', r2(I.Eloss / 1000, 1) + ' kJ (찌그러짐 에너지와 견줄 값)'],
+        ['1번 차 정지', '위치 오차 ' + r2(ep[0], 2) + ' m, 방향 차이 ' + r2(eh[0], 1) + '°, 충돌 뒤 ' + r2(R.post[0].t, 1) + ' s'],
+        ['2번 차 정지', '위치 오차 ' + r2(ep[1], 2) + ' m, 방향 차이 ' + r2(eh[1], 1) + '°, 충돌 뒤 ' + r2(R.post[1].t, 1) + ' s'],
+        ['판정', ok ? '두 차 모두 위치 0.5 m·방향 5° 안 — 이 범위에 드는 시험 값 조합은 여럿일 수 있다' : '허용 오차 밖 — 시험 값을 조정한다']].forEach(function (q) { res.appendChild(h('tr', {}, [h('th', { text: q[0] }), h('td', { text: q[1] })])); });
+      n++; var row = [n, val('v1'), val('v2'), val('e'), val('mu'), r2(ep[0], 2), r2(eh[0], 1), r2(ep[1], 2), r2(eh[1], 1)]; logRow(row); logs.push(row); L.store.set('simxlog-' + c.code, JSON.stringify(logs.slice(-200)));
+      last = { R: R, tg: tg, p: p }; animate(last);
+    }
+    function animate(o) {
+      if (anim) cancelAnimationFrame(anim);
+      var R = o.R, p = o.p, pts = [o.tg[0], o.tg[1], R.C[0], R.C[1], [R.C[0][0] - p.v1 * Math.cos(p.h1), R.C[0][1] - p.v1 * Math.sin(p.h1)], [R.C[1][0] - p.v2 * Math.cos(p.h2), R.C[1][1] - p.v2 * Math.sin(p.h2)], [-16, -16], [16, 16]];
+      R.post.forEach(function (q) { q.path.forEach(function (s) { pts.push(s); }); });
+      var x0 = Math.min.apply(0, pts.map(function (q) { return q[0]; })) - 3, x1 = Math.max.apply(0, pts.map(function (q) { return q[0]; })) + 3, y0 = Math.min.apply(0, pts.map(function (q) { return q[1]; })) - 3, y1 = Math.max.apply(0, pts.map(function (q) { return q[1]; })) + 3;
+      var sc = Math.min(Wc / (x1 - x0), Hc / (y1 - y0)), ox = Wc / 2 - sc * (x0 + x1) / 2, oy = Hc / 2 + sc * (y0 + y1) / 2;
+      function X(x) { return ox + sc * x; } function Y(y) { return oy - sc * y; }
+      var pre = 1.0, T = Math.max(R.post[0].t, R.post[1].t), t0 = performance.now(), DPR = W.devicePixelRatio || 1;
+      function at(i, t) { var q = R.post[i], V = i ? [p.v2 * Math.cos(p.h2), p.v2 * Math.sin(p.h2)] : [p.v1 * Math.cos(p.h1), p.v1 * Math.sin(p.h1)], C = R.C[i], h0 = i ? p.h2 : p.h1; if (t < 0) return [C[0] + V[0] * t, C[1] + V[1] * t, h0]; var f = Math.min(1, t / Math.max(q.t, 1e-6)) * (q.path.length - 1), j = Math.floor(f), a = q.path[Math.min(j, q.path.length - 1)], b = q.path[Math.min(j + 1, q.path.length - 1)], u = f - j; return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u]; }
+      function frame(now) {
+        var t = (now - t0) / 1000 - pre; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); LD.verge(ctx, Wc, Hc); LD.xroad(ctx, X, Y, sc, [0, 0]);
+        c.features.forEach(function (f) { if (f.kind !== 'mark') return; ctx.strokeStyle = 'rgba(18,18,20,.75)'; ctx.lineWidth = Math.max(1.5, sc * 0.2); ctx.beginPath(); f.pts.forEach(function (q, k) { k ? ctx.lineTo(X(q[0]), Y(q[1])) : ctx.moveTo(X(q[0]), Y(q[1])); }); ctx.stroke(); });
+        o.tg.forEach(function (g, i) { LD.car(ctx, X(g[0]), Y(g[1]), g[2], sc * (i ? p.L2 : p.L1), sc * (i ? p.W2 : p.W1), 'ghost', String(i + 1)); });
+        [0, 1].forEach(function (i) { ctx.strokeStyle = i ? 'rgba(164,85,43,.85)' : 'rgba(45,95,143,.85)'; ctx.lineWidth = 2; ctx.setLineDash([6, 4]); ctx.beginPath(); for (var k = -pre; k <= Math.min(t, T); k += 0.04) { var q = at(i, k); k === -pre ? ctx.moveTo(X(q[0]), Y(q[1])) : ctx.lineTo(X(q[0]), Y(q[1])); } ctx.stroke(); ctx.setLineDash([]); });
+        ctx.fillStyle = '#a4552b'; ctx.beginPath(); ctx.arc(X(p.P[0]), Y(p.P[1]), 5, 0, 7); ctx.fill();
+        [0, 1].forEach(function (i) { var q = at(i, Math.min(t, T)); LD.car(ctx, X(q[0]), Y(q[1]), q[2], sc * (i ? p.L2 : p.L1), sc * (i ? p.W2 : p.W1), i ? 'b' : 'a', String(i + 1)); });
+        LD.hud(ctx, Wc, 't = ' + (t < 0 ? t.toFixed(2) : '+' + Math.min(t, T).toFixed(2)) + ' s');
+        if (t < T + 0.3) anim = requestAnimationFrame(frame);
+      }
+      anim = requestAnimationFrame(frame);
+    }
+    function idle() { var sc = Math.min(Wc, Hc) / 40, X = function (x) { return Wc / 2 + x * sc; }, Y = function (y) { return Hc / 2 - y * sc; }; ctx.setTransform(W.devicePixelRatio || 1, 0, 0, W.devicePixelRatio || 1, 0, 0); LD.verge(ctx, Wc, Hc); LD.xroad(ctx, X, Y, sc, [0, 0]); LD.hud(ctx, Wc, '조건표를 채우고 실행'); }
+    size(); state(); idle();
+    new ResizeObserver(function () { var w = right.clientWidth; if (Math.abs(w - Wc) > 4) { size(); if (last) animate(last); else idle(); } }).observe(right);
   }
   function boot() { D.querySelectorAll('[data-lab="sim"]').forEach(function (el) { if (!el.dataset.done) { el.dataset.done = 1; page(U.frame(el, 'sim')); } }); }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', boot); else boot();
