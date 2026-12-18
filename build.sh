@@ -11,6 +11,7 @@ python3 -m mkdocs build --clean 2>&1 | tee .build.log
 for L in $(python3 scripts/langs.py); do
   python3 scripts/convert_lang.py "$L" && python3 -m mkdocs build --clean -f "mkdocs.$L.yml" 2>&1 | tee -a .build.log
 done
+python3 scripts/redirects.py dist
 python3 scripts/check_links.py dist
 python3 scripts/check_terms.py dist
 for L in en es; do if [ -d "$L/drafts" ]; then python3 scripts/lang_stale.py --lang "$L" || true; fi; done

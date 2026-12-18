@@ -233,7 +233,7 @@ def fig44_chord_ordinate():
     b.append(t(300, 40, '곡선 흔적(요마크) 위 두 점을 잡아 현 C를 재고, 현의 가운데에서 흔적까지 수직 거리 M을 잰다', 12, color=GRAY))
     b.append(rect(80, 300, 440, 70, fill='#fbfaf6', stroke=GRAY, sw=1, rx=6))
     b.append(t(300, 326, '반지름 R = C² ÷ (8M) + M ÷ 2', 15, weight=700))
-    b.append(t(300, 352, '예: C = 30.0 m, M = 1.50 m → R = 75.75 m (7장 예제 3)', 13))
+    b.append(t(300, 352, '예: C = 30.0 m, M = 1.50 m → R = 75.75 m (9장 예제 3)', 13))
     svg('fig44_chord_ordinate.svg', 600, 390, '곡선 흔적의 반지름을 현과 중앙 종거로 구하는 방법', b)
 
 
@@ -260,7 +260,7 @@ def fig44_momentum():
     b.append(t(455, 425, '→ vA ≈ 39.7 km/h', 12, color=BLUE, weight=700))
     b.append(t(455, 448, '동쪽: 1,200·vB = 2,700 × 8.0 × sin40°', 12))
     b.append(t(455, 468, '→ vB ≈ 41.7 km/h', 12, color=ORANGE, weight=700))
-    b.append(t(300, 30, '직각 교차 충돌의 운동량 보존(7장 예제 4, 숫자는 담당 작성)', 12, color=GRAY))
+    b.append(t(300, 30, '직각 교차 충돌의 운동량 보존(9장 예제 4, 숫자는 담당 작성)', 12, color=GRAY))
     svg('fig44_momentum.svg', 600, 540, '직각 교차 충돌에서 운동량 보존으로 충돌 전 속도를 구하는 벡터도', b)
 
 
@@ -269,7 +269,7 @@ def fig44_time_distance():
     b = []
     x0, sc = 110, 6.4     # 1 m = 6.4 px
     y = 110
-    b.append(t(300, 30, '50 km/h(13.9 m/s) 차량의 정지 거리 — 반응 시간 가정에 따라 크게 달라진다(7장 예제 6)', 12, color=GRAY))
+    b.append(t(300, 30, '50 km/h(13.9 m/s) 차량의 정지 거리 — 반응 시간 가정에 따라 크게 달라진다(9장 예제 6)', 12, color=GRAY))
     rows = [('반응 0.5초', 6.9), ('반응 1.5초', 20.8), ('반응 3.5초', 48.6)]
     for i, (lab, rd) in enumerate(rows):
         yy = y + i * 70
@@ -291,9 +291,9 @@ def fig44_time_distance():
 # 40 단계 대응 ---------------------------------------------------------------
 def fig40_levels():
     b = []
-    steps = [('기초', '1 총론 · 2 현장 조사·측정 · 3 보행자·이륜차 현장', 'IPTM 현장 조사(80시간) · Northwestern Crash 1', '#e6eef6', BLUE),
-             ('중급', '4 사고차량 감식 · 5 EDR·영상 · 6 디지털 도구 실습', 'IPTM 고급 조사·EDR Ⅰ · Northwestern Crash 2·Vehicle Dynamics', '#efe9f3', '#6b3f7d'),
-             ('고급', '7–10 재구성·시뮬레이션 · 11–12 법정·교육', 'IPTM 재구성(80시간)·EDR Ⅱ · Northwestern TCR 1·2 · ACTAR 시험', '#f6e7dc', ORANGE)]
+    steps = [('기초', '1 총론 · 2 현장 조사·측정 · 3 유형별 사고 현장', 'IPTM 현장 조사(80시간) · Northwestern Crash 1', '#e6eef6', BLUE),
+             ('중급', '4–8 차량·EDR·영상·신호·뺑소니·도구 실습', 'IPTM 고급 조사·EDR Ⅰ · Northwestern Crash 2·Vehicle Dynamics', '#efe9f3', '#6b3f7d'),
+             ('고급', '9–13 재구성·인적 요인·재현실험 · 14–15 법정·교육', 'IPTM 재구성(80시간)·EDR Ⅱ · Northwestern TCR 1·2 · ACTAR 시험', '#f6e7dc', ORANGE)]
     for i, (lv, ch, ov, fill, c) in enumerate(steps):
         x, y = 40 + i * 30, 330 - i * 120
         b.append(rect(x, y, 520 - i * 30, 100, fill=fill, stroke=c, sw=1.6, rx=8))
