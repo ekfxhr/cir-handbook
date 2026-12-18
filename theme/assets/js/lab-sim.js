@@ -71,7 +71,7 @@
     var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate.apply(null, last); } });
     var cv = h('canvas', { class: 'lab-simcv', 'aria-label': '시뮬레이션 화면' }), res = h('table', { class: 'lab-tbl lab-res' });
     var log = h('table', { class: 'lab-tbl lab-log' }, [h('tr', {}, ['회', 'v1(km/h)', 'v2(km/h)', '반발계수 e', 'μ', '견인계수 f1', 'f2', '1번 오차(m)', '2번 오차(m)'].map(function (t) { return h('th', { text: t }); }))]);
-    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, gate, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
+    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, gate, h('div', { class: 'lab-toolbar' }, [run])]);
     var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '보기' }), vb2, vb3, h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log, h('div', { class: 'lab-toolbar' }, [h('button', { class: 'lab-btn', text: '기록 지우기', onclick: function () { if (!W.confirm('이 사건의 시도 기록을 지울까요?')) return; logs = []; n = 0; L.store.set('simlog-' + c.code, '[]'); while (log.rows.length > 1) log.deleteRow(1); } })])]);
     root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
     function val(k) { return parseFloat(inp[k].value); }
@@ -88,7 +88,7 @@
       gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
     }
     var Wc, Hc, ctx, anim = null;
-    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(600, Wc * 0.62)); ctx = U.hidpi(cv, Wc, Hc); }
+    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(600, Wc * (Wc < 600 ? 0.9 : 0.62))); ctx = U.hidpi(cv, Wc, Hc); }
     function simulate() {
       var d = Math.PI / 180, v1 = L.ms(val('v1')), v2 = L.ms(val('v2'));
       var V1 = [v1 * Math.cos(ang('a1') * d), v1 * Math.sin(ang('a1') * d)], V2 = [v2 * Math.cos(ang('a2') * d), v2 * Math.sin(ang('a2') * d)];
@@ -208,7 +208,7 @@
     var magic = h('button', { class: 'lab-btn lab-magic', text: '✦ 자동 정보 추출', onclick: autoFill });
     var cv = h('canvas', { class: 'lab-simcv', 'aria-label': '실무 모드 시뮬레이션 화면' });
     var replay = h('button', { class: 'lab-btn', text: '↻ 다시 재생', onclick: function () { if (last) animate(last); } });
-    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, wheelNote, gate, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, h('div', { class: 'lab-toolbar' }, [run])]);
+    var left = h('div', { class: 'lab-simside' }, [h('p', { class: 'lab-h', text: '입력 조건표 — 조사해 온 값' }), h('div', { class: 'lab-toolbar' }, [magic]), condBox, wheelNote, autoBox, h('p', { class: 'lab-h', text: '시험 값' }), tryBox, gate, h('div', { class: 'lab-toolbar' }, [run])]);
     var right = h('div', { class: 'lab-simmain' }, [h('div', { class: 'lab-viewbar' }, [h('span', { class: 'lab-viewlbl', text: '평면 · 실무 모드(회전 포함)' }), h('span', { class: 'lab-sep' }), replay]), cv, res, h('p', { class: 'lab-h', text: '시도 기록' }), log,
       h('div', { class: 'lab-toolbar' }, [h('button', { class: 'lab-btn', text: '기록 지우기', onclick: function () { if (!W.confirm('이 사건의 시도 기록을 지울까요?')) return; logs = []; n = 0; L.store.set('simxlog-' + c.code, '[]'); while (log.rows.length > 1) log.deleteRow(1); } })])]);
     root.appendChild(h('div', { class: 'lab-simwrap' }, [left, right]));
@@ -256,7 +256,7 @@
     }
     function angd(a, b) { var x = a - b; x = Math.atan2(Math.sin(x), Math.cos(x)); return Math.abs(x) / d; }
     var last = null, Wc, Hc, ctx, anim = null;
-    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(620, Wc * 0.7)); ctx = U.hidpi(cv, Wc, Hc); }
+    function size() { Wc = Math.max(320, right.clientWidth); Hc = Math.round(Math.min(620, Wc * (Wc < 600 ? 0.9 : 0.7))); ctx = U.hidpi(cv, Wc, Hc); }
     function simulate() {
       var F = {}; c.features.forEach(function (f) { F[f.id] = f.pts[0]; }); var Pp = F.POI;
       var p = { m1: val('m1'), m2: val('m2'), I1: val('I1'), I2: val('I2'), L1: val('L1'), L2: val('L2'), W1: val('W1'), W2: val('W2'), wb1: val('wb1'), wb2: val('wb2'), tr1: val('tr1'), tr2: val('tr2'),

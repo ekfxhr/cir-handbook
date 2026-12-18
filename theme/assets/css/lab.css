@@ -138,3 +138,4 @@ body:has(.lab-app) .md-typeset>p{max-width:46rem}
 .lab-form label.auto{animation:labauto 1.2s ease-out}
 .lab-autotbl td,.lab-autotbl th{font-size:.66rem}
 .lab-autobox{margin:.4rem 0}
+@media (max-width:600px){.lab-simside{max-height:none;overflow:visible}.lab-simside .lab-form label{grid-template-columns:1fr 5.8em 3.5em}.lab-form em{min-width:3.5em}}
