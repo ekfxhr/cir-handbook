@@ -165,7 +165,7 @@
 ## 출처 References
 
 - [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙). 국가법령정보센터 — 제3조, 제4조의2, 제11조, 제14조.
-- [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — 시험 설계, 표 3·5–7. 레이저 스캐너 수치는 이 논문이 인용한 선행 연구(2차 확인).
+- [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — 시험 설계, 표 3·5–7. 레이저 스캐너 수치는 이 논문이 인용한 선행 연구 Perc·Topolšek(2020, Accident Analysis & Prevention 135, 105391, doi:10.1016/j.aap.2019.105391)의 4–6 mm(원 논문 2차 확인).
 - [3] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf). 대한교통학회지 28(3), 119–130쪽.
 - [4] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.
 - [5] Forensic Science Regulator (2024). [Forensic science providers: validation (FSR-G-201), Issue 2](https://www.gov.uk/government/publications/forensic-science-providers-validation). GOV.UK.
