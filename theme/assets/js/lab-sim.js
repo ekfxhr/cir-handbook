@@ -83,7 +83,7 @@
       var probs = [];
       [[condBox, COND], [tryBox, TRY]].forEach(function (g) { g[0].querySelectorAll('label').forEach(function (lb, i) { var b = bad(g[1][i][0]); lb.classList.toggle('miss', !!b); if (b) probs.push(g[1][i][1] + ' — ' + b); }); });
       run.disabled = probs.length > 0;
-      if (ran) { ran = false; res.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
+      if (ran) { ran = false; res.innerHTML = ''; if (typeof crushBox !== 'undefined') crushBox.innerHTML = ''; res.appendChild(h('tr', {}, [h('th', { text: '판정' }), h('td', { text: '조건이 바뀌었다 — 다시 실행해야 결과가 나온다' })])); }
       gate.textContent = probs.length ? '실행 전에 고칠 칸 ' + probs.length + '개: ' + probs.slice(0, 3).join(' · ') + (probs.length > 3 ? ' 외' : '') : '조건표 완성';
       gate.className = 'lab-gate ' + (probs.length ? 'no' : 'ok');
     }
@@ -273,8 +273,24 @@
         ['1번 차 정지', '위치 오차 ' + r2(ep[0], 2) + ' m, 방향 차이 ' + r2(eh[0], 1) + '°, 충돌 뒤 ' + r2(R.post[0].t, 1) + ' s'],
         ['2번 차 정지', '위치 오차 ' + r2(ep[1], 2) + ' m, 방향 차이 ' + r2(eh[1], 1) + '°, 충돌 뒤 ' + r2(R.post[1].t, 1) + ' s'],
         ['판정', ok ? '두 차 모두 위치 0.5 m·방향 5° 안 — 이 범위에 드는 시험 값 조합은 여럿일 수 있다' : '허용 오차 밖 — 시험 값을 조정한다']].forEach(function (q) { res.appendChild(h('tr', {}, [h('th', { text: q[0] }), h('td', { text: q[1] })])); });
+      crushCheck(I.Eloss, p);
       n++; var row = [n, val('v1'), val('v2'), val('e'), val('mu'), r2(ep[0], 2), r2(eh[0], 1), r2(ep[1], 2), r2(eh[1], 1)]; logRow(row); logs.push(row); L.store.set('simxlog-' + c.code, JSON.stringify(logs.slice(-200)));
       last = { R: R, tg: tg, p: p }; animate(last);
+    }
+    var crushBox = h('div', { class: 'lab-crush' }); right.insertBefore(crushBox, res.nextSibling);
+    function crushCheck(Eloss, p) {
+      crushBox.innerHTML = ''; var K = c.pro.crush; if (!K) return;
+      var t = h('table', { class: 'lab-tbl lab-res' }, [h('tr', {}, ['찌그러짐 에너지(3단계)', 'C1–C6(cm)', 'A(N/m) · B(N/m²) · 손상 폭(m)', '흡수 에너지'].map(function (x) { return h('th', { text: x }); }))]);
+      var Es = K.map(function (k, i) { var E = L.crushE(k.A, k.B, k.w, k.C); t.appendChild(h('tr', {}, [(i + 1) + '번 차 ' + (i ? '옆면' : '앞면'), k.C.map(function (x) { return Math.round(x * 100); }).join(' · '), k.A + ' · ' + k.B + ' · ' + k.w.toFixed(2), r2(E / 1000, 1) + ' kJ'].map(function (x) { return h('td', { text: x }); }))); return E; });
+      var Ec = Es[0] + Es[1], diff = (Eloss - Ec) / Ec * 100, mr = p.m1 * p.m2 / (p.m1 + p.m2), e = p.e;
+      var du = Math.sqrt(2 * Ec / (mr * Math.max(1e-6, 1 - e * e))), dv1 = (1 + e) * p.m2 / (p.m1 + p.m2) * du, dv2 = (1 + e) * p.m1 / (p.m1 + p.m2) * du;
+      var ed = c.edr && c.edr[0] && c.edr[0].dv, last = ed ? ed[ed.length - 1] : null, edv = last ? Math.hypot(last.x, last.y) : null;
+      [['찌그러짐 에너지 합', r2(Ec / 1000, 1) + ' kJ'],
+        ['시험 값의 충돌 손실 에너지', r2(Eloss / 1000, 1) + ' kJ — 찌그러짐 에너지와 ' + (diff >= 0 ? '+' : '') + r2(diff, 0) + '%'],
+        ['에너지로 구한 Δv(정면 중심 충돌 가정, 반발계수 ' + r2(e, 2) + ')', '1번 ' + r2(dv1 * 3.6, 1) + ' km/h, 2번 ' + r2(dv2 * 3.6, 1) + ' km/h'],
+        ['1번 차 EDR Δv(최종값 합성)', edv != null ? r2(edv, 1) + ' km/h' : '자료 없음']].forEach(function (q) { t.appendChild(h('tr', {}, [h('th', { text: q[0] }), h('td', { text: q[1], colSpan: 3 })])); });
+      crushBox.appendChild(t);
+      crushBox.appendChild(h('p', { class: 'lab-note', text: '찌그러짐 에너지는 운동량 계산과 따로 나온 값이다. 두 값이 크게 다르면 속도·반발계수·충격량비 가운데 무엇이 어긋났는지 다시 본다. 에너지로 구한 Δv는 충격이 무게중심을 지나는 정면 충돌을 가정하므로, 차가 많이 도는 충돌에서는 운동량 모형의 Δv보다 크게 나올 수 있다.' }));
     }
     function animate(o) {
       if (anim) cancelAnimationFrame(anim);

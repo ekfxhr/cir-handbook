@@ -289,6 +289,29 @@
     var r2_ = postRun({ m: p.m2, I: p.I2, wb: p.wb2, tr: p.tr2, x: B.x, y: B.y, h: p.h2, vx: o.B.vx, vy: o.B.vy, w: o.B.w }, p.wh2, p.muRoad);
     return { C: C, imp: o, pre: [A, B], post: [r1, r2_] };
   }
+  /* ---------- 3단계: 찌그러짐 에너지(CRASH3식 선형 강성 모형) ----------
+     힘(단위 폭) = A + B·C, 흡수 에너지 E = ∫ (A·C + B·C²/2 + A²/2B) dw (Scurlock 식 13·17; Batista 2005 식 11–13).
+     A·B는 b0(손상 없는 한계 속도)·b1(속도–찌그러짐 기울기)에서 A = m·b0·b1/w, B = m·b1²/w (Batista 식 8·12, 손상 폭 w로 나눔).
+     측정점 C1–C6은 손상 폭을 다섯 등분한 여섯 점, 사다리꼴 적분. */
+  function crushE(A, B, w, C) {
+    var G = A * A / (2 * B), f = C.map(function (c) { return A * c + B * c * c / 2 + G; }), dw = w / (C.length - 1), E = 0;
+    for (var i = 0; i < C.length - 1; i++) E += (f[i] + f[i + 1]) / 2 * dw;
+    return E;
+  }
+  function crushMake(r, E, A, B, w) {
+    // 모양: 한쪽으로 치우친 사다리꼴 + 잔물결, 에너지 E에 맞게 배율을 이분법으로 맞춤
+    var pk = r(), base = [0, 1, 2, 3, 4, 5].map(function (i) { var x = i / 5; return Math.max(0.15, 1 - 1.4 * Math.abs(x - pk)) + 0.08 * (r() - 0.5); });
+    var lo = 0, hi = 3;
+    for (var k = 0; k < 60; k++) { var mid = (lo + hi) / 2; if (crushE(A, B, w, base.map(function (b) { return b * mid; })) > E) hi = mid; else lo = mid; }
+    return base.map(function (b) { return Math.round(b * lo * 100) / 100; });
+  }
+  function crushSplit(Et, S1, S2) {
+    // 두 차가 같은 최대 힘을 받는다고 보고(작용·반작용) 균일 찌그러짐 기준으로 에너지를 나눔
+    function Eu(S, F) { var c = Math.max(0, (F / S.w - S.A) / S.B); return S.w * (S.A * c + S.B * c * c / 2 + S.A * S.A / (2 * S.B)); }
+    var lo = 0, hi = 5e6;
+    for (var k = 0; k < 80; k++) { var F = (lo + hi) / 2; if (Eu(S1, F) + Eu(S2, F) > Et) hi = F; else lo = F; }
+    var e1 = Eu(S1, lo); return [e1, Et - e1];
+  }
   function genXCROSS(r, L) {
     var m1 = Math.round(1350 + 500 * r()) + 75, m2 = Math.round(1450 + 600 * r()) + 75;
     var L1 = 4.7, W1 = 1.85, L2 = 4.6, W2 = 1.85, wb1 = 2.80, wb2 = 2.75, tr1 = 1.60, tr2 = 1.60;
@@ -321,7 +344,7 @@
     var edr = [{ veh: '1번 차(승용, 2022년식)', event: '전개 사건(운전석 에어백)', lock: '잠김', pre: preX(v1, r), dv: pulse(dv1[0], -dv1[1]), belt: '착용' }];
     var sol = '참값(실무 모형): 반발계수 ' + r2(e, 2) + ', 충격량비 ' + r2(mu, 2) + '(붙음 한계 μ0 ' + r2(R.imp.mu0, 2) + ', ' + R.imp.mode + '), 충돌 직후 회전 1번 ' + r2(R.imp.A.w * 180 / Math.PI, 1) + '°/s · 2번 ' + r2(R.imp.B.w * 180 / Math.PI, 1) + '°/s, 충돌 손실 에너지 ' + r2(R.imp.Eloss / 1000, 1) + ' kJ.';
     var Q = [rangeQ('v1', '1번 차의 충돌 속도', 'km/h', kmh(v1), sol, 0.15), rangeQ('v2', '2번 차의 충돌 속도', 'km/h', kmh(v2), sol, 0.15)];
-    return {
+    var out = {
       title: '신호 없는 교차로 직각 충돌(실무 — 회전 포함)', vehicles: [{ name: '1번 차(동쪽으로 진행)', mass: m1 }, { name: '2번 차(북쪽으로 진행)', mass: m2 }],
       brief: ['14시 10분, 신호기가 없는 교차로에서 동쪽으로 가던 1번 차와 북쪽으로 가던 2번 차가 직각으로 부딪혔다. 두 차는 부딪힌 뒤 돌면서 미끄러져 멈췄다.',
         '차량 제원과 탑승자를 더한 질량: 1번 차 ' + m1 + ' kg, 2번 차 ' + m2 + ' kg(제원표 공차중량 + 탑승자 체중).',
@@ -337,6 +360,15 @@
       video: null, edr: edr, questions: Q,
       pro: { p: p, out: { rest: [[q1.x, q1.y, q1.h], [q2.x, q2.y, q2.h]] }, imp: R.imp }
     };
+    // 3단계 찌그러짐 자료 — 기존 참값·측정값이 바뀌지 않도록 모든 난수 사용 뒤에 만든다
+    var wd1 = 1.50, wd2 = 1.70, b01 = 2.2 + 1.1 * r(), b11 = 26 + 8 * r(), b02 = 2.2 + 1.1 * r(), b12 = 16 + 6 * r();
+    var S1 = { A: Math.round(m1 * b01 * b11 / wd1 / 100) * 100, B: Math.round(m1 * b11 * b11 / wd1 / 1000) * 1000, w: wd1 }, S2 = { A: Math.round(m2 * b02 * b12 / wd2 / 100) * 100, B: Math.round(m2 * b12 * b12 / wd2 / 1000) * 1000, w: wd2 };
+    var Es = crushSplit(R.imp.Eloss, S1, S2), C1 = crushMake(r, Es[0], S1.A, S1.B, wd1), C2 = crushMake(r, Es[1], S2.A, S2.B, wd2);
+    var cm = function (C) { return C.map(function (x) { return Math.round(x * 100); }).join(' · '); };
+    out.brief.splice(5, 0, '찌그러짐 측정(손상 폭을 다섯 등분한 여섯 점, cm): 1번 차 앞면 손상 폭 ' + wd1.toFixed(2) + ' m — C1–C6 ' + cm(C1) + ' / 2번 차 왼쪽 옆면 손상 폭 ' + wd2.toFixed(2) + ' m — C1–C6 ' + cm(C2) + '. 강성계수(같은 차종의 공개 충돌 시험 자료에서 구한 값으로 본다): 1번 차 앞면 A ' + S1.A + ' N/m · B ' + S1.B + ' N/m², 2번 차 옆면 A ' + S2.A + ' N/m · B ' + S2.B + ' N/m².');
+    out.pro.crush = [{ A: S1.A, B: S1.B, w: wd1, C: C1, E: crushE(S1.A, S1.B, wd1, C1) }, { A: S2.A, B: S2.B, w: wd2, C: C2, E: crushE(S2.A, S2.B, wd2, C2) }];
+    out.tasks.splice(3, 0, 'sim: 찌그러짐 측정값과 강성계수로 흡수 에너지를 구해, 시험 값의 충돌 손실 에너지와 EDR Δv에 견준다(실무 모드 결과표 아래)');
+    return out;
   }
   var GEN = { SKID: genSKID, YAW: genYAW, CROSS: genCROSS, PED: genPED, FALL: genFALL, XCROSS: genXCROSS };
   function parse(code) { var m = /^(SKID|YAW|CROSS|PED|FALL|XCROSS)-([123])-(\d{1,7})$/.exec(String(code || '').trim().toUpperCase()); return m ? { type: m[1], level: +m[2], seed: +m[3] } : null; }
@@ -375,5 +407,5 @@
     el.innerHTML = c ? '<span class="lab-case-code">' + c.code + '</span><span class="lab-badge">교육용 가상 값</span><span>' + c.typeName + ' · ' + c.levelName + ' — ' + c.title + '</span><a href="case.html#c=' + c.code + '">사건 기록으로</a>'
       : '<span>불러온 사건이 없다.</span><a href="case.html">사건 생성기에서 사건을 고른다</a>';
   }
-  W.CIRLab = { impact2D: impact2D, postRun: postRun, xRun: xRun, xGeom: xGeom, impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
+  W.CIRLab = { crushE: crushE, impact2D: impact2D, postRun: postRun, xRun: xRun, xGeom: xGeom, impulse: impulse, G: G, kmh: kmh, ms: ms, r2: r2, TYPES: TYPES, LEVELS: LEVELS, make: make, parse: parse, randomCode: randomCode, current: current, store: store, grade: grade, theme: theme, caseBar: caseBar };
 })(window);
