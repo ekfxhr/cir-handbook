@@ -134,7 +134,7 @@
 | 항목 | 한국 | 미국 | 영국 |
 |---|---|---|---|
 | 조사 근거 | 도로교통법 제54조 제6항, 시행령 제32조, 교통사고 조사규칙 [1] [2] [4] | 주별 법령·기관 기준 | — |
-| 단계별 교육 | 공개 기준 없음 | 현장 조사·고급·재구성 각 80시간 [8] [10] [16] | — |
+| 단계별 교육 | 한국도로교통공단이 교통조사관 대상 기본(3일)·분석(1–3주) 과정을 운영 [18]. 이수 순서·의무 요건은 공개 기준 없음 | 현장 조사·고급·재구성 각 80시간 [8] [10] [16] | — |
 | 개인 인증 | 도로교통사고감정사(국가공인 민간자격) [7] | ACTAR 시험과 5년 보수교육 [11] [12] | — |
 | 품질 요건 | 국내 공개 기준 없음 | 기관별 | 영상 속도 추정은 17025 인정 [15], 충돌 조사 전체는 실무규약 적용 밖 [14] |
 
@@ -180,3 +180,4 @@
 - [15] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.
 - [16] Pennsylvania Department of Education, Institute for Law Enforcement Education. [On-Scene and Homicide by Vehicle Collision Investigation (CL-302)](https://education.pa.gov/Postsecondary-Adult/ILEE/Courses/Collision/Pages/On-Scene-and-Homicide-by-Vehicle-Collision-Investigation.aspx). Commonwealth of Pennsylvania.
 - [17] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. 2.1·3.1절.
+- [18] 한국도로교통공단. [교통사고조사 교육 — 교육안내 및 일정](https://www.safedriving.or.kr/eeGuide/selectEeGuide06.do). 안전운전 통합민원(2026. 12. 18. 열람).
