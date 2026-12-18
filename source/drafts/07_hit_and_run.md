@@ -159,6 +159,6 @@
 - [6] 대법원 2007. 4. 12. 선고 2007도828 판결. [국가법령정보센터](https://www.law.go.kr/판례/(2007도828)).
 - [7] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — 2.2.2절(11쪽).
 - [8] 손성건, 박하선, 이진숙, 홍성욱, 박성우, 조성희 (2000). [열분해-가스크로마토그라피에 의한 자동차 페인트 분석](https://www.koreascience.kr/article/JAKO200019068854903.page). 분석과학 13(1), 101–107쪽. doi:10.5806/AST.2000.13.1.101 — 초록.
-- [9] 이상엽. [뺑소니 사고조사를 위한 딥러닝 기반의 국산자동차 차종 분류](https://m.earticle.net/Article/A399613). earticle 수록 — 초록(학술지·권호 2차 확인).
+- [9] 이상엽 (2021). [뺑소니 사고조사를 위한 딥러닝 기반의 국산자동차 차종 분류](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002750507). 한국치안행정논집 18(3), 171–185쪽. doi:10.25023/kapsa.18.3.202108.171 — 초록.
 - [10] 대법원 2002. 1. 11. 선고 2001도5369 판결. [국가법령정보센터](https://www.law.go.kr/판례/(2001도5369)).
 - [11] 대법원 2001. 1. 5. 선고 2000도2563 판결. [국가법령정보센터](https://www.law.go.kr/판례/(2000도2563)).
