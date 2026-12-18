@@ -349,7 +349,7 @@
     var okp = f.err[0] < 0.5 && f.err[1] < 0.5, okh = angDiff(f.R.post[0].h, s.tg[0][2]) < 10 * Math.PI / 180 && angDiff(f.R.post[1].h, s.tg[1][2]) < 10 * Math.PI / 180;
     return { v: f.v, ok: okp && okh, e: s.p.e, mu: s.p.mu };
   }
-  function genXCROSS(r, L) {
+  function genXCROSS(r, L, ver) {
     var m1 = Math.round(1350 + 500 * r()) + 75, m2 = Math.round(1450 + 600 * r()) + 75;
     var L1 = 4.7, W1 = 1.85, L2 = 4.6, W2 = 1.85, wb1 = 2.80, wb2 = 2.75, tr1 = 1.60, tr2 = 1.60;
     var k1 = 1.33 + 0.08 * r(), k2 = 1.30 + 0.08 * r(), I1 = Math.round(m1 * k1 * k1 / 10) * 10, I2 = Math.round(m2 * k2 * k2 / 10) * 10;
@@ -398,7 +398,7 @@
       pro: { p: p, out: { rest: [[q1.x, q1.y, q1.h], [q2.x, q2.y, q2.h]] }, imp: R.imp }
     };
     // 3단계 찌그러짐 자료 — 기존 참값·측정값이 바뀌지 않도록 모든 난수 사용 뒤에 만든다
-    var wd1 = 1.50, wd2 = 1.70, b01 = 2.2 + 1.1 * r(), b11 = 26 + 8 * r(), b02 = 2.2 + 1.1 * r(), b12 = 16 + 6 * r();
+    var wd1 = 1.50, wd2 = 1.70, b01 = 2.2 + 1.1 * r(), b11 = ver >= 2 ? 22 + 13 * r() : 26 + 8 * r(), b02 = 2.2 + 1.1 * r(), b12 = 16 + 6 * r();
     var S1 = { A: Math.round(m1 * b01 * b11 / wd1 / 100) * 100, B: Math.round(m1 * b11 * b11 / wd1 / 1000) * 1000, w: wd1 }, S2 = { A: Math.round(m2 * b02 * b12 / wd2 / 100) * 100, B: Math.round(m2 * b12 * b12 / wd2 / 1000) * 1000, w: wd2 };
     var Es = crushSplit(R.imp.Eloss, S1, S2), C1 = crushMake(r, Es[0], S1.A, S1.B, wd1), C2 = crushMake(r, Es[1], S2.A, S2.B, wd2);
     var cm = function (C) { return C.map(function (x) { return Math.round(x * 100); }).join(' · '); };
@@ -408,17 +408,18 @@
     return out;
   }
   var GEN = { SKID: genSKID, YAW: genYAW, CROSS: genCROSS, PED: genPED, FALL: genFALL, XCROSS: genXCROSS };
-  function parse(code) { var m = /^(SKID|YAW|CROSS|PED|FALL|XCROSS)-([123])-(\d{1,7})$/.exec(String(code || '').trim().toUpperCase()); return m ? { type: m[1], level: +m[2], seed: +m[3] } : null; }
+  /* 사건 번호 끝의 -V2: 판 표시. 판이 없는 옛 번호는 옛 범위로 같은 사건을 다시 만든다(XCROSS 앞면 b1: 옛 26–34 /s, V2 22–35 /s — NHTSA NCAP 5건 실측 22.9–34.7). */
+  function parse(code) { var m = /^(SKID|YAW|CROSS|PED|FALL|XCROSS)-([123])-(\d{1,7})(?:-V([2-9]))?$/.exec(String(code || '').trim().toUpperCase()); return m ? { type: m[1], level: +m[2], seed: +m[3], ver: m[4] ? +m[4] : 1 } : null; }
   function make(code) {
     var p = parse(code); if (!p) return null;
-    var c = GEN[p.type](rng(p.seed * 7919 + p.level * 31), p.level);
-    c.code = p.type + '-' + p.level + '-' + p.seed; c.type = p.type; c.level = p.level; c.typeName = TYPES[p.type]; c.levelName = LEVELS[p.level];
+    var c = GEN[p.type](rng(p.seed * 7919 + p.level * 31), p.level, p.ver);
+    c.code = p.type + '-' + p.level + '-' + p.seed + (p.ver > 1 ? '-V' + p.ver : ''); c.ver = p.ver; c.type = p.type; c.level = p.level; c.typeName = TYPES[p.type]; c.levelName = LEVELS[p.level];
     return c;
   }
   function randomCode(type, level) {
     var ks = Object.keys(TYPES); type = type && TYPES[type] ? type : ks[Math.floor(Math.random() * ks.length)];
     level = level || (1 + Math.floor(Math.random() * 3));
-    return type + '-' + level + '-' + (1000 + Math.floor(Math.random() * 899000));
+    return type + '-' + level + '-' + (1000 + Math.floor(Math.random() * 899000)) + (type === 'XCROSS' ? '-V2' : '');
   }
   var store = {
     get: function (k) { try { return W.localStorage.getItem('cir-lab-' + k); } catch (e) { return null; } },
