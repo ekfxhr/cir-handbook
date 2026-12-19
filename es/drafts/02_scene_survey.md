@@ -57,7 +57,7 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 ### Paso 3 — Búsqueda y distinción de huellas en la superficie vial
 
 - Observe las huellas desde la distancia y desde varias direcciones. Los lentes polarizados a veces ayudan [2].
-- Existen tres causas de huellas de neumáticos: desaceleración brusca (frenado o colisión), aceleración brusca (cuando la fuerza motriz supera el agarre de la superficie vial) y cambio brusco de dirección (maniobra de dirección o colisión con un objeto fijo o vehículo) [2].
+- Existen tres causas de huellas de neumáticos: desaceleración extrema (frenado o colisión), aceleración extrema (cuando la fuerza motriz supera el agarre de la superficie vial) y cambio extremo de dirección (maniobra de dirección o colisión con un objeto fijo o vehículo) [2].
 
 ![Four types of tire marks: skid mark, yaw mark, ABS mark, tire print (explanatory diagram)](../../fig41_tire_marks.svg)
 
@@ -69,8 +69,8 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 | Impronta de neumático | Patrón de la banda de rodamiento dejado por un neumático que rueda sobre una superficie blanda o líquido [2] | Identificación del vehículo, dirección de desplazamiento |
 | Huella de ABS | huellas de vehículos equipados con ABS, que «a veces, pero no siempre» pueden producirse y son «mucho menos nítidas» que las huellas de rueda bloqueada [4] | Ubicación del frenado. Más difícil de encontrar que una huella de rueda bloqueada |
 | Surco y rayadura en la superficie vial | Huellas donde la carrocería o una pieza del vehículo excavó o rayó la superficie vial | La forma del surco permite inferir qué pieza rayó la superficie vial [2] |
-| Escombros | Fragmentos de vidrio, pintura y piezas | solo un indicador débil que señala el punto de colisión [2] |
-| Líquido | Salpicadura, escurrimiento, encharcamiento y absorción de refrigerante, aceite y sangre | donde se acumuló es donde el líquido se detuvo [2] |
+| Escombros | Fragmentos de vidrio, pintura y piezas | indicador deficiente del lugar donde realmente ocurrió la colisión [2] |
+| Líquido | Salpicadura, escurrimiento, encharcamiento y absorción de refrigerante, aceite y sangre | el charco se forma donde el líquido deja de moverse [2] |
 
 - Vinculación de huellas a un vehículo: compare el estado de los neumáticos, el ancho del neumático y el ancho de vía (trocha) con la huella, y examine conjuntamente el roce en el flanco del neumático, el patrón de la banda de rodamiento y la posición final del vehículo [2].
 
@@ -101,8 +101,8 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 | Método | Cuándo utilizarlo | Fundamento |
 |---|---|---|
 | método de coordenadas | Mida dos veces en ángulo recto desde una línea base que prolongue la acera o el borde de la vía | [2] |
-| método de línea base (línea de estación) | Fije una línea base estable cuando los puntos de referencia estén muy alejados | [2] |
-| método de triangulación | Mida desde dos puntos fijos cuando el terreno sea irregular | [2] |
+| método de línea de estación | Se usa cuando hay una distancia larga entre dos puntos o líneas de referencia | [2] |
+| método de triangulación | Se usa cuando los otros métodos son menos prácticos, por ejemplo en terreno irregular | [2] |
 
 - Entre las herramientas de medición, el equipo láser de topografía es el más preciso, y la confiabilidad disminuye en el orden de cintas métricas de acero y fibra de vidrio, odómetro manual (rueda de medición), conteo de pasos, odómetros vehiculares y estimación visual [2]. Para los criterios de inspección por herramienta, véase el [Capítulo 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) del *Crime Scene Examination Handbook*.
 
@@ -160,13 +160,13 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 | Elemento | Corea | Estados Unidos (California) | Reino Unido |
 |---|---|---|---|
 | Elementos de investigación en el lugar de los hechos | Reglamento de Investigación, Artículo 10 [1] | curso básico policial LD29: tipos de indicios, prevención de contaminación, registro [2] | guía para tribunales: huellas de neumáticos, escombros, marcas de arrastre peatonal [4] |
-| Determinación de puntos | Métodos de dos y tres puntos (Artículo 11) [1] | Métodos de coordenadas, línea base y triangulación [2] | Estación total, escaneo láser, GPS, drones [4] |
+| Determinación de puntos | Métodos de dos y tres puntos (Artículo 11) [1] | Métodos de coordenadas, línea de estación y triangulación [2] | Estación total, escaneo láser, GPS, drones [4] |
 | Diagrama | 1/400 por principio, dirección indicada (Artículo 14) [1] | Diagrama a escala a partir de resultados de medición | — |
 | Tecnología de medición | No existe estándar coreano público | Informe de la Administración Federal de Carreteras: costo y horas de capacitación por herramienta [3] | — |
 
 ### Qué criterio seguir
 
-- **Determinación de puntos.** Los criterios de los tres países protegen contra el mismo riesgo: el mismo punto debe poder encontrarse de nuevo después del remolque y la limpieza. Los métodos de dos y tres puntos coreanos son la forma exigida para el informe de inspección en el lugar de los hechos y el croquis (artículo 11) [1]. Cuando los puntos de referencia están lejos o hay muchas huellas, medir solo con dos y tres puntos multiplica las mediciones y acumula error. En ese caso es más eficiente el método de línea base (coordenadas) del material de formación de Estados Unidos [2]. En el lugar, el investigador toma coordenadas con el método de línea base o con una estación total y registra también, a partir de esas coordenadas, las distancias de dos puntos de los puntos clave, cumpliendo ambos criterios.
+- **Determinación de puntos.** Los criterios de los tres países protegen contra el mismo riesgo: el mismo punto debe poder encontrarse de nuevo después del remolque y la limpieza. Los métodos de dos y tres puntos coreanos son la forma exigida para el informe de inspección en el lugar de los hechos y el croquis (artículo 11) [1]. Cuando los puntos de referencia están lejos o hay muchas huellas, medir solo con dos y tres puntos multiplica las mediciones y acumula error. En ese caso es más eficiente el método de coordenadas o de línea de estación del material de formación de Estados Unidos [2]. En el lugar, el investigador toma coordenadas con uno de estos métodos o con una estación total y registra también, a partir de esas coordenadas, las distancias de dos puntos de los puntos clave, cumpliendo ambos criterios.
 - **Croquis.** El principio coreano de escala 1/400 y la indicación de la orientación permiten comparar los croquis de distintos casos con la misma base [1]. El «croquis a escala a partir de los resultados de medición» de Estados Unidos evita que el croquis se aparte de las mediciones [2]. Los dos no se contradicen: imprima a 1/400 el croquis trazado a partir de las mediciones e indique la orientación.
 - **Tecnología de medición.** Corea no tiene un criterio público por herramienta. Al elegir equipo, valore el costo y las horas de formación por herramienta recopilados en el informe de la Administración Federal de Carreteras [3] junto con la exactitud. Registre qué equipo se usó y su exactitud.
 
