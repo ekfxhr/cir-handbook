@@ -38,8 +38,9 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 | Chapter 10 Crash reconstruction | A3 · A8 · B2 · B7 · B8 · B16 · B19 · C1 · D1·D2·D4·D5 · E4 |
 | Chapter 11 Pedestrian collision reconstruction | A1 · A3 · A4 |
 | Chapter 13 Human factors | A2 · A3 · A4 · A8 · A11 · D7 · E4 |
+| Chapter 15 Court submission and case law | A3 · E4 |
 
-- Chapter 9 (digital analysis tools), Chapter 12 (simulation), Chapter 14 (reconstruction tests), Chapter 15 (court submission), and Chapter 16 (training) are used in common for all cards, not for specific types.
+- Chapter 9 (digital analysis tools), Chapter 12 (simulation), Chapter 14 (reconstruction tests), and Chapter 16 (training) are used in common for all cards, not for specific types. For Chapter 15, only cards that share case law are listed.
 
 ## A. Vehicle to person
 
@@ -68,7 +69,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 - **Secure first:** Point at which the pedestrian could be perceived (first appearance frame in video); lighting and sight-line obstructions
 - **Separating fact → evidence:** Avoidability (perception point, reaction time, stopping distance) → video, marks, and sight-line reenactment (Chapter 13)
 - **Case law:** Supreme Court Decision 2022Do1401 (June 16, 2022) — in a shopping district with many pedestrians, the principle of trust is excluded; lower court's acquittal reversed and remanded [4] · Suwon District Court Decision 2018No7638 (Oct. 10, 2019) — straight section about 16.93 m; acquitted because avoidability could not be concluded [5] · Changwon District Court Decision 2026Gohap69 (Oct. 20, 2026) — acquitted (first instance) [5]
-- **Related chapters:** 3, 10, 11, 13 · **Fault chart:** Ped. 20–Ped. 23
+- **Related chapters:** 3, 10, 11, 13, 15 · **Fault chart:** Ped. 20–Ped. 23
 
 ### A4 Pedestrian traveling on the roadway or road edge
 
@@ -386,7 +387,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 - **Secure first:** Speed from marks, video, and EDR and its uncertainty
 - **Separating fact → evidence:** Whether speeding and whether the crash could have been avoided at the speed limit → calculations in Chapters 10 and 13
 - **Case law:** Supreme Court Decision 2025Do1049 (June 12, 2025) — substantial causation between speeding and the crash; two expert examinations by KoROAD and NFS (prosecution dismissed) [4] · Suwon District Court Decision 2018No7638 (Oct. 10, 2019) — avoidability expert examination; acquitted [5] · Ulsan District Court Decision 2024No652 (Jan. 7, 2025) — causation recognized between exceeding the speed limit in a Hi-pass section of a motor-vehicle-only road and a collision with a motorcycle crossing a safety zone (lower court's acquittal reversed; fine of 2.5 million won) [4]
-- **Related chapters:** 5, 10, 13
+- **Related chapters:** 5, 10, 13, 15
 
 ### E5 Railroad crossing · E7 Animal on the road · E8 Designated driver, electric vehicle, and military vehicle
 

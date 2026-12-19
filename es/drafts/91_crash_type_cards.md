@@ -38,8 +38,9 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 | Capítulo 10 Reconstrucción de accidentes | A3 · A8 · B2 · B7 · B8 · B16 · B19 · C1 · D1·D2·D4·D5 · E4 |
 | Capítulo 11 Reconstrucción de atropellos de peatones | A1 · A3 · A4 |
 | Capítulo 13 Factores humanos | A2 · A3 · A4 · A8 · A11 · D7 · E4 |
+| Capítulo 15 Presentación ante el tribunal y jurisprudencia | A3 · E4 |
 
-- El Capítulo 9 (herramientas de análisis digital), Capítulo 12 (simulación), Capítulo 14 (ensayos de reconstrucción), Capítulo 15 (presentación judicial) y Capítulo 16 (capacitación) se utilizan en común para todas las tarjetas, no para tipos específicos.
+- El Capítulo 9 (herramientas de análisis digital), Capítulo 12 (simulación), Capítulo 14 (ensayos de reconstrucción) y Capítulo 16 (capacitación) se utilizan en común para todas las tarjetas, no para tipos específicos. Para el Capítulo 15 solo se indican las tarjetas que comparten jurisprudencia.
 
 ## A. Vehículo contra persona
 
@@ -68,7 +69,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 - **Asegurar primero:** Punto en el que pudo percibirse al peatón (primer fotograma de aparición en video); iluminación y obstrucciones de línea de visión
 - **Hecho diferenciador → evidencia:** Evitabilidad (punto de percepción, tiempo de reacción, distancia de detención) → video, huellas y reconstrucción de línea de visión (Capítulo 13)
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2022Do1401 (16 jun. 2022) — en una zona comercial con muchos peatones, se excluye el principio de confianza; absolución inferior revocada y devuelta [4] · Sentencia del Tribunal de Distrito de Suwon 2018No7638 (10 oct. 2019) — tramo recto aprox. 16.93 m; absuelto por no poderse concluir evitabilidad [5] · Sentencia del Tribunal de Distrito de Changwon 2026Gohap69 (20 oct. 2026) — absuelto (primera instancia) [5]
-- **Capítulos relacionados:** 3, 10, 11, 13 · **Lámina de culpa:** Ped. 20–Ped. 23
+- **Capítulos relacionados:** 3, 10, 11, 13, 15 · **Lámina de culpa:** Ped. 20–Ped. 23
 
 ### A4 Peatón transitando por la calzada o el borde de la vía
 
@@ -386,7 +387,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 - **Asegurar primero:** Velocidad a partir de huellas, video y EDR y su incertidumbre
 - **Hecho diferenciador → evidencia:** Si hubo exceso de velocidad y si el accidente habría podido evitarse al límite de velocidad → cálculos en Capítulos 10 y 13
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2025Do1049 (12 jun. 2025) — causalidad sustancial entre exceso de velocidad y accidente; dos peritajes de KoROAD y NFS (acusación desestimada) [4] · Sentencia del Tribunal de Distrito de Suwon 2018No7638 (10 oct. 2019) — peritaje de evitabilidad; absuelto [5] · Sentencia del Tribunal de Distrito de Ulsan 2024No652 (7 ene. 2025) — causalidad reconocida entre exceder el límite de velocidad en tramo Hi-pass de vía exclusiva para vehículos automotores y colisión con motocicleta que cruzaba zona de seguridad (absolución inferior revocada; multa de 2.5 millones de wones) [4]
-- **Capítulos relacionados:** 5, 10, 13
+- **Capítulos relacionados:** 5, 10, 13, 15
 
 ### E5 Cruce ferroviario · E7 Animal en la vía · E8 Conductor designado, vehículo eléctrico y vehículo militar
 
