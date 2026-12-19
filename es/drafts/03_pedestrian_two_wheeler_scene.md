@@ -3,7 +3,7 @@ title: "Escenarios de accidentes por tipo — peatones, motocicletas, bicicletas
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/03_pedestrian_two_wheeler_scene.md
-source_commit: 6885f0b
+source_commit: d280f78
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
