@@ -87,6 +87,7 @@ En el acta de inspección en el lugar, registre los hechos medidos sin conceptos
 | Limitaciones | Qué no muestran los resultados; hechos no confirmados que podrían cambiar los resultados | Capítulo 13 |
 
 - Redacte las conclusiones que rozan el juicio legal, como la evitabilidad, en forma de resultados de cálculo; por ejemplo: «Si se circula al límite de velocidad, la distancia necesaria para detenerse es ○–○ m, y la distancia desde el punto de percepción hasta el punto de impacto es ○–○ m», dejando los juicios de negligencia y causalidad al tribunal [3].
+- Redacte de la misma forma las conclusiones de velocidad. Ejemplo: «La velocidad inmediatamente anterior a la colisión es de ○○–○○ km/h para un coeficiente de fricción de 0.6–0.8 y un error de medición de la longitud de la huella de ±0.3 m. El dato de entrada que más cambia este rango es el coeficiente de fricción, que se fijó con valores de prueba en la misma superficie.» Redactada así, el tribunal puede ver en una sola oración el rango, los supuestos y su fundamento (capítulos 10 y 14).
 
 ## 4. Dictámenes periciales divergentes
 

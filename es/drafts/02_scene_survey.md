@@ -54,6 +54,8 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 | Horario nocturno | Presencia o ausencia de iluminación, grado de oscuridad |
 | Indicios | Manchas de sangre, objetos abandonados, huellas de frenado y huellas de derrape, estado de daño de los objetos |
 
+- No deje en blanco ningún aspecto que no se haya podido investigar o medir por las condiciones del lugar; anote el motivo. Si se complementó con fotografías o con una medición posterior, anote también la fecha, la hora y el método. El coeficiente de fricción de la calzada no es un aspecto de este artículo; cuando haga falta, obténgalo por separado mediante pruebas en la misma superficie (capítulos 10 y 14).
+
 ### Paso 3 — Búsqueda y distinción de huellas en la superficie vial
 
 - Observe las huellas desde la distancia y desde varias direcciones. Los lentes polarizados a veces ayudan [2].

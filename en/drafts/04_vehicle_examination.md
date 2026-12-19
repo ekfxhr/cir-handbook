@@ -25,7 +25,7 @@ A crash vehicle is a record of the collision. The crushed shape shows where and 
 ## Key principles
 
 - **Damage records the direction and contact of the collision.** The overall shape of the damage shows which parts of the two vehicles touched and in what direction the collision force acted. In favorable conditions, the change in velocity can also be estimated. Damage must therefore be recorded carefully [3].
-- **For a defect, "when" it arose is the key.** A defect in the braking or steering system or a tire can be a cause of the crash. If a component is faulty, the key question is whether it failed before the collision or was damaged by the collision, and a materials or tire specialist may be needed [3].
+- **For a defect, determine "when" it arose.** A defect in the braking or steering system or a tire can be a cause of the crash. If a component is faulty, the key question is whether it failed before the collision or was damaged by the collision, and a materials or tire specialist may be needed [3].
 - **Note the limitations together.** The value at which an instrument-panel needle stopped, bulb condition, and seat-belt marks are all evidence with conditions attached [3]. Record those conditions together with the value read.
 
 ## Procedure

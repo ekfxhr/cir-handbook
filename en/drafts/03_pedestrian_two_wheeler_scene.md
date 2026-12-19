@@ -207,7 +207,7 @@ Figure 2. Points and distances measured at a pedestrian crash scene.
 
 ## 5. Scene procedure — large-vehicle (truck and bus) crashes
 
-In large-vehicle crashes, the key points are problems arising from the long, high body (blind spots, the phenomenon in which the rear wheels pass inside the front wheels when turning, cargo) and recording devices fitted to commercial vehicles.
+In large-vehicle crashes, examine the problems arising from the long, high body (blind spots, the phenomenon in which the rear wheels pass inside the front wheels when turning, cargo), and secure the recording devices fitted to commercial vehicles.
 
 ### Step 1 — Obtaining the digital tachograph
 

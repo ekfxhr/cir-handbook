@@ -207,7 +207,7 @@ Figura 2. Puntos y distancias medidos en un lugar de los hechos de accidente con
 
 ## 5. Procedimiento en el lugar de los hechos — accidentes con vehículos pesados (camión y autobús)
 
-En los accidentes con vehículos pesados, los puntos clave son los problemas derivados de la carrocería larga y alta (puntos ciegos, el fenómeno por el cual las ruedas traseras pasan por dentro de las delanteras al girar, la carga) y los dispositivos de registro instalados en vehículos comerciales.
+En los accidentes con vehículos pesados, examine los problemas derivados de la carrocería larga y alta (puntos ciegos, el fenómeno por el cual las ruedas traseras pasan por dentro de las delanteras al girar, la carga) y asegure los dispositivos de registro instalados en vehículos comerciales.
 
 ### Paso 1 — Obtención del tacógrafo digital
 
@@ -218,7 +218,7 @@ En los accidentes con vehículos pesados, los puntos clave son los problemas der
 | Entrega | Si una agencia administrativa de transporte solicita la entrega, el operador debe cumplir. Los registros no deben manipularse arbitrariamente | Ley de Seguridad Vial, Artículo 55(2) [12] |
 | Deber del conductor | Un conductor de automóvil de transporte comercial, camión o similar no debe conducir sin tacógrafo, con tacógrafo defectuoso o sin utilizarlo para su fin original | Ley de Tráfico Vial (Corea), Artículo 50(5) [1] |
 
-- Un tacógrafo digital deja registros de velocidad y frenado no solo del momento del accidente sino de toda la operación precedente. Si el vehículo accidentado es comercial, verifique en el lugar de los hechos si hay dispositivo y la empresa transportista, y obtenga los registros mediante incautación o entrega voluntaria. Los métodos de lectura se cubren en el Capítulo 5, «Otros registros vehiculares y de conducción», y en el Capítulo 9.
+- Un tacógrafo digital deja registros de velocidad y frenado tanto del momento del accidente como de la conducción previa. Si el vehículo accidentado es comercial, verifique en el lugar de los hechos si hay dispositivo y la empresa transportista, y obtenga los registros mediante incautación o entrega voluntaria. Los métodos de lectura se cubren en el Capítulo 5, «Otros registros vehiculares y de conducción», y en el Capítulo 9.
 - El mismo vehículo también puede tener un dispositivo de grabación de video (cámara de tablero) y un EDR. Para sincronizar las horas de los tres registros, siga el Capítulo 5.
 
 ### Paso 2 — Trayectorias de giro y puntos ciegos

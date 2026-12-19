@@ -87,6 +87,7 @@ In the on-site investigation report, record measured facts without indeterminate
 | Limits | What the results do not show; unconfirmed facts that could change the results | Chapter 13 |
 
 - Record conclusions that touch on legal judgment, such as avoidability, as calculation results, for example, "If traveling at the speed limit, the distance needed to stop is ○–○ m, and the distance from the perception point to the point of impact is ○–○ m," and leave judgments of negligence and causation to the court [3].
+- Write speed conclusions the same way. Example: "The speed just before the collision is ○○–○○ km/h for a friction coefficient of 0.6–0.8 and a mark-length measurement error of ±0.3 m. The input that changes this range most is the friction coefficient, which was set from test values on the same road surface." Written this way, the court can see the range, the assumptions, and the basis for those assumptions in one sentence (Chapters 10 and 14).
 
 ## 4. Differing expert examinations
 

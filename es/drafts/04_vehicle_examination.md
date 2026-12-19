@@ -25,7 +25,7 @@ Un vehículo accidentado es un registro de la colisión. La forma de la deformac
 ## Principios clave
 
 - **El daño registra la dirección y el contacto de la colisión.** La forma general del daño muestra qué partes de ambos vehículos se tocaron y en qué dirección actuó la fuerza de colisión. En condiciones favorables también puede estimarse el cambio de velocidad. Por ello el daño debe registrarse cuidadosamente [3].
-- **Para un defecto, «cuándo» surgió es la clave.** Un defecto en el sistema de frenos, dirección o un neumático puede ser causa del accidente. Si un componente está fallado, la pregunta clave es si falló antes de la colisión o se dañó por la colisión, y puede necesitarse un especialista en materiales o neumáticos [3].
+- **Para un defecto, determine «cuándo» surgió.** Un defecto en el sistema de frenos, dirección o un neumático puede ser causa del accidente. Si un componente está fallado, la pregunta clave es si falló antes de la colisión o se dañó por la colisión, y puede necesitarse un especialista en materiales o neumáticos [3].
 - **Anote juntas las limitaciones.** El valor en que se detuvo una aguja del tablero de instrumentos, el estado de las bombillas y las marcas del cinturón de seguridad son indicios sujetos a condiciones [3]. Registre dichas condiciones junto con el valor leído.
 
 ## Procedimiento

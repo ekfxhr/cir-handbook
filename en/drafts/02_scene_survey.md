@@ -54,6 +54,8 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 | Nighttime | Presence or absence of lighting, degree of darkness |
 | Evidence | Bloodstains, items left behind, skid marks and yaw marks, state of damage to objects |
 
+- Do not leave blank any item that could not be investigated or measured because of scene conditions; record the reason. If it was supplemented with photographs or later measurement, record the date, time, and method as well. The road friction coefficient is not an item of this article; obtain it separately by testing on the same road surface when needed (Chapters 10 and 14).
+
 ### Step 3 — Finding and distinguishing road-surface marks
 
 - View marks from a distance and from several directions. Polarized lenses sometimes help [2].
