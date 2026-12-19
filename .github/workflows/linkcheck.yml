@@ -24,8 +24,8 @@ jobs:
           args: >-
             --no-progress --max-concurrency 6 --timeout 40 --max-retries 3 --retry-wait-time 15
             --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-            --exclude "ekfxhr\.github\.io" --exclude-mail
-            'source/drafts/*.md'
+            --exclude "ekfxhr\.github\.io"
+            source/drafts/*.md
           format: markdown
           output: linkcheck/report.md
           fail: false
