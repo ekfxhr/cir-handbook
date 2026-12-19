@@ -83,8 +83,10 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 
 extra:
+  alternate: 1
+  lang_names: {ko: "한국어", en: "English", es: "Español"}
   # 언어판 공개 스위치(이 값 하나): 비어 있으면 한국어판만 빌드·배포한다. 예: [en] 또는 [en, es]
-  langs_on: []
+  langs_on: [en]
   this_lang: ko
   lang_base:
     ko: https://ekfxhr.github.io/cir-handbook/
@@ -97,16 +99,30 @@ extra:
 nav:
   - 표지: index.md
   - 책:
-    - "판권·일러두기": book/front-matter.md
-    - "머리말": book/preface.md
+    - "판권·일러두기": book/000-front-matter.md
+    - "머리말": book/00-preface.md
     - "Part Ⅰ 조사 체계와 현장":
-      - "01 교통사고 조사 총론": book/overview.md
-      - "02 교통사고 현장 조사·측정": book/scene-survey.md
-    - "Part Ⅱ 차량과 디지털 증거":
-      - "04 사고차량 감식": book/vehicle-examination.md
-      - "05 전자 기록과 영상": book/edr-video.md
+      - "01 교통사고 조사 총론": book/01-overview.md
+      - "02 교통사고 현장 조사·측정": book/02-scene-survey.md
+      - "03 유형별 사고 현장": book/03-pedestrian-two-wheeler-scene.md
+    - "Part Ⅱ 차량·디지털 증거와 특수 사고 조사":
+      - "04 사고차량 감식": book/04-vehicle-examination.md
+      - "05 전자 기록과 영상": book/05-edr-video.md
+      - "06 신호·교차로 사고": book/06-signal-intersection.md
+      - "07 도주 사고 조사": book/07-hit-and-run.md
+      - "08 고의·위장 사고 판별 조사": book/08-staged-crash.md
+      - "09 디지털 분석 도구 실습": book/09-digital-tools-practice.md
     - "Part Ⅲ 재구성":
-      - "07 사고 재구성": book/speed-momentum.md
+      - "10 사고 재구성": book/10-speed-momentum.md
+      - "11 보행자 충돌 재구성": book/11-pedestrian-reconstruction.md
+      - "12 충돌 시뮬레이션 프로그램": book/12-simulation-software.md
+      - "13 인적 요인": book/13-human-factors.md
+      - "14 사고 재현실험": book/14-reconstruction-experiments.md
+    - "Part Ⅳ 법정과 교육":
+      - "15 법정 제출과 판례": book/15-court-case-law.md
+      - "16 교육 체계와 국내 발전 과제": book/16-training-development.md
+  - 부록:
+    - "91 사고 유형별 조사 카드": book/91-crash-type-cards.md
   - 연습실:
     - 연습실: lab/index.md
     - 사건 생성기·문제 은행: lab/case.md
