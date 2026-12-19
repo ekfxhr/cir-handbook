@@ -59,6 +59,19 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 4. Record the extraction tool, version, vehicle identification number, extraction time, and extractor, and preserve the original extraction file and report. Leave a hash value (Chapter 16 of the Digital Forensic Investigation Handbook, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html).
 5. Check the interpretation against vehicle damage, tire marks and road-surface marks, and video. Do not draw a conclusion from a single record alone.
 
+
+**EDR extraction record (sample)**
+
+| Item | What to record |
+|---|---|
+| Vehicle | Model, vehicle identification number, basis for securing it (seizure or voluntary submission) |
+| Extraction | Extraction tool and version, extraction time, extractor |
+| Vehicle condition | Ignition state, battery connection, instrument-panel photo numbers |
+| Products | File names of the original extraction file and report, hash value for each file |
+| Copies | For each copy: who made it, when, and its hash value |
+
+> **Boundary.** Details of seizure, imaging, and hash procedures are covered in [Chapter 15](https://ekfxhr.github.io/dfi-handbook/book/15-scene-record.html) and [Chapter 16](https://ekfxhr.github.io/dfi-handbook/book/16-hash.html) of the Digital Forensic Investigation Handbook; this book covers interpretation of the recorded values and comparison with other evidence.
+
 - Overseas training institutions offer EDR use as separate courses. IPTM in the United States runs Event Data Recorder Use in Traffic Crash Reconstruction - Level I and Level II (40 hours each) and a CDR tool technician course (16 hours; 8 hours for some vehicle models) [8].
 
 ## 2. Other vehicle and driving records

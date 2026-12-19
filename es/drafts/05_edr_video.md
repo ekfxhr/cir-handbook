@@ -59,6 +59,19 @@ En un accidente de tránsito actual quedan más circunstancias en los dispositiv
 4. Anote la herramienta de extracción, versión, número de identificación vehicular, hora de extracción y responsable, y conserve el archivo de extracción original y el informe. Deje un valor hash (Capítulo 16 del *Digital Forensic Investigation Handbook*, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html).
 5. Contraste la interpretación con los daños del vehículo, huellas de neumáticos y marcas en la superficie vial, y video. No extraiga una conclusión de un único registro.
 
+
+**Registro de extracción del EDR (modelo)**
+
+| Elemento | Qué registrar |
+|---|---|
+| Vehículo | Modelo, número de identificación vehicular, fundamento de su aseguramiento (incautación o entrega voluntaria) |
+| Extracción | Herramienta de extracción y versión, hora de extracción, responsable |
+| Estado del vehículo | Estado del encendido, conexión de la batería, números de fotografía del tablero |
+| Productos | Nombres de archivo de la extracción original y del informe, valor hash de cada archivo |
+| Copias | Para cada copia: quién la hizo, cuándo y su valor hash |
+
+> **Límite.** Los detalles de la incautación, la generación de imágenes y los procedimientos de hash se tratan en los [capítulos 15](https://ekfxhr.github.io/dfi-handbook/book/15-scene-record.html) y [16](https://ekfxhr.github.io/dfi-handbook/book/16-hash.html) del *Digital Forensic Investigation Handbook*; este libro trata la interpretación de los valores registrados y su contraste con otras pruebas.
+
 - Las instituciones de capacitación en el extranjero ofrecen el uso de EDR como cursos separados. IPTM en Estados Unidos imparte *Event Data Recorder Use in Traffic Crash Reconstruction - Level I y Level II* (40 horas cada uno) y un curso de técnico de herramienta CDR (16 horas; 8 horas para algunos modelos) [8].
 
 ## 2. Otros registros vehiculares y de conducción
