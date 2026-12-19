@@ -24,7 +24,7 @@
 - **결과를 바꾸는 조건은 사고와 같게, 다른 조건은 기록한다.** 노면·타이어·차종·경사·날씨가 결과를 바꾼다. 같게 맞추지 못한 조건은 무엇이 어떻게 달랐는지 적는다.
 - **한 번은 측정이 아니다.** 같은 대상을 여러 번 재야 흔들림을 알 수 있다. 국내 반복 측정 연구는 길이·마찰계수·변형량 측정마다 흔들림의 크기가 크게 다르다는 것을 보였다 [8].
 - **결과는 범위로 말한다.** 국제 측정 불확도 지침(GUM)은 반복 측정에서 얻는 A형 평가와 교정 성적서·사양 같은 다른 정보로 얻는 B형 평가를 합쳐 합성 표준불확도를 내도록 한다 [13].
-- **방법은 검증된 것이어야 한다.** 영국 법과학규제관은 형사사법에 쓰는 모든 방법을 사건에 쓰기 전에 검증하도록 기대하고 [14], 교통사고 조사를 인정(ISO/IEC 17020)이 필요한 활동에 넣었다 [15].
+- **방법은 검증된 것이어야 한다.** 영국 법과학규제관은 형사사법에 쓰는 모든 방법을 사건에 쓰기 전에 검증하도록 기대하고 [14], 옛 실무규약(FSR-C-100 7판, 2021)은 교통사고 조사를 인정(ISO/IEC 17020)이 필요한 활동에 넣었다 [15]. 현행 법정 실무규약 2판(2025. 10. 2. 시행)에서는 충돌 조사(INC 101)가 적용 대상이 아니고, 영상으로 속도를 추정하는 활동이 적용 대상이다 [20] [19].
 - **사람이 다치지 않게.** 실험은 통제된 장소에서, 안전 담당과 구급 대비를 갖추고 한다. 공공 도로를 쓰면 통행 금지·제한의 법적 근거를 갖춘다(5단계).
 
 ## 절차
@@ -147,7 +147,7 @@
 | 미국 사고재구성인증위원회(ACTAR) | 인증 시험 | 실기(사례) 시험이 ACTAR가 실시한 계측 충돌 시험 자료로 출제됨 | [5] |
 | 미국 미시간주 경찰 | 재구성 전문 인력 | 교통사고 조사·재구성 교육 1,000시간 넘게 받고, 2년 훈련 뒤 ACTAR 인증을 받아야 함 | [6] |
 | 미국 코네티컷주 경찰 교육(IPTM 보행자·자전거 과정) | 보행자·자전거 사고 고급 | 실제 보행자 시인성 시험을 실시 | [7] |
-| 영국 법과학규제관 | 교통사고 조사 | 교통사고 조사를 ISO/IEC 17020 인정 대상 활동으로 두고 방법 검증을 요구 | [14] [15] |
+| 영국 법과학규제관 | 교통사고 조사 | 방법 검증을 요구. 옛 실무규약은 교통사고 조사를 ISO/IEC 17020 인정 대상에 넣었으나, 현행 2판은 충돌 조사를 적용 대상에서 빼고 영상 속도 추정만 넣음 | [14] [15] [20] |
 
 - 미국의 교육은 「계산을 배우기 전에 실험으로 값을 얻는 법」을 실습으로 가르친다. ACTAR 시험도 계측 충돌 시험 자료로 실력을 본다 [5]. 재현실험은 교육과 인증의 중심에 있다.
 
@@ -222,7 +222,7 @@
 | 항목 | 미국 | 영국 | 한국 |
 |---|---|---|---|
 | 교육에서의 실험 | 핵심 과정 안에 견인계수 시험·연출 충돌 실습 [3] [4] | — | 도로교통공단 연구 실험 [9] [10] [11] [12] |
-| 인증 | ACTAR 실기는 계측 충돌 시험 자료로 [5] | 교통사고 조사의 ISO/IEC 17020 인정 [15] | 도로교통사고감정사(1장) |
+| 인증 | ACTAR 실기는 계측 충돌 시험 자료로 [5] | 현행 실무규약 2판은 충돌 조사를 적용 대상에서 뺌. 영상 속도 추정은 ISO/IEC 17025 인정 [20] [19] | 도로교통사고감정사(1장) |
 | 방법 검증 | 기관별 | 사건에 쓰기 전 검증 기대 [14] | 공개 기준 없음 |
 | 도로 통제 | 기관별 | — | 도로교통법 제6조 [16] |
 
@@ -288,8 +288,9 @@
 - [12] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 9(6), 54–62쪽.
 - [13] JCGM (2008). [JCGM 100:2008 Evaluation of measurement data — Guide to the expression of uncertainty in measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e). BIPM. doi:10.59161/JCGM100-2008E — 4절(A형·B형 평가). 몬테카를로는 JCGM 101:2008.
 - [14] Forensic Science Regulator (2024). [Forensic science providers: validation (FSR-G-201), Issue 2](https://www.gov.uk/government/publications/forensic-science-providers-validation). GOV.UK.
-- [15] Forensic Science Regulator (2021). [Codes of Practice and Conduct, FSR-C-100 Issue 7](https://assets.publishing.service.gov.uk/media/651594106a423b0014f4c593/100_Codes_of_Practice_and_Conduct_-_Issue_7_-_Obsolete_version.pdf). — 교통사고 조사(ISO 17020) 인정 요구. 현행은 법정 실무규범 2판.
+- [15] Forensic Science Regulator (2021). [Codes of Practice and Conduct, FSR-C-100 Issue 7](https://assets.publishing.service.gov.uk/media/651594106a423b0014f4c593/100_Codes_of_Practice_and_Conduct_-_Issue_7_-_Obsolete_version.pdf). — 교통사고 조사(ISO 17020) 인정 요구(폐기된 옛 판). 현행은 [20].
 - [16] 법제처 (2026). [「도로교통법」(법률 제21728호, 2026. 12. 3. 시행)](https://www.law.go.kr/법령/도로교통법). 국가법령정보센터 — 제6조.
 - [17] 장명순, 이성관, 김진수, 홍성민, 이강진 (2011). [운전자 인지반응시간의 시대적 진화 연구](https://koreascience.or.kr/article/JAKO201113663900912.pdf). 교통 기술과 정책 8(6).
 - [18] Green, M. (2000). [“How Long Does It Take to Stop?” Methodological Analysis of Driver Perception-Brake Times](https://www.informahealthcare.com/doi/abs/10.1207/STHF0203_1). Transportation Human Factors 2(3), 195–216.
 - [19] Forensic Science Regulator (2024). Regulator's notification 02/2024: estimating vehicle speed from video footage. GOV.UK — 1장 [15].
+- [20] Forensic Science Regulator (2025). [Forensic science activities: statutory code of practice — version 2](https://www.gov.uk/government/publications/forensic-science-activities-statutory-code-of-practice-version-2/forensic-science-activities-statutory-code-of-practice-version-2-accessible). GOV.UK — 2025. 10. 2. 시행. 충돌 조사(INC 101)는 적용 대상 아님, 영상 속도 추정은 적용 대상(1장).
