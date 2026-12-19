@@ -48,7 +48,7 @@ La reconstrucción de accidentes conecta mediante leyes físicas las huellas, ve
 ## 2. Obtención del coeficiente de fricción
 
 - La fricción por deslizamiento suele obtenerse mediante frenado de prueba con ruedas bloqueadas sobre la misma superficie vial. Si se usa un valor máximo de ABS, la velocidad se sobreestima [1].
-- Para la desaceleración de un objeto que cayó o deslizó, conviene realizar una prueba de arrastre en el lugar de los hechos. Un valor de prueba publicado solo puede usarse si la superficie vial es la misma, y la pendiente altera la desaceleración [1].
+- Para la desaceleración de un objeto que cayó o deslizó, conviene realizar una prueba de arrastre (ensayo para determinar el coeficiente de fricción o factor de arrastre) en el lugar de los hechos. Un valor de prueba publicado solo puede usarse si la superficie vial es la misma, y la pendiente altera la desaceleración [1].
 - En la relación de deslizamiento del neumático (0% rodamiento libre – 100% bloqueado), la fuerza de frenado alcanza su máximo cerca del 15–20%, y el ABS controla el deslizamiento cerca de ese valor en vehículos pequeños [1]. Por ello la desaceleración de una huella de ABS difiere según el dispositivo y debe usarse con cautela [1].
 - En Corea no existe un criterio público para pruebas de coeficiente de fricción por tipo de superficie vial. Registre el método de prueba, número de pruebas, vehículo y estado de la superficie vial, y exprese el resultado como rango.
 
