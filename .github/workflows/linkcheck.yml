@@ -1,0 +1,38 @@
+# 원고(한국어판)의 외부 링크가 열리는지 자동 점검한다(팀장 2026-12-19, 저자 승인).
+# 결과는 linkcheck/report.md 로 저장소에 커밋된다([skip ci]라 사이트 빌드는 다시 돌지 않는다).
+# 일부 기관 누리집은 잠시 안 열리거나 자동 접속(봇)을 막을 수 있다(403·429). 그런 줄은 사람이 다시 열어 본 뒤에만 원고를 고친다.
+name: linkcheck
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 18 * * 0'   # 매주 월요일 03:00(한국)
+  push:
+    branches: [main]
+    paths: ['.github/workflows/linkcheck.yml']
+permissions:
+  contents: write
+concurrency:
+  group: linkcheck
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 6 --timeout 40 --max-retries 3 --retry-wait-time 15
+            --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+            --exclude "ekfxhr\.github\.io" --exclude-mail
+            'source/drafts/*.md'
+          format: markdown
+          output: linkcheck/report.md
+          fail: false
+      - name: 결과 커밋
+        run: |
+          git config user.name "linkcheck-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add linkcheck/report.md
+          git commit -m "링크 자동 점검 결과 [skip ci]" || exit 0
+          git pull --rebase -q && git push -q
