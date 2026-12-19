@@ -1,7 +1,7 @@
 ---
 title: "Collision Simulation Software — Principles and Limits of PC-Crash and MADYMO"
 lang: en
-status: 초벌 검수 중
+status: 검토 중
 source_file: source/drafts/12_simulation_software.md
 source_commit: 510e5c6
 draft: 외부 초안 1차(2026-12-19)

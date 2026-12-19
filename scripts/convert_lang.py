@@ -10,10 +10,10 @@
 import os, re, sys, glob, json, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from langs import langs_on, SITE, NAMES
-from mdutil import normalize
+from mdutil import normalize, fix_images
 
 PUBLISH = {'검토 중', '완료', 'review', 'done'}
-TITLES = {'en': 'MoM · Crime Scene Examination Handbook', 'es': 'MoM · Manual de inspección de la escena del crimen'}
+TITLES = {'en': 'MoM · Crash/Collision Investigation and Reconstruction Handbook', 'es': 'MoM · Crash/Collision Investigation and Reconstruction Handbook'}  # es 서명은 스페인어판 때 확정(시리즈 서명 표)
 
 def read(p): return open(p, encoding='utf-8').read()
 def write(p, s):
@@ -46,7 +46,7 @@ def main(lang):
             continue
         s = slug[m.group(1)]
         title = (re.search(r'^#\s+(.*)$', body, re.M) or [None, s])[1]
-        write(os.path.join(docs, 'book', s + '.md'), normalize(body))
+        write(os.path.join(docs, 'book', s + '.md'), fix_images(normalize(body), 1))
         pages.append((s, title))
     idx = [f'# {TITLES[lang]}', ''] + [f'- [{t}](book/{s}.md)' for s, t in pages]
     write(os.path.join(docs, 'index.md'), '\n'.join(idx) + '\n')

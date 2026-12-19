@@ -1,7 +1,7 @@
 ---
 title: "Crash scenes by type — pedestrians, motorcycles, bicycles, personal mobility devices, large vehicles, night, and wet roads"
 lang: en
-status: 초벌 검수 중
+status: 검토 중
 source_file: source/drafts/03_pedestrian_two_wheeler_scene.md
 source_commit: 720d664
 draft: 외부 초안 1차(2026-12-19)

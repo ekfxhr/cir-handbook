@@ -1,7 +1,7 @@
 ---
 title: "Crash-Type Investigation Cards"
 lang: en
-status: 초벌 검수 중
+status: 검토 중
 source_file: source/drafts/91_crash_type_cards.md
 source_commit: 67100c9
 draft: 외부 초안 1차(2026-12-19)
