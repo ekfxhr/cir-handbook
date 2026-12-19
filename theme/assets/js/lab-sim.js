@@ -54,7 +54,7 @@
       var list = extract(), i = 0; magic.disabled = true; autoBox.innerHTML = '';
       var tbl = h('table', { class: 'lab-tbl lab-autotbl' }, [h('tr', {}, ['칸', '값', '어디서', '근거'].map(function (t) { return h('th', { text: t }); }))]); autoBox.appendChild(tbl);
       (function step() {
-        if (i >= list.length) { magic.disabled = false; return; }
+        if (i >= list.length) { magic.disabled = false; var miss = COND.filter(function (q) { return inp[q[0]] && inp[q[0]].value === ''; }).map(function (q) { return q[1]; }); if (miss.length) autoBox.appendChild(h('p', { class: 'lab-note', text: '자료에서 찾지 못한 칸 ' + miss.length + '개(' + miss.join(', ') + ')는 사건 개요·현장 측정·견인 시험 자료를 보고 직접 넣는다. 조건표를 모두 채워야 실행된다.' })); return; }
         var x = list[i++], el = inp[x[0]], lb = el.parentNode, nm = COND.filter(function (q) { return q[0] === x[0]; })[0][1];
         el.value = x[1]; el.dispatchEvent(new Event('input'));
         lb.classList.remove('auto'); void lb.offsetWidth; lb.classList.add('auto');
@@ -245,7 +245,7 @@
       var list = extract(), i = 0; magic.disabled = true; autoBox.innerHTML = '';
       var tbl = h('table', { class: 'lab-tbl lab-autotbl' }, [h('tr', {}, ['칸', '값', '어디서', '근거'].map(function (t) { return h('th', { text: t }); }))]); autoBox.appendChild(tbl);
       (function step() {
-        if (i >= list.length) { magic.disabled = false; return; }
+        if (i >= list.length) { magic.disabled = false; var miss = COND.filter(function (q) { return inp[q[0]] && inp[q[0]].value === ''; }).map(function (q) { return q[1]; }); if (miss.length) autoBox.appendChild(h('p', { class: 'lab-note', text: '자료에서 찾지 못한 칸 ' + miss.length + '개(' + miss.join(', ') + ')는 사건 개요·현장 측정·견인 시험 자료를 보고 직접 넣는다. 조건표를 모두 채워야 실행된다.' })); return; }
         var x = list[i++], el = inp[x[0]], lb = el.parentNode, nm = COND.filter(function (q) { return q[0] === x[0]; })[0][1];
         el.value = x[1]; el.dispatchEvent(new Event('input')); lb.classList.remove('auto'); void lb.offsetWidth; lb.classList.add('auto');
         var note = lb.querySelector('.lab-autonote') || lb.appendChild(h('div', { class: 'lab-autonote' })); note.textContent = '← ' + x[2] + ': ' + x[3];

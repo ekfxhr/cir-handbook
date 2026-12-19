@@ -319,11 +319,12 @@
       var grid = h('div', { class: 'lab-form' });
       d.ins.forEach(function (x) { var i = h('input', { type: x[3] || 'number', step: 'any', value: saved[x[0]] != null ? saved[x[0]] : (x[4] != null ? x[4] : '') }); ins[x[0]] = i; i.addEventListener('input', go); grid.appendChild(h('label', {}, [h('span', { text: x[1] }), i, h('em', { text: x[2] })])); });
       body.appendChild(grid); body.appendChild(out);
-      function go() { var v = {}, sv = {}; d.ins.forEach(function (x) { sv[x[0]] = ins[x[0]].value; v[x[0]] = x[3] === 'text' ? ins[x[0]].value : parseFloat(ins[x[0]].value); }); L.store.set('calc-' + k, JSON.stringify(sv)); var r = d.run(v); out.innerHTML = ''; (r || []).forEach(function (p) { out.appendChild(h('tr', {}, [h('th', { text: p[0] }), h('td', { text: String(p[1]) })])); }); }
+      function go() { var v = {}, sv = {}; d.ins.forEach(function (x) { sv[x[0]] = ins[x[0]].value; v[x[0]] = x[3] === 'text' ? ins[x[0]].value : parseFloat(ins[x[0]].value); }); L.store.set('calc-' + k, JSON.stringify(sv)); out.innerHTML = ''; var bad = [], warn = []; d.ins.forEach(function (x) { var n = x[0], val = v[n]; if (x[3] === 'text' || isNaN(val)) return; if (POS[n] && val <= 0) bad.push(x[1] + ': 0보다 큰 값을 넣는다.'); if (FRIC[n] && val > 0 && (val < 0.1 || val > 1.2)) warn.push(x[1] + ' ' + val + ': 보통 범위(0.1–1.2) 밖이다. 소수점을 확인한다.'); }); if (bad.length) { bad.forEach(function (m) { out.appendChild(h('tr', {}, [h('th', { text: '입력 확인' }), h('td', { text: m })])); }); return; } var r = d.run(v); (r || []).forEach(function (p) { out.appendChild(h('tr', {}, [h('th', { text: p[0] }), h('td', { text: String(p[1]) })])); }); warn.forEach(function (m) { out.appendChild(h('tr', {}, [h('th', { text: '주의' }), h('td', { text: m })])); }); }
       go();
     }
+    var POS = { d: 1, C: 1, M: 1, D: 1, W: 1, m1: 1, m2: 1, v: 1 }, FRIC = { f1: 1, f2: 1, f: 1 };
     show(defs[start] ? start : 'skid');
-    root.appendChild(h('p', { class: 'lab-note', text: '결과는 입력 범위의 양 끝으로 계산한 범위다. 계산식과 한계는 7장을 본다.' }));
+    root.appendChild(h('p', { class: 'lab-note', text: '결과는 입력 범위의 양 끝으로 계산한 범위다. 계산식과 한계는 10장을 본다.' }));
   }
 
   var PAGES = { case: pageCase, scene: pageScene, sled: pageSled, video: pageVideo, edr: pageEDR, calc: pageCalc };
