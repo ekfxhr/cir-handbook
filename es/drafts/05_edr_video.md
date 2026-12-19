@@ -3,7 +3,7 @@ title: "Registros electrónicos y video — EDR y análisis de velocidad en vide
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/05_edr_video.md
-source_commit: 6885f0b
+source_commit: 566d279
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
