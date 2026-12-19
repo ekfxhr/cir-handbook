@@ -1,0 +1,95 @@
+---
+title: "Copyright and How to Use This Book"
+lang: en
+status: 초벌 검수 중
+source_file: source/drafts/000_front_matter.md
+source_commit: 510e5c6
+draft: 외부 초안 1차(2026-12-19)
+---
+
+# Copyright and How to Use This Book
+
+## Copyright
+
+| Item | Details |
+|---|---|
+| Title | Crash/Collision Investigation and Reconstruction Handbook — From the Scene to Reconstruction and the Courtroom (working title) |
+| English title | Crash/Collision Investigation and Reconstruction Handbook |
+| Series | MoM (Manual of Manuals) |
+| Companion volumes | MoM · Crime Scene Investigation Handbook, MoM · Latent Fingerprint and Bloodstain Reagent Handbook, MoM · Digital Forensics Investigation Handbook |
+| Author | Ikjoon Oh (former Head of Behavioral Science Unit and Head of Forensic Science Unit, Seoul Metropolitan Police Agency) |
+| Edition and printing | [To be determined] |
+| Publisher | [To be determined] |
+| Publication date | [To be determined] |
+| ISBN | [To be determined] |
+
+- Copyright in this book belongs to the author. Anyone may read it freely, but it may not be reproduced or redistributed without the author's written permission. Copyright in cited source works belongs to those works.
+- This book is the author's personal work and is not the official position of the author's agency. It is not legal advice.
+- Product names and trademarks appearing in this book belong to their respective owners. The programs in the practice lab do not imitate any specific product and are not affiliated with any manufacturer.
+
+### Copyright notices for source materials
+
+- Copyright in cited and summarized materials belongs to the respective copyright holders. The author, year, title, and medium are identified in the reference list at the end of each chapter.
+- Direct quotations are marked with quotation marks and a source. The body text and figures of textbooks are not reproduced.
+- Non-public materials that require login are not used.
+
+## Disclaimer and safety notice
+
+- The procedures in this book are summaries for educational purposes. Actual crash investigation follows the regulations and direction of the investigator's agency.
+- Investigation on a roadway is done after safety is secured through traffic control and placement of traffic controllers (Chapter 2).
+- The calculators and simulator in the practice lab are for learning the principles. Their results do not replace an expert examination or a reconstruction report.
+- Statutes and rules are those in effect as of the reference date. Check the current provisions before applying them.
+
+## How to use this book
+
+### This book and the Crime Scene Investigation Handbook
+
+This book takes the traffic crash investigation part of the Crime Scene Investigation Handbook, sets it apart, and expands it. Content common to both fields, such as scene preservation, photography, measurement in general, collection of trace evidence, packaging of evidence, and requesting expert examination, is linked to the relevant chapters of the Crime Scene Investigation Handbook.
+
+### Chapter structure
+
+Every chapter is organized in the same order.
+
+| Item | What it contains |
+|---|---|
+| Learning objectives | What the reader should be able to do after finishing the chapter |
+| Key principles | Principles common across agencies |
+| Procedure | The order of work at the scene. The source agency is given for each step |
+| In property-damage crashes | What differs in a crash in which only property is damaged |
+| Comparison by country | Differences among Korea, the United States, the United Kingdom, and other countries, in tables |
+| Common mistakes | Errors often seen in training and at scenes |
+| Checklist | A checklist to use as is at the scene |
+| Exercises | Case problems and practice. Linked to the practice lab programs |
+| References | The list for the numbers [n] in the chapter |
+
+### Level indicators
+
+The Foundation · Practitioner · Advanced level is stated at the head of each chapter. The course levels of U.S. training institutions are also stated to show the correspondence (Chapter 1, Sections 3 and 4).
+
+| This book | U.S. IPTM | U.S. Northwestern · ACTAR |
+|---|---|---|
+| Foundation | At-scene investigation (At-Scene) | Crash Investigation 1 |
+| Practitioner | Advanced investigation (Advanced) | Crash Investigation 2 · Vehicle Dynamics |
+| Advanced | Reconstruction (Reconstruction) | Traffic Crash Reconstruction · ACTAR accreditation |
+
+- The courses do not correspond one-to-one. This table is used only as a scale for gauging chapter difficulty.
+
+### Source numbers
+
+- Sources are given as [n] at the end of a sentence. Numbering starts anew in each chapter.
+- Reference lists are written in the order "Author (year). Title. Medium."
+
+### Meaning of notations
+
+| Notation | Meaning |
+|---|---|
+| [To be verified] | Content not verified in public materials, or on which no conclusion was reached because sources do not agree |
+| secondary check pending | A value checked only in secondary material because the primary source could not be checked directly |
+| Example | Numbers created to show a principle. They are not values from an actual case |
+| Author's note | The author's judgment and experience, not a source |
+
+### Terminology and number notation
+
+- Terms from Korean regulations are used as the basis (traffic accident investigator, skid mark, and yaw mark in the Traffic Accident Investigation Rules, and so on). The original English term is given in parentheses at its first appearance in each chapter.
+- A crash in which a person is injured is written as a personal-injury crash, and a crash in which only property is damaged is written as a property-damage crash.
+- Speed is written in km/h, and intermediate calculation values in m/s. Calculation results are written as ranges according to the range of the input values.
