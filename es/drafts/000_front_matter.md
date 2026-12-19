@@ -3,7 +3,7 @@ title: "Derechos de autor y cómo usar este libro"
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/000_front_matter.md
-source_commit: 138a811
+source_commit: e1b8ba9
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
