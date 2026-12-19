@@ -57,7 +57,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 ### Step 3 — Finding and distinguishing road-surface marks
 
 - View marks from a distance and from several directions. Polarized lenses sometimes help [2].
-- There are three causes of tire marks: ⟦BT [2]: rapid deceleration (braking or collision), rapid acceleration (when driving force exceeds road-surface grip), and rapid change of direction (steering or collision with a fixed object or vehicle)⟧ [2].
+- There are three causes of tire marks: rapid deceleration (braking or collision), rapid acceleration (when driving force exceeds road-surface grip), and rapid change of direction (steering or collision with a fixed object or vehicle) [2].
 
 ![Four types of tire marks: skid mark, yaw mark, ABS mark, tire print (explanatory diagram)](../../fig41_tire_marks.svg)
 
@@ -69,8 +69,8 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 | Tire print | A tread pattern left by a rolling tire passing over a soft surface or liquid [2] | Vehicle identification, direction of travel |
 | ABS mark | marks from ABS-equipped vehicles, which "can sometimes, but not always" be produced and are "much less distinct" than locked-wheel marks [4] | Braking location. Harder to find than a locked-wheel mark |
 | Road-surface gouge and scratch | Marks where the vehicle body or a part gouged or scratched the road surface | The shape of the gouge allows an inference about what scratched the road surface [2] |
-| Debris | Fragments of glass, paint, and parts | ⟦BT [2]: only a weak indicator pointing to the collision point⟧ [2] |
-| Liquid | Splashing, flowing, pooling, and absorption of coolant, oil, and blood | ⟦BT [2]: where it pooled is where the liquid stopped⟧ [2] |
+| Debris | Fragments of glass, paint, and parts | only a weak indicator pointing to the collision point [2] |
+| Liquid | Splashing, flowing, pooling, and absorption of coolant, oil, and blood | where it pooled is where the liquid stopped [2] |
 
 - Connecting marks to a vehicle: compare tire condition, tire width, and track width with the mark, and look together at scuffing on the tire sidewall, tread pattern, and the vehicle's final position [2].
 
@@ -100,9 +100,9 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 | Method | When to use it | Basis |
 |---|---|---|
-| ⟦BT [2]: coordinate method⟧ | Measure twice at right angles from a baseline extending the curb or road edge | [2] |
-| ⟦BT [2]: baseline (station line) method⟧ | Set a stable baseline when reference points are far apart | [2] |
-| ⟦BT [2]: triangulation method⟧ | Measure from two fixed points when the terrain is uneven | [2] |
+| coordinate method | Measure twice at right angles from a baseline extending the curb or road edge | [2] |
+| baseline (station line) method | Set a stable baseline when reference points are far apart | [2] |
+| triangulation method | Measure from two fixed points when the terrain is uneven | [2] |
 
 - Among measurement tools, laser surveying equipment is the most accurate, and reliability decreases in the order of steel and fiberglass tape measures, measuring wheels, pacing, odometers, and visual estimation [2]. For inspection criteria by tool, see [Chapter 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) of the Crime Scene Examination Handbook.
 
@@ -159,7 +159,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 | Item | Korea | United States (California) | United Kingdom |
 |---|---|---|---|
-| Scene investigation items | Investigation Rules, Article 10 [1] | ⟦BT [2]: police basic course LD29: types of evidence, prevention of contamination, recording⟧ [2] | primer for courts: tire marks, debris, pedestrian scuff marks [4] |
+| Scene investigation items | Investigation Rules, Article 10 [1] | police basic course LD29: types of evidence, prevention of contamination, recording [2] | primer for courts: tire marks, debris, pedestrian scuff marks [4] |
 | Point determination | Two-point and three-point methods (Article 11) [1] | Coordinate, baseline, and triangulation methods [2] | Total station, laser scanning, GPS, drones [4] |
 | Diagram | 1/400 in principle, direction indicated (Article 14) [1] | Scale diagram from measurement results | — |
 | Measurement technology | No public Korean standard | Federal Highway Administration report: cost and training hours by tool [3] | — |
