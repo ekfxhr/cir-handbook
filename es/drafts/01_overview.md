@@ -87,6 +87,23 @@ El alcance que trata este libro es la investigación que establece los hechos de
 | Fuga del lugar del accidente | Los casos con lesiones personales se remiten conforme al Artículo 5-3 de la Ley sobre el Agravamiento de Penas, etc., de Delitos Específicos (Act on the Aggravated Punishment, etc. of Specific Crimes). Los casos de daños materiales encuadran en el Artículo 148 de la Ley de Tráfico Vial (Corea) (causar peligro u obstrucción) o en el Artículo 156 inciso 10 (dañar únicamente un vehículo estacionado o detenido y no proporcionar datos personales) |
 
 - La salvedad del Artículo 3(2) de la Ley de Casos Especiales Relativos a la Resolución de Accidentes de Tránsito enumera la violación de semáforo, la invasión de la línea central, el exceso de velocidad superior a 20 km/h, etc. Si un caso encuadra en esta salvedad, puede ejercerse acción penal aunque exista manifestación de no desear sanción o cobertura de seguro (Artículo 3(2) y Artículo 4(1) de la misma Ley) [3]. Por lo tanto, la investigación del lugar de los hechos que establece la velocidad, los semáforos y la trayectoria determina el trámite penal.
+
+| Salvedad | Contenido (artículo 3(2) de la Ley) | Qué establecer en el lugar | Capítulos |
+|---|---|---|---|
+| 1 | Violación de señales o indicaciones | Datos de fase semafórica, hora del video, línea de detención y posición del vehículo | 5, 6 |
+| 2 | Invasión de la línea central; violación de cruce, giro en U o marcha atrás | Relación entre el punto de impacto y la línea central, huellas de neumáticos, posiciones finales | 2, 10 |
+| 3 | Exceso de más de 20 km/h sobre el límite de velocidad | Límite de velocidad del tramo, rango de velocidad obtenido de huellas, EDR y video | 5, 10 |
+| 4 | Violación de adelantamiento o de incorporación indebida | Trayectorias y posiciones relativas de los dos vehículos, video | 2, 5 |
+| 5 | Violación del modo de cruzar un paso a nivel | Si el vehículo se detuvo antes del paso, registros de video y de la señal | Apéndice 91, E5 |
+| 6 | Violación del deber de proteger a los peatones en el paso peatonal | Si el peatón estaba en el paso peatonal, señal, punto de impacto | 3, 11 |
+| 7 | Conducción sin licencia | Identificación del conductor y estado de la licencia | Capítulo 4, paso 6 |
+| 8 | Conducción bajo los efectos del alcohol o de drogas | Registros de medición y de toma de sangre y sus horas | Apéndice 91, E2 |
+| 9 | Invasión de la acera o violación del modo de cruzar la acera | Relación entre el punto de impacto y el borde de la acera, huellas | 2 |
+| 10 | Violación del deber de evitar la caída de pasajeros | Estado de las puertas y momento de la partida, video interior | 5 |
+| 11 | Violación del deber de conducción segura en una zona de protección infantil | Designación y señalización de la zona, velocidad, lesión a un niño | 3 |
+| 12 | Omisión de medidas para evitar la caída de la carga | Estado de carga y sujeción, posición de la carga caída | 2, 4 |
+
+- «Qué establecer en el lugar» agrupa, por capítulo, los hechos necesarios para probar los requisitos de cada salvedad. Para el texto de las disposiciones, véase la fuente [3] (resumen no oficial).
 - Si una lesión es grave se juzga de manera integral a partir del certificado médico, el período de tratamiento, el porcentaje de pérdida de capacidad laboral, la opinión médica pericial, etc. (Reglamento de Investigación, Artículo 20(2)) [4].
 
 ### Reinvestigación

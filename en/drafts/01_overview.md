@@ -87,6 +87,23 @@ The scope this book deals with is investigation that establishes the facts of a 
 | Hit-and-run | Personal-injury cases are referred under Article 5-3 of the Act on the Aggravated Punishment, etc. of Specific Crimes. Property-damage cases fall under Article 148 of the Road Traffic Act (causing danger or obstruction) or Article 156 subparagraph 10 (damaging only a parked or stopped vehicle and not providing personal details) |
 
 - The proviso to Article 3(2) of the Act on Special Cases Concerning the Settlement of Traffic Accidents enumerates signal violation, crossing the center line, exceeding the speed limit by more than 20 km/h, and so on. If a case falls under this proviso, prosecution may be instituted even if there is an expression of intent not to punish or insurance coverage (Article 3(2) and Article 4(1) of the same Act) [3]. Scene investigation that establishes speed, signals, and course therefore determines criminal processing.
+
+| Proviso | Content (Article 3(2) of the Act) | What to establish at the scene | Chapters |
+|---|---|---|---|
+| 1 | Violation of signals or instructions | Signal phase data, video time, stop line and vehicle position | 5, 6 |
+| 2 | Centerline encroachment; crossing, U-turn, or reversing violation | Relationship between point of impact and centerline, tire marks, final rest positions | 2, 10 |
+| 3 | Exceeding the speed limit by more than 20 km/h | Speed limit of the section, speed range from marks, EDR, and video | 5, 10 |
+| 4 | Overtaking or cutting-in violation | Paths and relative positions of the two vehicles, video | 2, 5 |
+| 5 | Violation of the method of passing a railroad crossing | Whether the vehicle stopped before the crossing, video and signal records | Appendix 91, E5 |
+| 6 | Violation of the duty to protect pedestrians on a crosswalk | Whether the pedestrian was on the crosswalk, signal, point of impact | 3, 11 |
+| 7 | Unlicensed driving | Identification of the driver and license status | Chapter 4, Step 6 |
+| 8 | Drunk or drug-affected driving | Measurement and blood-sampling records and times | Appendix 91, E2 |
+| 9 | Sidewalk encroachment or violation of the method of crossing a sidewalk | Relationship between point of impact and sidewalk edge, marks | 2 |
+| 10 | Violation of the duty to prevent passengers from falling | Door state and time of departure, in-vehicle video | 5 |
+| 11 | Violation of the duty of safe driving in a child protection zone | Designation and signs of the zone, speed, injury to a child | 3 |
+| 12 | Failure to take measures to prevent cargo from falling | Loading and securing condition, position of fallen cargo | 2, 4 |
+
+- "What to establish at the scene" groups, by chapter, the facts needed to prove the elements of each proviso. For the text of the provisions, see source [3] (unofficial summary).
 - Whether an injury is serious is judged comprehensively from the medical certificate, treatment period, loss of labor capacity rate, medical expert opinion, and so on (Investigation Rules, Article 20(2)) [4].
 
 ### Re-investigation
