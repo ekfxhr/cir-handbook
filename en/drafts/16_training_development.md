@@ -3,7 +3,7 @@ title: "Training System and Development Tasks in Korea"
 lang: en
 status: 검토 중
 source_file: source/drafts/16_training_development.md
-source_commit: c88d20a
+source_commit: 2c02c09
 draft: 외부 초안 1차(2026-12-19)
 ---
 
