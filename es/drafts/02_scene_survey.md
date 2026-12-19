@@ -66,8 +66,8 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 
 | Huella | Significado | Qué interpretar de ella |
 |---|---|---|
-| Huella de frenado | Huella de neumático producida cuando una rueda deja de girar debido a un frenado brusco y se desliza sobre la superficie vial (Reglamento de Investigación, Artículo 2) [1] | Lugar de inicio del frenado, dirección de desplazamiento, longitud (base para el cálculo de velocidad, Capítulo 10) |
-| Huella de derrape | Huella curva producida cuando una rueda gira y se desliza lateralmente debido a una maniobra brusca de dirección, etc. (Reglamento de Investigación, Artículo 2) [1] | Radio de la curva (cálculo de velocidad crítica, Capítulo 10) [4] |
+| Huella de frenado | Huella de neumático producida cuando una rueda deja de girar debido a un frenado brusco y se desliza sobre la superficie vial (Reglamento de Investigación, Artículo 2(1)6) [1] | Lugar de inicio del frenado, dirección de desplazamiento, longitud (base para el cálculo de velocidad, Capítulo 10) |
+| Huella de derrape | Huella curva producida cuando una rueda gira y se desliza lateralmente debido a una maniobra brusca de dirección, etc. (Reglamento de Investigación, Artículo 2(1)7) [1] | Radio de la curva (cálculo de velocidad crítica, Capítulo 10) [4] |
 | Impronta de neumático | Patrón de la banda de rodamiento dejado por un neumático que rueda sobre una superficie blanda o líquido [2] | Identificación del vehículo, dirección de desplazamiento |
 | Huella de ABS | huellas de vehículos equipados con ABS, que «a veces, pero no siempre» pueden producirse y son «mucho menos nítidas» que las huellas de rueda bloqueada [4] | Ubicación del frenado. Más difícil de encontrar que una huella de rueda bloqueada |
 | Surco y rayadura en la superficie vial | Huellas donde la carrocería o una pieza del vehículo excavó o rayó la superficie vial | La forma del surco permite inferir qué pieza rayó la superficie vial [2] |
@@ -123,7 +123,7 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 
 ![Korean scene diagram indication rules: crash point in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
 
-- Debe fotografiarse lo siguiente: la configuración del lugar de los hechos y el punto de impacto inicial y objetos abandonados, los daños del vehículo, los daños materiales, la distancia de visibilidad hacia adelante a izquierda y derecha, la forma del vehículo, las huellas de frenado y huellas de derrape, y la sangre, pintura, fragmentos de vidrio y accesorios (Reglamento de Investigación, Artículo 15(1)) [1].
+- Debe fotografiarse lo siguiente: la configuración del lugar de los hechos y el punto de impacto inicial y objetos abandonados, los daños del vehículo, los daños materiales, la distancia de visibilidad hacia adelante a izquierda y derecha, la forma del vehículo, las huellas de frenado y huellas de derrape, y la sangre, pintura, fragmentos de vidrio y accesorios (Reglamento de Investigación, Artículo 15(1)1–7, todos los elementos) [1].
 - Dado que un lugar de los hechos se extiende ampliamente, fotografíelo de forma panorámica (párrafo (2) del mismo Artículo) [1]. Conserve las fotografías digitales como originales inalterados y registre la ubicación de almacenamiento [2]. Para fotografía en general, véase el [Capítulo 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) del *Crime Scene Examination Handbook*.
 
 ### Paso 7 — Indicios

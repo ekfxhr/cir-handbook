@@ -71,7 +71,7 @@ The scope this book deals with is investigation that establishes the facts of a 
 
 ### Matters to investigate
 
-- The police officer investigates evidence such as the date, time, and location of the crash; damage; the identity and registration of the persons and vehicles involved and their insurance coverage; licensing, alcohol and drug use, and whether aid was rendered; driver negligence; conditions at the scene; and defects in the vehicles and traffic safety facilities and the digital tachograph (DTG) (Enforcement Decree of the Road Traffic Act, Article 32) [2].
+- The police officer investigates evidence such as the date, time, and location of the crash; damage; the identity and registration of the persons and vehicles involved and their insurance coverage; licensing, alcohol and drug use, and whether aid was rendered; driver negligence; conditions at the scene; and defects in the vehicles and traffic safety facilities and the digital tachograph (DTG) (Enforcement Decree of the Road Traffic Act, Article 32; evidence such as defects in traffic safety facilities and the digital tachograph falls under subparagraph 7) [2].
 - However, if investigation of the first four matters shows that no person was injured and the crash is one for which prosecution cannot be instituted under the Act on Special Cases Concerning the Settlement of Traffic Accidents, investigation of the remaining matters such as negligence, scene situation, and defects may be omitted (proviso to the same Article) [2].
 
 ### Disposition criteria
@@ -79,12 +79,12 @@ The scope this book deals with is investigation that establishes the facts of a 
 | Crash | Disposition criteria (Traffic Accident Investigation Rules, Article 20) [4] |
 |---|---|
 | Fatal crash | Referral for prosecution under Article 3(1) of the Act on Special Cases Concerning the Settlement of Traffic Accidents |
-| Injury crash — victim expresses no desire for punishment | Closure without booking or non-referral under Article 3(2) of the same Act. The causative act is subject to a penalty notice or summary trial under the Road Traffic Act |
+| Injury crash — victim expresses no desire for punishment | Closure without booking or non-referral under the main text of Article 3(2) of the same Act (excluding the proviso) (Investigation Rules, Article 20(1)2). The causative act is subject to a penalty notice or summary trial under the Road Traffic Act |
 | Injury crash — victim has not waived punishment, or the proviso applies (signal violation, crossing the center line, exceeding the speed limit by more than 20 km/h, etc.) | Referral under Article 3(1) of the same Act |
-| Injury crash — covered by comprehensive insurance, etc. | Unless an exception such as falling under the proviso or serious injury applies, closure without booking or non-referral (Article 4 of the same Act) |
+| Injury crash — covered by comprehensive insurance, etc. | Unless an exception such as falling under the proviso or serious injury applies, closure without booking or non-referral (Article 4(1) of the same Act; exceptions in its proviso: the case falls under the proviso to Article 3(2), serious injury such as danger to life, disability, or incurable or intractable disease, or the insurance contract is void or terminated; Investigation Rules, Article 20(1)4) |
 | Property-damage crash — punishment waived or insurance coverage | The police officer dispatched to the scene records it in the duty log and closes it (if a party asks for the crash to be recorded, it is entered in the scene investigation system). The traffic accident investigator enters it in the traffic crash receipt and processing register, prepares a "Simple Property-Damage Traffic Crash Investigation Report," and closes it |
-| Property-damage crash — punishment not waived and no insurance coverage | Referral under Article 151 of the Road Traffic Act. If the amount of damage is less than 200,000 won, summary trial |
-| Hit-and-run | Personal-injury cases are referred under Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes. Property-damage cases fall under Article 148 of the Road Traffic Act (causing danger or obstruction) or Article 156, subparagraph 10 (damaging only a parked or stopped vehicle and failing to provide identifying information) |
+| Property-damage crash — punishment not waived and no insurance coverage | Referral for violation of Article 151 of the Road Traffic Act. If the amount of damage is less than 200,000 won, summary trial (disposition criteria: Investigation Rules, Article 20(3)2) |
+| Hit-and-run | Personal injury: a driver who kills or injures a person through the traffic of a motor vehicle, etc. and flees without taking the measures under Article 54(1) of the Road Traffic Act is referred under Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes. Property damage: failure to take the measures under Article 54(1) falls under Article 148 of the Road Traffic Act (referred where danger or obstruction arose; Investigation Rules, Article 20(4)2(a)). However, damaging only a parked or stopped vehicle and failing only to provide identifying information is excluded from Article 148 and falls under Article 156, subparagraph 10 |
 
 - The proviso to Article 3(2) of the Act on Special Cases Concerning the Settlement of Traffic Accidents enumerates signal violation, crossing the center line, exceeding the speed limit by more than 20 km/h, and so on. If a case falls under this proviso, prosecution may be instituted even if the victim has waived punishment or the driver is insured (Article 3(2) and Article 4(1) of the same Act) [3]. Scene investigation that establishes speed, signals, and path therefore determines criminal processing.
 
@@ -108,12 +108,12 @@ The scope this book deals with is investigation that establishes the facts of a 
 
 ### Re-investigation
 
-- A party to a crash may apply for re-investigation if the party considers that the fairness of the procedure or outcome was seriously compromised. Re-investigation is handled by the traffic crash re-investigation team of the next higher-level police agency and completed within four weeks of receipt (Investigation Rules, Article 22-2) [4].
+- A party to a crash may apply for re-investigation if the party considers that the fairness of the procedure or outcome was seriously compromised. Re-investigation is handled by the traffic crash re-investigation team of the next higher-level police agency and completed within four weeks of receipt (Investigation Rules, Article 22-2(2)–(4)) [4]. For good reason, the period may be extended by up to three months with the approval of the head of the department, and grounds for rejection are also prescribed.
 
 ### Korean practice and expert examination
 
 - In Korean practice, in fatal and serious-injury crashes the traffic accident investigator often carries out scene measurement, photography, and simple speed determination, and vehicle examination and speed analysis for court are often referred to the National Forensic Service (NFS).
-- Simple property-damage crashes may have no reporting duty (proviso to Article 54(2) of the Road Traffic Act) [1], and even in reported crashes investigation is often limited to what is needed for legal disposition.
+- Where it is clear that only vehicles were damaged and the measures needed to prevent danger and keep traffic flowing have been taken, there is no reporting duty (proviso to Article 54(2) of the Road Traffic Act) [1], and even in reported crashes investigation is often limited to what is needed for legal disposition.
 - This book aims to expand what the scene investigator can do before and after requesting expert examination, in line with international standards. For commissioning expert examinations and liaison with the laboratory, see [Chapter 21](https://ekfxhr.github.io/csr-handbook/book/21-lab-submission.html) of the Crime Scene Examination Handbook.
 
 ### Korean qualification
@@ -153,7 +153,7 @@ The scope this book deals with is investigation that establishes the facts of a 
 
 - The investigation method is the same in property-damage crashes. Record the point of impact, the final rest positions of the vehicles, the location and height of vehicle damage, tire marks and other road-surface evidence, and video (Chapters 2, 4, and 5).
 - Even in a crash closed because punishment was waived or the driver is insured, if a party asks for the crash to be recorded, enter it in the scene investigation system (Investigation Rules, Article 20(3)) [4]. Recording at that time whether photographs and video were secured provides a basis in any later dispute.
-- A case in which only a parked or stopped vehicle is damaged and identifying information is not provided is processed as a property-damage hit-and-run (Investigation Rules, Article 20(4)) [4]. Paint, parts, and other trace evidence and video are used to identify the striking vehicle (Chapters 4 and 5).
+- A case in which only a parked or stopped vehicle is damaged and identifying information is not provided is processed as a property-damage hit-and-run (Investigation Rules, Article 20(4)2(b)) [4]. Paint, parts, and other trace evidence and video are used to identify the striking vehicle (Chapters 4 and 5).
 
 ## Comparison by country
 

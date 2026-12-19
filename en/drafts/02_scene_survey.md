@@ -66,8 +66,8 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 | Mark | Meaning | What to read from it |
 |---|---|---|
-| Skid mark | A tire mark produced when a wheel stops rotating because of hard braking and slides on the road surface (Investigation Rules, Article 2) [1] | Braking start location, direction of travel, length (basis for speed calculation, Chapter 10) |
-| Yaw mark | A curved mark produced when a wheel rotates and slides sideways because of hard steering, etc. (Investigation Rules, Article 2) [1] | Radius of the curve (critical speed calculation, Chapter 10) [4] |
+| Skid mark | A tire mark produced when a wheel stops rotating because of hard braking and slides on the road surface (Investigation Rules, Article 2(1)6) [1] | Braking start location, direction of travel, length (basis for speed calculation, Chapter 10) |
+| Yaw mark | A curved mark produced when a wheel rotates and slides sideways because of hard steering, etc. (Investigation Rules, Article 2(1)7) [1] | Radius of the curve (critical speed calculation, Chapter 10) [4] |
 | Tire print | A tread pattern left by a rolling tire passing over a soft surface or liquid [2] | Vehicle identification, direction of travel |
 | ABS mark | marks from ABS-equipped vehicles, which "can sometimes, but not always" be produced and are "much less distinct" than locked-wheel marks [4] | Braking location. Harder to find than a locked-wheel mark |
 | Road-surface gouge and scratch | Marks where the vehicle body or a part gouged or scratched the road surface | The shape of the gouge allows an inference about what scratched the road surface [2] |
@@ -123,7 +123,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 ![Korean scene diagram indication rules: point of impact in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
 
-- The following must be photographed: the shape of the scene and the initial collision point and items left behind, vehicle damage, damage, forward sight distance to left and right, vehicle shape, skid marks and yaw marks, and blood, paint, glass fragments, and accessories (Investigation Rules, Article 15(1)) [1].
+- The following must be photographed: the shape of the scene and the initial collision point and items left behind, vehicle damage, damage, forward sight distance to left and right, vehicle shape, skid marks and yaw marks, and blood, paint, glass fragments, and accessories (Investigation Rules, Article 15(1)1–7, all items) [1].
 - Because a scene is spread out widely, photograph it as a panorama (paragraph (2) of the same Article) [1]. Preserve digital photographs as unaltered originals and record the storage location [2]. For photography in general, see [Chapter 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) of the Crime Scene Examination Handbook.
 
 ### Step 7 — Evidence

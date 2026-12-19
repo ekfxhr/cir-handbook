@@ -45,7 +45,7 @@ Las normas coreanas exigen investigar claramente lo siguiente respecto del vehí
 | Dispositivo de grabación | Presencia y contenido de un dispositivo de grabación de video que almacene registros de conducción (Capítulo 5) |
 | Fenómenos inusuales | Rastros como polvo liviano o suciedad en la carrocería que hayan sido limpiados o hayan caído |
 
-- Deben fotografiarse el estado de los daños del vehículo y la forma del vehículo (Reglamento de Investigación de Accidentes de Tránsito, Artículo 15(1)) [1].
+- Deben fotografiarse el estado de los daños del vehículo y la forma del vehículo (Reglamento de Investigación de Accidentes de Tránsito, Artículo 15(1)2 y 5, los elementos relativos al vehículo entre los incisos 1–7) [1].
 
 ### Paso 2 — Registro de daños
 
@@ -121,7 +121,7 @@ Si existe controversia sobre quién iba en el asiento del conductor, recolecte l
 - Para identificar el vehículo infractor a partir de objetos dejados en el lugar de los hechos (pintura, vidrio y fragmentos de piezas), obtenga un peritaje de los rastros vehiculares que permanezcan en el cuerpo y la ropa de la víctima (Reglamento de Investigación de Accidentes de Tránsito, Artículo 16(2)) [1].
 - En accidentes graves y mortales pueden recolectarse dispositivos electrónicos del vehículo, muestras de pintura e indicios traza [2].
 - Cuando aparezca un vehículo sospechoso, verifique el ensamble físico de las superficies fracturadas de los componentes dañados con los fragmentos del lugar de los hechos (Capítulo 19 del *Crime Scene Examination Handbook*, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html), la comparación de capas de pintura y las huellas de reparación.
-- La fuga en accidentes con solo daños materiales (dañar únicamente un vehículo estacionado o detenido sin proporcionar datos personales) también tiene criterios de resolución separados (Reglamento de Investigación de Accidentes de Tránsito, Artículo 20(4); Capítulo 1) [1]. La pintura y el video son los indicios principales para identificar el vehículo.
+- La fuga en accidentes con solo daños materiales (dañar únicamente un vehículo estacionado o detenido sin proporcionar datos personales) también tiene criterios de resolución separados (Reglamento de Investigación de Accidentes de Tránsito, Artículo 20(4)2(b); Capítulo 1) [1]. La pintura y el video son los indicios principales para identificar el vehículo.
 
 ### Práctica — Hoja de registro de daños
 

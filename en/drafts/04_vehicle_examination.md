@@ -45,7 +45,7 @@ Korean rules require the following to be clearly investigated for the offending 
 | Recording device | Presence and contents of a video recording device storing driving records (Chapter 5) |
 | Unusual phenomena | Traces such as light dust or dirt on the vehicle body having been wiped or fallen off |
 
-- The state of vehicle damage and the vehicle shape must be photographed (Traffic Accident Investigation Rules, Article 15(1)) [1].
+- The state of vehicle damage and the vehicle shape must be photographed (Traffic Accident Investigation Rules, Article 15(1)2 and 5, the vehicle-related items among subparagraphs 1–7) [1].
 
 ### Step 2 — Recording damage
 
@@ -121,7 +121,7 @@ If there is a dispute over who was in the driver's seat, collect the following e
 - To identify the offending vehicle from items left at the scene (paint, glass, and component fragments), obtain expert examination of vehicle traces remaining on the victim's body and clothing (Traffic Accident Investigation Rules, Article 16(2)) [1].
 - In serious and fatal crashes, vehicle electronic devices, paint samples, and trace evidence can be collected [2].
 - When a suspect vehicle appears, check physical fitting of the fractured surfaces of damaged components against fragments from the scene (Chapter 19 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html), comparison of paint layers, and repair traces.
-- Property-damage-only hit-and-run (damaging only a parked or stopped vehicle without giving personal details) also has separate disposition criteria (Traffic Accident Investigation Rules, Article 20(4); Chapter 1) [1]. Paint and video are the main evidence for identifying the vehicle.
+- Property-damage-only hit-and-run (damaging only a parked or stopped vehicle without giving personal details) also has separate disposition criteria (Traffic Accident Investigation Rules, Article 20(4)2(b); Chapter 1) [1]. Paint and video are the main evidence for identifying the vehicle.
 
 ### Practice — Damage record form
 

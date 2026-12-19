@@ -238,7 +238,7 @@ Este ejemplo fue creado para este libro.
 ### Qué criterio seguir
 
 - **Validación del método.** Corea no tiene un criterio público. El Regulador de Ciencias Forenses del Reino Unido espera que todo método usado en la justicia penal se valide antes de aplicarse a casos reales [14]. El error de los resultados de un método de ensayo no validado es desconocido. Siga el criterio del Reino Unido: al planificar un ensayo de reconstrucción, conserve los resultados de repetir el método en las mismas condiciones junto con su incertidumbre.
-- **Control de la vía.** En Corea, el control se realiza conforme al artículo 6 de la Ley de Tráfico Vial [16]. Como evitar lesiones durante el ensayo es lo primero, siga primero el procedimiento de prohibición o restricción del paso del jefe de policía provincial o metropolitano (paso 5).
+- **Control de la vía.** En Corea, el control se realiza conforme al artículo 6 de la Ley de Tráfico Vial. La prohibición o restricción del tránsito en un tramo determinado la dispone el comisionado de la agencia de policía metropolitana o provincial (párrafo 1) o el jefe de la comisaría (párrafo 2), y en caso de urgencia un agente puede prohibirlo o restringirlo temporalmente (párrafo 4) [16]. Como evitar lesiones durante el ensayo es lo primero, siga primero el procedimiento de prohibición o restricción del paso del jefe de policía provincial o metropolitano (paso 5).
 
 ## Errores frecuentes
 

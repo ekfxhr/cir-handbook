@@ -213,7 +213,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 
 | Item | Content | Basis |
 |---|---|---|
-| Persons obliged to install | Passenger transport business operators, truck transport business operators and transport franchise business operators, and children's school bus operators. Vehicles prescribed by Ordinance of the Ministry of Land, Infrastructure and Transport, such as small trucks, are excluded | Traffic Safety Act, Article 55(1) [12] |
+| Persons obliged to install | Passenger transport business operators, truck transport business operators and transport franchise business operators, and children's school bus operators (subparagraphs 1–3; for school buses, vehicles already equipped under subparagraph 1 are excluded). Vehicles prescribed by Ordinance of the Ministry of Land, Infrastructure and Transport, such as small trucks, are excluded | Traffic Safety Act, Article 55(1)1–3 [12] |
 | Retention period | 6 months | Enforcement Decree of the Traffic Safety Act, Article 45(2) [12] |
 | Submission | If a transport administrative agency requests submission, the operator must comply. Records must not be arbitrarily manipulated | Traffic Safety Act, Article 55(2) [12] |
 | Driver duty | A driver of a transport-business automobile, truck, or the like must not drive a vehicle without a tachograph or with a faulty tachograph, or drive without using the tachograph for its original purpose | Road Traffic Act, Article 50(5) [1] |
@@ -239,7 +239,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 
 - **Measure light conditions.** At the time of day of the crash, measure brightness with an illuminance meter at the point of impact and at the driver's viewpoint position (together with measurement height and direction). Record streetlight positions, heights, and whether they were on, nearby sign and shop lighting, and the effect of oncoming vehicle headlights. To match reconstruction conditions, it may be necessary to return at the same time of day and in the same weather and measure again (Chapter 14).
 - **Vehicle lighting.** Record the high-beam/low-beam switch position of the crash vehicle's headlights and bulb condition, and if necessary request filament examination (Chapter 4).
-- **Visibility of pedestrians and bicycles.** Photograph clothing color and material and the presence of reflective materials and luminous devices. A driver of a bicycle or the like must turn on a headlight and taillight or wear a luminous device at night (Road Traffic Act, Article 50(9)) [1].
+- **Visibility of pedestrians and bicycles.** Photograph clothing color and material and the presence of reflective materials and luminous devices. A driver of a bicycle or the like must turn on a headlight and taillight or wear a luminous device at night (Road Traffic Act, Article 50(9)) [1]. A bicycle rider who breaches this duty is excluded from the penalty (parenthetical in Article 156, subparagraph 1), but a personal mobility device rider is not.
 - **When could the driver see?** For detection distance and reaction time, see Chapter 13; for night-visibility reconstruction tests, see "Night visibility" in the Chapter 14 experiment type table. A Connecticut police training course in the United States included an actual pedestrian visibility test in its practical training (Chapter 14).
 
 ### Wet roads

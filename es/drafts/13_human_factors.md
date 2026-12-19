@@ -150,7 +150,7 @@ La reconstrucción de accidentes establece físicamente cómo se desplazó un ve
 - [ ] Se calculó la distancia de detención sobre rangos de tiempo de reacción, velocidad y coeficiente de fricción
 - [ ] Si hubo exceso de velocidad, se recalculó al límite de velocidad
 - [ ] Se registraron posición y altura de obstrucciones visuales, iluminación y factores de deslumbramiento
-- [ ] Se contrastaron declaraciones sobre elementos del Artículo 18 (uso de móvil, fatiga, alcohol) con datos objetivos
+- [ ] Se contrastaron declaraciones sobre elementos del Artículo 18(1)7 (estado físico) y 9 (uso de móvil, etc.), como uso de móvil, fatiga y alcohol con datos objetivos
 - [ ] Se consignó que los aspectos que requieren juicio médico se remitieron a peritaje
 
 ## Puntos clave

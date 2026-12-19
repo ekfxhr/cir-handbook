@@ -238,7 +238,7 @@ This example was created for this book.
 ### Which standard to follow
 
 - **Method validation.** Korea has no public standard. The U.K. Forensic Science Regulator expects every method used in criminal justice to be validated before it is used in casework [14]. The error of the results of an unvalidated test method is unknown. Follow the U.K. standard: when planning a reconstruction test, keep the results of repeating the method under the same conditions together with its uncertainty.
-- **Road control.** In Korea, control is carried out under Article 6 of the Road Traffic Act [16]. Because preventing injury during the test comes first, first follow the procedure for prohibition or restriction of passage by the provincial or metropolitan police chief (Step 5).
+- **Road control.** In Korea, control is carried out under Article 6 of the Road Traffic Act. Prohibition or restriction of traffic on a defined section is ordered by the commissioner of the metropolitan or provincial police agency (paragraph 1) or the chief of a police station (paragraph 2), and in an emergency a police officer may prohibit or restrict traffic temporarily (paragraph 4) [16]. Because preventing injury during the test comes first, first follow the procedure for prohibition or restriction of passage by the provincial or metropolitan police chief (Step 5).
 
 ## Common mistakes
 

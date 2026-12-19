@@ -22,7 +22,7 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 
 ## Key concepts
 
-- **Obtain recording devices before the record is lost.** Police rules require the investigator to investigate whether the offending vehicle has a video recording device storing driving records, and its contents (Traffic Accident Investigation Rules, Article 12, subparagraph 7) [1]. Records are overwritten or deleted, so decide at the scene first whether to obtain them.
+- **Obtain recording devices before the record is lost.** Police rules require the investigator to investigate whether the offending vehicle has a video recording device storing driving records, and its contents (Traffic Accident Investigation Rules, Article 12, subparagraph 7) [1]. This video recording device means a device such as a dashcam; it is distinct from the event data recorder (EDR; Motor Vehicle Management Act, Article 29-3) and the digital tachograph (DTG; Transportation Safety Act, Article 55). Records are overwritten or deleted, so decide at the scene first whether to obtain them.
 - **Recorded values are values with conditions attached.** If driven wheels are off the road, the vehicle is starting to slide sideways, or wheels are locked under heavy braking, "the wheel rotational speed will not be related to the speed of the vehicle along the road" [4]. The speed display in a dashcam caption is usually derived from GPS and "will lag behind the recorded events by a second or more, depending on the device" [4].
 - **Video speed is a measurement.** The UK Forensic Science Regulator (FSR) treats estimating vehicle speed from video as a forensic science activity and requires validation of the method, evaluation of uncertainty, and review by a second practitioner [5].
 

@@ -150,7 +150,7 @@ Crash reconstruction establishes physically how a vehicle moved (Chapter 10). Bu
 - [ ] Calculated stopping distance across ranges of reaction time, speed, and friction coefficient
 - [ ] If there was speeding, recalculated at the speed limit
 - [ ] Recorded position and height of visual obstructions, lighting, and glare factors
-- [ ] Compared statements on Investigation Rules Article 18 items such as mobile phone use, fatigue, and alcohol with objective data
+- [ ] Compared statements on Investigation Rules Article 18(1)7 (physical condition) and 9 (mobile phone use, etc.) items such as mobile phone use, fatigue, and alcohol with objective data
 - [ ] Wrote that parts requiring medical judgment were referred for examination
 
 ## Key points

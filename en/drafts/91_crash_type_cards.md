@@ -16,7 +16,7 @@ This appendix collects, for each crash type, on one card the "facts that separat
 ## How to read the cards
 
 - **Classification criteria.** The cards are divided by overlapping two criteria. One is the police disposition criteria (Traffic Accident Investigation Rules Article 20, Act on Special Cases Concerning the Settlement of Traffic Accidents Article 3(2) proviso, Act on the Aggravated Punishment of Specific Crimes, and the Road Traffic Act) [1] [2]. The other is the codes in Appendix 3 to the Investigation Rules, the Traffic Accident Statistical Data Sheet (⑪ crash type, ⑬ special crash, Party 1 and Party 2 action types, vehicle type, and road environment) [1].
-- **Party 1 and Party 2.** In a vehicle-to-vehicle crash, the party with heavier fault, or if fault is equal, the party with lighter damage, is Party 1; in a vehicle-to-person crash, the driver is Party 1 (Investigation Rules Article 20-4) [1]. The cards' "separating facts" are the facts that determine this ranking and the disposition criteria.
+- **Party 1 and Party 2.** In a vehicle-to-vehicle crash, the party with heavier fault, or if fault is equal, the party with lighter damage, is Party 1; in a vehicle-to-person crash, the driver is Party 1 (Investigation Rules Article 20-4, subparagraphs 1–3). The ranking of passengers (subparagraph 4) and other parties (subparagraph 5) is set in the same article [1]. The cards' "separating facts" are the facts that determine this ranking and the disposition criteria.
 - **Fault-chart numbers.** Chart numbers from the General Insurance Association of Korea's Fault Ratio Standards (insurance) for automobile crashes are attached only as an index for finding the crash configuration [3]. Insurance fault ratios are criteria for dividing loss and are not grounds for the conclusion of a police investigation (Chapter 1).
 - **Case law.** Only decisions whose case number, decision date, and disposition were confirmed from the original text at the Korean Law Information Center or a full-text judgment record are included. Cases known only from media reports are not included. Decisions from the period of a former Act are marked "(former Act)." Lower-court decisions marked [5] had their case number, decision date, and disposition confirmed from the full judgment text, and the one-line summary of the case follows the organization in the case-law collection ledger (corrected as full-text comparison continues). Provisions at the time may differ from current provisions, so read them in comparison with the current provisions.
 - **Securing order.** The "Secure first" field lists evidence that is easy to lose first. Scene preservation, measurement, and photography (Chapter 2) and securing video and EDR data (Chapter 5), which are common to all cards, are not repeated.
@@ -56,7 +56,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A2 Pedestrian in a crosswalk — without a signal
 
 - **Code:** ⑪ 01 · Party 2 21 · no signal
-- **Disposition criteria:** proviso subparagraph 6; Road Traffic Act Article 27
+- **Disposition criteria:** proviso subparagraph 6; Road Traffic Act Article 27(1)
 - **Secure first:** Whether the vehicle stopped temporarily before the stop line and crosswalk (video); positions of surrounding parked vehicles (sight lines)
 - **Separating fact → evidence:** Whether it stopped temporarily and its approach speed → video and EDR / Distance at which the pedestrian could be seen → sight-line reenactment (Chapter 13)
 - **Case law:** Supreme Court Decision 2020Do8675 (Dec. 24, 2020) — duty of care toward a pedestrian in a crosswalk without a signal [4] · Supreme Court Decision 2020Do17724 (Apr. 14, 2022) — even if the vehicle entered first, the duty to stop temporarily applies unless the situation is one in which the pedestrian's passage would not be obstructed; proviso subparagraph 6 applies (appeal dismissed) [4]
@@ -65,7 +65,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A3 Crossing outside a crosswalk
 
 - **Code:** ⑪ 01 · Party 2 outside crosswalk 22
-- **Disposition criteria:** If no proviso applies, handled by the victim's wish not to punish and insurance coverage (Investigation Rules Article 20(1))
+- **Disposition criteria:** If no proviso applies, handled by the victim's wish not to punish (Investigation Rules Article 20(1)2) and insurance coverage (same paragraph, 4). Cases under the proviso fall under 3; serious injury and loss of insurance effect are exceptions under 4(b) and (c)
 - **Secure first:** Point at which the pedestrian could be perceived (first appearance frame in video); lighting and sight-line obstructions
 - **Separating fact → evidence:** Avoidability (perception point, reaction time, stopping distance) → video, marks, and sight-line reenactment (Chapter 13)
 - **Case law:** Supreme Court Decision 2022Do1401 (June 16, 2022) — in a shopping district with many pedestrians, the principle of trust is excluded; lower court's acquittal reversed and remanded [4] · Suwon District Court Decision 2018No7638 (Oct. 10, 2019) — straight section about 16.93 m; acquitted because avoidability could not be concluded (Supreme Court 2019Do15602, appeal dismissed) [5] · Changwon District Court Decision 2026Gohap69 (Oct. 20, 2026) — acquitted (first instance) [5]
@@ -110,7 +110,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A8 Child protection zone
 
 - **Code:** protection zone, child · ⑪ 01–05 · student crash code
-- **Disposition criteria:** proviso subparagraph 11; Act on the Aggravated Punishment of Specific Crimes Article 5-13
+- **Disposition criteria:** injury: proviso subparagraph 11 and Act on the Aggravated Punishment of Specific Crimes Article 5-13, subparagraph 2; death: Article 5-13, subparagraph 1 of the same Act
 - **Secure first:** Official document designating the protection zone; time the dashcam passed the protection-zone sign; proof of the injured child's age; medical certificate
 - **Separating fact → evidence:** Whether inside the protection zone and whether it was recognized → signs and video / Whether speed exceeded 30 km/h → speed analysis (Chapters 5 and 10) / Avoidability → Chapter 13
 - **Case law:** Daejeon District Court Decision 2021Gohap75 (June 23, 2021) — acquitted [5] · Supreme Court Decision 2023Do18089 (Feb. 29, 2024) — all appeals dismissed [5] · Seoul High Court Decision 2023No1673 (Nov. 24, 2023) — fatal crash in a child protection zone while intoxicated; the issue was the relationship between dangerous driving causing death and causing death in a child protection zone (one act, multiple offenses); lower court reversed (appeal to the Supreme Court) [4]
@@ -119,7 +119,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A9 Senior and disabled-person protection zone
 
 - **Code:** protection zone, senior and disabled person
-- **Disposition criteria:** Road Traffic Act Article 12-2 (designation of protection zones); ordinary handling
+- **Disposition criteria:** Road Traffic Act Article 12-2 (designation and management of elderly and disabled protection zones); ordinary handling (child protection zones fall under Article 12; see A8)
 - **Secure first:** Designation official document; signs and road markings
 - **Case law:** Daejeon District Court, Seosan Branch Decision 2023Godan315 (Aug. 8, 2023) — collision at a point where senior-protection-zone road markings were incorrectly installed; the centerline-encroaching driver was fined 5 million won, suspended for 1 year, and the other driver was acquitted [5] · Daejeon District Court Decision 2023No2556 (Nov. 7, 2024) — appeal in the same case; prosecutor's appeal against the acquittal part dismissed [5]
 - **Related chapters:** 3
@@ -136,7 +136,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A11 Running over a person lying on the road
 
 - **Code:** ⑪ other 05 · Party 2 other 31
-- **Disposition criteria:** Ordinary / if hit-and-run, Act on the Aggravated Punishment of Specific Crimes Article 5-3
+- **Disposition criteria:** Ordinary / if the driver fled without taking the measures for the casualties under Article 54(1) of the Road Traffic Act, Act on the Aggravated Punishment of Specific Crimes Article 5-3(1)
 - **Secure first:** Marks under the vehicle (Chapter 4), run-over marks, lighting, whether there was a preceding vehicle
 - **Separating fact → evidence:** Whether the lying person could have been seen → sight-line and lighting reenactment (Chapter 13) / Which vehicle caused the death → underbody marks and damage comparison
 - **Case law:** Supreme Court Decision 2010Do17506 (May 26, 2011) — late-night sloped alley; duty to slow down further and keep watch (reversed and remanded) [4] · Supreme Court Decision 2001Do5005 (Dec. 11, 2001) — successive running over following a preceding vehicle; causation and the following vehicle's duty of care [4] · Daegu District Court Decision 2022No2074 (May 23, 2023) — running over a victim lying between lanes (appeal to the Supreme Court) [4] · Supreme Court Decision 85Do833 (July 9, 1985) — exceptional situation ordinarily difficult to foresee (former Act) [4] · Busan District Court Decision 2025Godan3839 (Mar. 11, 2026) — running over a victim lying in a dark second lane under a bridge at night; insufficient proof of breach of the duty of care because of low-speed travel and other factors (acquitted) [6]
@@ -183,7 +183,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### B5 Roundabout
 
 - **Code:** intersection form: roundabout
-- **Disposition criteria:** Road Traffic Act Article 25-2; if a sign is violated, proviso subparagraph 1
+- **Disposition criteria:** Road Traffic Act Article 25-2 (method of passing a roundabout). Violating the passing method alone is not proviso subparagraph 1; subparagraph 1 applies only when the instructions of a no-entry or stop safety sign are violated
 - **Secure first:** Photographs of signs and guidance markings; entry video
 - **Separating fact → evidence:** Yielding by the entering vehicle and direction of travel → video and road markings
 - **Case law:** Supreme Court Decision 2017Do9392 (Nov. 29, 2017) — roundabout signs and guidance markings are safety signs prohibiting travel in the opposite direction (reversed and remanded) [4] · Seoul Western District Court Decision 2022Godan2158 (Feb. 9, 2023) — roundabout crash; imprisonment suspended [5]
@@ -218,7 +218,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### B9 Lane change
 
 - **Code:** Party 1 changing lanes 03
-- **Disposition criteria:** Road Traffic Act Article 14(5) and Article 19. Crossing a solid white line is not proviso subparagraph 1 (the special punishment provisions apply)
+- **Disposition criteria:** Road Traffic Act Article 14(5) and Article 19. Article 14(5) applies where lane changes are specially prohibited by a safety sign. Crossing a solid white line is not proviso subparagraph 1 (the special punishment provisions apply)
 - **Secure first:** Turn signal and time the change began (video); road markings
 - **Separating fact → evidence:** Time the change began and distance to the other vehicle → video frames
 - **Case law:** Supreme Court en banc Decision 2022Do12175 (June 20, 2024) — a solid white line is not a "no passage" safety sign under proviso subparagraph 1 (change of prior precedent) [4] · Supreme Court Decision 2015Do3107 (Nov. 12, 2015) — solid white line immediately before an intersection and a sign prohibiting lane changes [4] · Daegu District Court, Seobu Branch Decision 2021Godan2651 (Jan. 19, 2022) — a lane change across a solid white line is not a violation of proviso subparagraph 1 (prosecution dismissed) [4] · Daegu District Court Decision 2022No434 (Sept. 6, 2022) — appeal in the same case; prosecutor's appeal dismissed [4]
@@ -255,7 +255,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### B14 Door of a stopped vehicle opening
 
 - **Code:** Party 2 parked or stopped 10 · ⑬ special crash, "departing with door open" item
-- **Disposition criteria:** Road Traffic Act Article 49(1); whether hit-and-run
+- **Disposition criteria:** breach of drivers' obligations: Road Traffic Act Article 49(1); hit-and-run is assessed separately under Article 54(1) and Article 148 of the same Act and Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes
 - **Secure first:** Door damage angle and height; damage height of the following vehicle or bicycle; video
 - **Separating fact → evidence:** Time the door was opened and distance to the following vehicle → video and damage comparison (Chapter 4)
 - **Case law:** Supreme Court Decision 2010Do1920 (Apr. 29, 2010) — opening the driver's door after parking and striking a bicycle; hit-and-run vehicle [4] · Seoul Northern District Court Decision 2018Godan574 (Apr. 19, 2018) — taxi passenger door opening and a motorcycle [5]
@@ -319,14 +319,14 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### C3 Bicycle — crosswalk and bicycle road
 
 - **Code:** vehicle type bicycle 08 · specific road: bicycle
-- **Disposition criteria:** Road Traffic Act Article 13-2; whether riding or pushing (if pushing, a pedestrian)
+- **Disposition criteria:** Road Traffic Act Article 13-2(6) (dismount and push or carry on a crosswalk); whether riding or pushing (if pushing, a pedestrian under Article 27(1))
 - **Case law:** Supreme Court Decision 2009Do8222 (July 28, 2011) — see A7 [4] · Cheongju District Court Decision 2023Godan2790 (May 24, 2024) — imprisonment without labor, suspended [5]
 - **Related chapters:** 3 · **Fault chart:** Bic. 42, Bic. 43
 
 ### C4 Personal mobility device (PM)
 
 - **Code:** vehicle type PM 09
-- **Disposition criteria:** Unlicensed (proviso subparagraph 7); intoxication (Act on the Aggravated Punishment of Specific Crimes Article 5-11)
+- **Disposition criteria:** Unlicensed (proviso subparagraph 7); intoxication (proviso subparagraph 8; if the driver was unable to drive normally because of alcohol or drugs, Act on the Aggravated Punishment of Specific Crimes Article 5-11)
 - **Secure first:** Number of riders, device travel record, helmet
 - **Case law:** Supreme Court Decision 2022Do13430 (June 29, 2023) — "motorized bicycle" for dangerous driving causing injury includes an electric kickboard [4] · Supreme Court en banc Decision 2020Do16420 (Dec. 22, 2022) — punishment for drunk driving of an electric kickboard under the amended Act (reversed and remanded) [4]
 - **Related chapters:** 3, 5 · **Fault chart:** PM-1 onward
@@ -364,7 +364,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ### E1 Hit-and-run
 
-- **Code:** ⑬ hit-and-run · Act on the Aggravated Punishment of Specific Crimes Article 5-3; Road Traffic Act Article 148 and Article 156 subparagraph 10
+- **Code:** ⑬ hit-and-run · injury: Act on the Aggravated Punishment of Specific Crimes Article 5-3(1) (fleeing without the measures under Article 54(1)); property damage: Road Traffic Act Article 148; only a parked or stopped vehicle damaged and only identifying information not given: Article 156, subparagraph 10 (Chapter 1 disposition table)
 - **Secure first:** Parts, paint, and glass left at the scene (Crime Scene Examination Handbook, Chapter 19); surrounding video
 - **Separating fact → evidence:** Identifying the offending vehicle → comparison of items left at the scene and damage (Chapters 4 and 7) / Possibility of awareness of the crash → impact size, sound, and vehicle damage
 - **Case law:** Supreme Court Decision 99Do5023 (Mar. 28, 2000) — meaning of "flight"; dolus eventualis awareness (reversed and remanded) [4] · Supreme Court Decision 2010Do1330 (Oct. 14, 2010) — requirements for flight [4] · Supreme Court Decision 2000Do2563 (Jan. 5, 2001) — leaving the scene and flight [4] · Supreme Court Decision 2001Do5369 (Jan. 11, 2002) — leaving without rescue after becoming aware of death or injury [4] · Supreme Court Decision 2007Do828 (Apr. 12, 2007) — necessity of rescue measures [4]
@@ -372,7 +372,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ### E2 Alcohol and drugs
 
-- **Code:** blood alcohol measurement value code · proviso subparagraph 8; Act on the Aggravated Punishment of Specific Crimes Article 5-11
+- **Code:** blood alcohol measurement value code · proviso subparagraph 8; if unable to drive normally, Act on the Aggravated Punishment of Specific Crimes Article 5-11
 - **Secure first:** Measurement record; record at the scene the three items in Investigation Rules Article 20(6) (amount drunk, crash circumstances, location, and damage, and behavior before and after the crash)
 - **Case law:** Supreme Court Decision 2017Do15519 (Jan. 25, 2018) — elements of dangerous driving causing death or injury (reversed and remanded) [4] · Seoul High Court Decision 2023No1673 (Nov. 24, 2023) — see A8 [4] · Changwon District Court Decision 2009Gojeong2 (May 21, 2009) — a "state in which normal driving is difficult" is not recognized from blood alcohol concentration alone; dangerous driving causing injury denied (fine of 2.5 million won) [4]
 - **Related chapters:** 1, 5
@@ -397,7 +397,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ### E6 Falling cargo
 
-- **Code:** traffic obstruction, falling object 7 · proviso subparagraph 12 · boundary with Investigation Rules Article 21(1)3
+- **Code:** traffic obstruction, falling object 7 · proviso subparagraph 12 · boundary with Investigation Rules Article 21(1)3 (decided by whether the driver breached the duty to prevent cargo from falling and whether the crash could have been avoided, Article 21(2))
 - **Separating fact → evidence:** Load-securing state and the vehicle from which the falling object came → photographs of the load and securing devices, and video
 - **Case law:** Supreme Court Decision 2022Do14109 (Mar. 30, 2023) — maintained the lower court, which dismissed the prosecution on the ground that the injury part did not fall under proviso subparagraph 12 (driving without measures to prevent cargo from falling) (appeal dismissed) [5]
 - **Related chapters:** 3

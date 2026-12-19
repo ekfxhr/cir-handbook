@@ -16,7 +16,7 @@ Este apéndice reúne, para cada tipo de accidente y en una sola tarjeta, los «
 ## Cómo leer las tarjetas
 
 - **Criterios de clasificación.** Las tarjetas se dividen superponiendo dos criterios. Uno son los criterios de disposición policial (Reglamento de Investigación de Accidentes de Tránsito artículo 20, Ley de Casos Especiales Relativos a la Resolución de Accidentes de Tránsito artículo 3(2) salvedad, Ley sobre el Agravamiento de Penas de Delitos Específicos y Ley de Tráfico Vial (Corea)) [1] [2]. El otro son los códigos del Apéndice 3 de las Reglas de Investigación, la Ficha de Datos Estadísticos de Accidentes de Tránsito (⑪ tipo de accidente, ⑬ accidente especial, tipos de acción de la Parte 1 y Parte 2, tipo de vehículo y entorno vial) [1].
-- **Parte 1 y Parte 2.** En una colisión entre vehículos, la parte con mayor culpa o, si la culpa es igual, la parte con daños menores, es la Parte 1; en un accidente vehículo-persona, el conductor es la Parte 1 (Reglas de Investigación, artículo 20-4) [1]. Los «hechos diferenciadores» de las tarjetas son los hechos que determinan esta clasificación y los criterios de disposición.
+- **Parte 1 y Parte 2.** En una colisión entre vehículos, la parte con mayor culpa o, si la culpa es igual, la parte con daños menores, es la Parte 1; en un accidente vehículo-persona, el conductor es la Parte 1 (Reglas de Investigación, artículo 20-4, incisos 1–3). La clasificación de los acompañantes (inciso 4) y de las demás partes (inciso 5) se fija en el mismo artículo [1]. Los «hechos diferenciadores» de las tarjetas son los hechos que determinan esta clasificación y los criterios de disposición.
 - **Números de lámina de culpa.** Los números de lámina de los Estándares de Porcentaje de Culpa (seguros) de la Asociación General de Seguros de Corea para accidentes automovilísticos se adjuntan únicamente como índice para ubicar la configuración del accidente [3]. Los porcentajes de culpa de seguros son criterios para distribuir pérdidas y no constituyen fundamento para la conclusión de una investigación policial (Capítulo 1).
 - **Jurisprudencia.** Solo se incluyen decisiones cuyo número de caso, fecha y fallo fueron confirmados a partir del texto original en el Centro de Información Legal de Corea (Korean Law Information Center) o en un registro de sentencia completa. No se incluyen casos conocidos únicamente por informes de prensa. Las decisiones del período de una ley anterior se marcan «(ley anterior)». En los fallos de instancia inferior marcados [5], el número de caso, la fecha y el fallo se confirmaron del texto completo de la sentencia, y el resumen de una línea sigue la organización del registro de recopilación jurisprudencial (corregido conforme avanza el cotejo con el texto íntegro). Las disposiciones vigentes en su momento pueden diferir de las actuales, por lo que deben leerse en comparación con las disposiciones vigentes.
 - **Orden de aseguramiento.** El campo «Asegurar primero» enumera la evidencia que más fácilmente se pierde. La preservación de la escena, la medición y la fotografía (Capítulo 2) y el aseguramiento de video y datos del EDR (Capítulo 5), comunes a todas las tarjetas, no se repiten.
@@ -56,7 +56,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### A2 Peatón en cruce peatonal — sin semáforo
 
 - **Código:** ⑪ 01 · Parte 2 21 · sin semáforo
-- **Criterios de disposición:** salvedad inciso 6; Ley de Tráfico Vial (Corea), artículo 27
+- **Criterios de disposición:** salvedad inciso 6; Ley de Tráfico Vial (Corea), artículo 27(1)
 - **Asegurar primero:** Si el vehículo se detuvo temporalmente antes de la línea de detención y el cruce peatonal (video); posiciones de vehículos estacionados alrededor (líneas de visión)
 - **Hecho diferenciador → evidencia:** Si se detuvo temporalmente y su velocidad de aproximación → video y EDR / Distancia a la que podía verse al peatón → reconstrucción de línea de visión (Capítulo 13)
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2020Do8675 (24 dic. 2020) — deber de cuidado hacia un peatón en cruce peatonal sin semáforo [4] · Sentencia de la Corte Suprema 2020Do17724 (14 abr. 2022) — aunque el vehículo haya ingresado primero, debe detenerse temporalmente salvo que la situación sea tal que no obstruya el paso del peatón; aplica el inciso 6 de la salvedad (recurso desestimado) [4]
@@ -65,7 +65,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### A3 Cruce fuera del cruce peatonal
 
 - **Código:** ⑪ 01 · Parte 2 fuera de cruce peatonal 22
-- **Criterios de disposición:** Si no aplica ninguna salvedad, se tramita por deseo de la víctima de no sancionar y cobertura de seguro (Reglas de Investigación artículo 20(1))
+- **Criterios de disposición:** Si no aplica ninguna salvedad, se tramita por deseo de la víctima de no sancionar (Reglas de Investigación artículo 20(1)2) y cobertura de seguro (mismo párrafo, 4). Los casos de salvedad corresponden al 3; la lesión grave y la pérdida de efecto del seguro son excepciones del 4(b) y (c)
 - **Asegurar primero:** Punto en el que pudo percibirse al peatón (primer fotograma de aparición en video); iluminación y obstrucciones de línea de visión
 - **Hecho diferenciador → evidencia:** Evitabilidad (punto de percepción, tiempo de reacción, distancia de detención) → video, huellas y reconstrucción de línea de visión (Capítulo 13)
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2022Do1401 (16 jun. 2022) — en una zona comercial con muchos peatones, se excluye el principio de confianza; absolución inferior revocada y devuelta [4] · Sentencia del Tribunal de Distrito de Suwon 2018No7638 (10 oct. 2019) — tramo recto aprox. 16.93 m; absuelto por no poderse concluir evitabilidad (Corte Suprema 2019Do15602, recurso desestimado) [5] · Sentencia del Tribunal de Distrito de Changwon 2026Gohap69 (20 oct. 2026) — absuelto (primera instancia) [5]
@@ -110,7 +110,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### A8 Zona de protección infantil
 
 - **Código:** zona de protección, infantil · ⑪ 01–05 · código de accidente estudiantil
-- **Criterios de disposición:** salvedad inciso 11; Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-13
+- **Criterios de disposición:** lesiones: salvedad inciso 11 y Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-13 inciso 2; muerte: artículo 5-13 inciso 1 de la misma Ley
 - **Asegurar primero:** Documento oficial de designación de la zona de protección; hora en que la cámara a bordo pasó la señal de zona de protección; prueba de edad del menor lesionado; certificado médico
 - **Hecho diferenciador → evidencia:** Si fue dentro de la zona de protección y si era reconocible → señales y video / Si la velocidad superó los 30 km/h → análisis de velocidad (Capítulos 5 y 10) / Evitabilidad → Capítulo 13
 - **Jurisprudencia:** Sentencia del Tribunal de Distrito de Daejeon 2021Gohap75 (23 jun. 2021) — absuelto [5] · Sentencia de la Corte Suprema 2023Do18089 (29 feb. 2024) — todos los recursos desestimados [5] · Sentencia del Tribunal Superior de Seúl 2023No1673 (24 nov. 2023) — accidente fatal en zona de protección infantil en estado de ebriedad; la cuestión fue la relación entre homicidio por conducción peligrosa y homicidio en zona de protección infantil (concurso ideal); sentencia inferior revocada (recurso ante la Corte Suprema) [4]
@@ -119,7 +119,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### A9 Zona de protección para personas mayores y con discapacidad
 
 - **Código:** zona de protección, persona mayor y con discapacidad
-- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 12-2 (designación de zonas de protección); trámite ordinario
+- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 12-2 (designación y gestión de zonas de protección de personas mayores y con discapacidad); trámite ordinario (las zonas de protección infantil corresponden al artículo 12; véase A8)
 - **Asegurar primero:** Documento oficial de designación; señales y demarcación vial
 - **Jurisprudencia:** Sentencia del Tribunal de Distrito de Daejeon, Sucursal Seosan 2023Godan315 (8 ago. 2023) — colisión en un punto donde la demarcación de zona de protección para personas mayores estaba mal instalada; el conductor que invadió la línea central fue multado con 5 millones de wones, suspendida por 1 año, y el otro conductor absuelto [5] · Sentencia del Tribunal de Distrito de Daejeon 2023No2556 (7 nov. 2024) — apelación del mismo caso; recurso fiscal contra la absolución desestimado [5]
 - **Capítulos relacionados:** 3
@@ -136,7 +136,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### A11 Atropello de persona tendida en la vía
 
 - **Código:** ⑪ otro 05 · Parte 2 otro 31
-- **Criterios de disposición:** Ordinario / si hubo fuga, Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-3
+- **Criterios de disposición:** Ordinario / si el conductor huyó sin tomar las medidas del artículo 54(1) de la Ley de Tráfico Vial respecto de las víctimas, Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-3(1)
 - **Asegurar primero:** Marcas debajo del vehículo (Capítulo 4), huellas de aplastamiento, iluminación, si hubo vehículo precedente
 - **Hecho diferenciador → evidencia:** Si podía verse a la persona tendida → reconstrucción de línea de visión e iluminación (Capítulo 13) / Qué vehículo causó la muerte → marcas en los bajos y comparación de daños
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2010Do17506 (26 may. 2011) — callejón en pendiente a altas horas de la noche; deber de reducir más la velocidad y vigilar (revocada y devuelta) [4] · Sentencia de la Corte Suprema 2001Do5005 (11 dic. 2001) — atropello sucesivo tras un vehículo precedente; causalidad y deber de cuidado del vehículo siguiente [4] · Sentencia del Tribunal de Distrito de Daegu 2022No2074 (23 may. 2023) — atropello de víctima tendida entre carriles (recurso ante la Corte Suprema) [4] · Sentencia de la Corte Suprema 85Do833 (9 jul. 1985) — situación excepcional normalmente difícil de prever (ley anterior) [4] · Sentencia del Tribunal de Distrito de Busan 2025Godan3839 (11 mar. 2026) — atropello de víctima tendida en segundo carril oscuro bajo un puente de noche; prueba insuficiente de incumplimiento del deber de cuidado por baja velocidad y otros factores (absuelto) [6]
@@ -183,7 +183,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### B5 Glorieta / rotonda
 
 - **Código:** forma de intersección: glorieta
-- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 25-2; si infringe señal, salvedad inciso 1
+- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 25-2 (modo de circular en una glorieta). Infringir solo el modo de circular no es salvedad inciso 1; el inciso 1 aplica solo cuando se infringen las indicaciones de una señal de prohibición de paso o de detención obligatoria
 - **Asegurar primero:** Fotografías de señales y demarcación guía; video de ingreso
 - **Hecho diferenciador → evidencia:** Cesión de paso por el vehículo que ingresa y dirección de circulación → video y demarcación vial
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2017Do9392 (29 nov. 2017) — las señales y demarcaciones de guía de glorieta son señales de seguridad que prohíben circular en sentido contrario (revocada y devuelta) [4] · Sentencia del Tribunal de Distrito Oeste de Seúl 2022Godan2158 (9 feb. 2023) — accidente en glorieta; prisión suspendida [5]
@@ -218,7 +218,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### B9 Cambio de carril
 
 - **Código:** Parte 1 cambio de carril 03
-- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 14(5) y artículo 19. Cruzar una línea blanca continua no es salvedad inciso 1 (aplican las disposiciones especiales de sanción)
+- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 14(5) y artículo 19. El artículo 14(5) se aplica donde una señal de seguridad prohíbe expresamente el cambio de carril. Cruzar una línea blanca continua no es salvedad inciso 1 (aplican las disposiciones especiales de sanción)
 - **Asegurar primero:** Luz direccional y momento en que inició el cambio (video); demarcación vial
 - **Hecho diferenciador → evidencia:** Momento de inicio del cambio y distancia al otro vehículo → fotogramas de video
 - **Jurisprudencia:** Sentencia de Sala Plena de la Corte Suprema 2022Do12175 (20 jun. 2024) — una línea blanca continua no es señal de seguridad de «prohibido el paso» conforme a salvedad inciso 1 (cambio de precedente) [4] · Sentencia de la Corte Suprema 2015Do3107 (12 nov. 2015) — línea blanca continua justo antes de intersección y señal que prohíbe cambio de carril [4] · Sentencia del Tribunal de Distrito de Daegu, Sucursal Seobu 2021Godan2651 (19 ene. 2022) — cambio de carril sobre línea blanca continua no infringe salvedad inciso 1 (acusación desestimada) [4] · Sentencia del Tribunal de Distrito de Daegu 2022No434 (6 sep. 2022) — apelación del mismo caso; recurso fiscal desestimado [4]
@@ -255,7 +255,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### B14 Apertura de puerta de vehículo detenido
 
 - **Código:** Parte 2 estacionado o detenido 10 · ⑬ accidente especial, ítem «arranque con puerta abierta»
-- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 49(1); si hubo fuga
+- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 49(1) para el incumplimiento de las obligaciones del conductor; la fuga se evalúa por separado conforme a los artículos 54(1) y 148 de la misma Ley y al artículo 5-3 de la Ley sobre el Agravamiento de Penas de Delitos Específicos
 - **Asegurar primero:** Ángulo y altura del daño de la puerta; altura del daño del vehículo o bicicleta que sigue; video
 - **Hecho diferenciador → evidencia:** Momento en que se abrió la puerta y distancia al vehículo siguiente → video y comparación de daños (Capítulo 4)
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2010Do1920 (29 abr. 2010) — abrir la puerta del conductor tras estacionar y golpear una bicicleta; vehículo en fuga [4] · Sentencia del Tribunal de Distrito Norte de Seúl 2018Godan574 (19 abr. 2018) — apertura de puerta de pasajero de taxi y motocicleta [5]
@@ -319,14 +319,14 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 ### C3 Bicicleta — cruce peatonal y ciclovía
 
 - **Código:** tipo de vehículo bicicleta 08 · vía específica: bicicleta
-- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 13-2; si iba montada o empujándola (si la empuja, es peatón)
+- **Criterios de disposición:** Ley de Tráfico Vial (Corea), artículo 13-2(6) (bajarse y empujarla o cargarla en el cruce peatonal); si iba montada o empujándola (si la empuja, es peatón conforme al artículo 27(1))
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2009Do8222 (28 jul. 2011) — véase A7 [4] · Sentencia del Tribunal de Distrito de Cheongju 2023Godan2790 (24 may. 2024) — prisión sin trabajos forzados, suspendida [5]
 - **Capítulos relacionados:** 3 · **Lámina de culpa:** Bic. 42, Bic. 43
 
 ### C4 Dispositivo de movilidad personal (PM)
 
 - **Código:** tipo de vehículo PM 09
-- **Criterios de disposición:** Sin licencia (salvedad inciso 7); embriaguez (Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-11)
+- **Criterios de disposición:** Sin licencia (salvedad inciso 7); embriaguez (salvedad inciso 8; si el conductor no podía conducir con normalidad por alcohol o drogas, Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-11)
 - **Asegurar primero:** Número de ocupantes, registro de recorrido del dispositivo, casco
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2022Do13430 (29 jun. 2023) — «bicicleta motorizada» para conducción peligrosa con lesión incluye el monopatín eléctrico [4] · Sentencia de Sala Plena de la Corte Suprema 2020Do16420 (22 dic. 2022) — sanción por conducir monopatín eléctrico en estado de ebriedad bajo la ley reformada (revocada y devuelta) [4]
 - **Capítulos relacionados:** 3, 5 · **Lámina de culpa:** PM-1 en adelante
@@ -364,7 +364,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 
 ### E1 Fuga tras accidente
 
-- **Código:** ⑬ fuga tras accidente · Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-3; Ley de Tráfico Vial (Corea), artículo 148 y artículo 156 inciso 10
+- **Código:** ⑬ fuga tras accidente · lesiones: Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-3(1) (huir sin las medidas del artículo 54(1)); daños materiales: Ley de Tráfico Vial (Corea), artículo 148; solo vehículo estacionado o detenido dañado y solo sin datos personales: artículo 156 inciso 10 (tabla de criterios del capítulo 1)
 - **Asegurar primero:** Piezas, pintura y vidrio dejados en la escena (Manual de inspección en la escena del crimen, Capítulo 19); video de alrededores
 - **Hecho diferenciador → evidencia:** Identificación del vehículo causante → comparación de objetos hallados en la escena y daños (Capítulos 4 y 7) / Posibilidad de conciencia del accidente → magnitud del impacto, sonido y daños del vehículo
 - **Jurisprudencia:** Sentencia de la Corte Suprema 99Do5023 (28 mar. 2000) — significado de «fuga»; conciencia por dolo eventual (revocada y devuelta) [4] · Sentencia de la Corte Suprema 2010Do1330 (14 oct. 2010) — requisitos para fuga [4] · Sentencia de la Corte Suprema 2000Do2563 (5 ene. 2001) — abandono de la escena y fuga [4] · Sentencia de la Corte Suprema 2001Do5369 (11 ene. 2002) — marcharse sin auxiliar tras advertir muerte o lesión [4] · Sentencia de la Corte Suprema 2007Do828 (12 abr. 2007) — necesidad de medidas de auxilio [4]
@@ -372,7 +372,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 
 ### E2 Alcohol y drogas
 
-- **Código:** código de valor de medición de alcohol en sangre · salvedad inciso 8; Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-11
+- **Código:** código de valor de medición de alcohol en sangre · salvedad inciso 8; si no podía conducir con normalidad, Ley sobre el Agravamiento de Penas de Delitos Específicos artículo 5-11
 - **Asegurar primero:** Registro de medición; consigne en la escena los tres elementos del artículo 20(6) de las Reglas de Investigación (cantidad ingerida, circunstancias, ubicación y daños del accidente, y conducta antes y después del accidente)
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2017Do15519 (25 ene. 2018) — elementos de conducción peligrosa causando muerte o lesión (revocada y devuelta) [4] · Sentencia del Tribunal Superior de Seúl 2023No1673 (24 nov. 2023) — véase A8 [4] · Sentencia del Tribunal de Distrito de Changwon 2009Gojeong2 (21 may. 2009) — el «estado en que la conducción normal es difícil» no se reconoce únicamente por la concentración de alcohol en sangre; conducción peligrosa con lesión negada (multa de 2.5 millones de wones) [4]
 - **Capítulos relacionados:** 1, 5
@@ -397,7 +397,7 @@ Sirve para encontrar tarjetas relacionadas desde los capítulos del texto princi
 
 ### E6 Caída de carga
 
-- **Código:** obstrucción del tránsito, objeto caído 7 · salvedad inciso 12 · límite con artículo 21(1)3 de las Reglas de Investigación
+- **Código:** obstrucción del tránsito, objeto caído 7 · salvedad inciso 12 · límite con artículo 21(1)3 de las Reglas de Investigación (se decide por si el conductor incumplió el deber de evitar la caída de la carga y si el accidente pudo evitarse, artículo 21(2))
 - **Hecho diferenciador → evidencia:** Estado de sujeción de la carga y vehículo del que cayó el objeto → fotografías de la carga y dispositivos de sujeción, y video
 - **Jurisprudencia:** Sentencia de la Corte Suprema 2022Do14109 (30 mar. 2023) — confirmó la decisión inferior que desestimó la acusación por estimar que la parte de lesiones no encuadraba en salvedad inciso 12 (conducir sin medidas para evitar caída de carga) (recurso desestimado) [5]
 - **Capítulos relacionados:** 3
