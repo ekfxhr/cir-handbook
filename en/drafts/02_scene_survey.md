@@ -3,7 +3,7 @@ title: "Traffic Crash Scene Investigation and Measurement"
 lang: en
 status: 검토 중
 source_file: source/drafts/02_scene_survey.md
-source_commit: c88d20a
+source_commit: a2d08d5
 draft: 외부 초안 1차(2026-12-19)
 ---
 

@@ -3,7 +3,7 @@ title: "Investigación y medición del lugar de los hechos de accidentes de trá
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/02_scene_survey.md
-source_commit: c88d20a
+source_commit: a2d08d5
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
