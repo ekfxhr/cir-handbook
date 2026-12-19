@@ -144,6 +144,14 @@ Si existe controversia sobre quién iba en el asiento del conductor, recolecte l
 3. En cada punto, mida la profundidad desde la línea de referencia hasta la superficie deformada. Mida a la misma altura (por ejemplo, altura del parachoques).
 4. Haga que dos personas midan por separado y registre la diferencia.
 
+**Cuadro de registro del aplastamiento (modelo)** — en cm, medido a la misma altura.
+
+| Registro | Altura de medición | Field-L | C1 | C2 | C3 | C4 | C5 | C6 |
+|---|---|---|---|---|---|---|---|---|
+| 1.ª (medidor ○○○) |  |  |  |  |  |  |  |  |
+| 2.ª (medidor ○○○) |  |  |  |  |  |  |  |  |
+| Diferencia |  |  |  |  |  |  |  |  |
+
 ## En accidentes con solo daños materiales
 
 - La controversia en un accidente con solo daños materiales suele ser «dónde se tocaron primero y en qué dirección». Comparar la altura y forma del daño directo en ambos vehículos y la dirección de las rayaduras permite explicar sus trayectorias y el ángulo de colisión.

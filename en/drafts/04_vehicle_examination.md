@@ -144,6 +144,14 @@ If there is a dispute over who was in the driver's seat, collect the following e
 3. At each point, measure the depth from the reference line to the deformed surface. Measure at the same height (such as bumper height).
 4. Have two people measure separately and record the difference.
 
+**Crush record grid (sample)** — in cm, measured at the same height.
+
+| Entry | Measurement height | Field-L | C1 | C2 | C3 | C4 | C5 | C6 |
+|---|---|---|---|---|---|---|---|---|
+| 1st (measurer ○○○) |  |  |  |  |  |  |  |  |
+| 2nd (measurer ○○○) |  |  |  |  |  |  |  |  |
+| Difference |  |  |  |  |  |  |  |  |
+
 ## In property-damage-only crashes
 
 - The dispute in a property-damage-only crash is usually "where touched first, and in what direction." Comparing the height and shape of direct damage on the two vehicles and the direction of scratching can explain their paths and the collision angle.
