@@ -78,6 +78,10 @@ Let the distance to the stop line at the moment the yellow begins be x, the spee
 
 If the vehicle was farther than 46.1 m from the stop line when the yellow began, it could have stopped even at a comfortable deceleration (3.0 m/s²); if it was closer than 35.4 m, stopping before the stop line would have been difficult even at a strong deceleration (4.5 m/s²). At distances in between, the judgment depends on the deceleration assumed.
 
+![Whether the vehicle could stop, by distance to the stop line when the yellow began (calculation example)](../../fig47_yellow_zone.svg)
+
+- Between 41.7 and 46.1 m, the vehicle cannot stop with comfortable deceleration and also cannot pass the stop line within the 3-second yellow. Because whether the vehicle was in this range is often the center of the dispute, establish the vehicle position at the start of the yellow as a range from video and marks.
+
 - The deceleration of 3.0–4.5 m/s² is an assumed value for the worked example. In a case, set the range by reference to road-surface friction (Chapter 10), vehicle type, and the actual deceleration measured from video.
 - For the range of perception-reaction time, see Chapter 13.
 - Report the result not as a single phrase, "could/could not stop before the stop line," but as a distance range together with the range of assumed values (Chapter 15).

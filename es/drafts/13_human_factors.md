@@ -62,6 +62,8 @@ La reconstrucción de accidentes establece físicamente cómo se desplazó un ve
 5. **Recalcule al límite de velocidad.** Si hubo exceso de velocidad, repita el mismo cálculo al límite. Si tampoco podía evitarse al límite, se discute la causalidad entre el exceso de velocidad y el accidente [7].
 6. **Redacte como rango.** Muestre el límite donde cambia la conclusión a través de los rangos de tiempo de reacción, velocidad y coeficiente de fricción.
 
+![Evitabilidad: comparación de la distancia desde el punto de percepción posible hasta el punto de impacto con la distancia de detención](../../fig49_avoidability.svg)
+
 ### Cálculo del autor (valores supuestos) — tabla de distancia de detención (coeficiente de fricción 0.70)
 
 | Velocidad | Reacción 0.7 s | Reacción 1.0 s | Reacción 1.5 s | Reacción 2.5 s |

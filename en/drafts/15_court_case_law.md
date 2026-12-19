@@ -43,6 +43,8 @@ An investigation (of the crash) ends when its results are used as evidence in co
 
 - The Criminal Procedure Act provisions are based on the Act in force as of Oct. 2, 2026 [1]. Article 312, concerning protocols prepared by judicial police officers, had its title and some paragraphs changed by the Aug. 4, 2026 amendment. When reading the cited provisions in older decisions, match them against the current provisions (Case law and cases table).
 
+![Two gates that investigation outputs pass in court — admissibility and probative value](../../fig52_two_gates.svg)
+
 ### The on-site investigation report and the post hoc warrant
 
 The Supreme Court regarded an on-site investigation conducted without a warrant at the scene immediately after a crash as an emergency inspection of the crime scene immediately after the offense (Article 216(3)), and held that if no post hoc warrant was obtained, that protocol cannot be used as evidence of guilt [4]. In that case, the on-site investigation took place on the morning of the day after the crash. Record whether the crash-scene investigation was carried out as a compulsory disposition and, if so, whether a post hoc warrant was obtained.

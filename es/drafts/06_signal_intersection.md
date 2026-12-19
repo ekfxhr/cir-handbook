@@ -78,6 +78,10 @@ Sea x la distancia a la línea de detención al momento de iniciarse el amarillo
 
 Si el vehículo estaba a más de 46.1 m de la línea de detención al iniciarse el amarillo, pudo detenerse incluso con una desaceleración cómoda (3.0 m/s²); si estaba a menos de 35.4 m, detenerse antes de la línea de detención habría sido difícil incluso con una desaceleración fuerte (4.5 m/s²). A distancias intermedias, el juicio depende de la desaceleración supuesta.
 
+![Posibilidad de detenerse según la distancia a la línea de detención al iniciarse el amarillo (ejemplo de cálculo)](../../fig47_yellow_zone.svg)
+
+- Entre 41.7 y 46.1 m, el vehículo no puede detenerse con una desaceleración cómoda y tampoco puede rebasar la línea de detención dentro de los 3 segundos de amarillo. Como suele ser el centro de la controversia si el vehículo estaba en este tramo, establezca como rango, a partir del video y de las huellas, la posición del vehículo al iniciarse el amarillo.
+
 - La desaceleración de 3.0–4.5 m/s² es un valor supuesto para el ejemplo resuelto. En un caso real, fije el rango según la fricción de la superficie vial (Capítulo 10), tipo de vehículo y desaceleración real medida en video.
 - Para el rango del tiempo de percepción-reacción, véase el Capítulo 13.
 - Informe el resultado no con una frase única «pudo/no pudo detenerse antes de la línea de detención», sino como rango de distancia junto con el rango de valores supuestos (Capítulo 15).

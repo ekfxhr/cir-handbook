@@ -43,6 +43,8 @@ Una investigación (del accidente) concluye cuando sus resultados se utilizan co
 
 - Las disposiciones de la Ley de Procedimiento Penal se basan en la ley vigente al 2 de octubre de 2026 [1]. El artículo 312, relativo a las actas redactadas por funcionarios de policía judicial, cambió su título y algunos párrafos mediante la reforma del 4 de agosto de 2026. Al leer las disposiciones citadas en fallos anteriores, contrástelas con las disposiciones vigentes (tabla de jurisprudencia y casos).
 
+![Dos filtros que los productos de la investigación atraviesan en el tribunal: admisibilidad y valor probatorio](../../fig52_two_gates.svg)
+
 ### El acta de inspección en el lugar y la orden judicial posterior
 
 La Corte Suprema consideró que una inspección en el lugar realizada sin orden judicial en la escena inmediatamente después de un accidente constituye una inspección de urgencia del lugar del delito inmediatamente posterior al hecho (artículo 216(3)), y sostuvo que, si no se obtuvo una orden posterior, dicha acta no puede utilizarse como prueba de culpabilidad [4]. En ese caso, la inspección en el lugar se realizó la mañana siguiente al accidente. Registre si la inspección de la escena del accidente se llevó a cabo como medida coercitiva y, de ser así, si se obtuvo una orden judicial posterior.

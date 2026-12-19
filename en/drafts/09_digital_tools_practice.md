@@ -74,6 +74,8 @@ The tools of traffic crash investigation have widened from tape measures and cha
 4. **When using a drone or scanner.** Place check points separately from reference points. Do not put check points into processing; measure them separately with a tape measure or total station [2].
 5. **Measure the same distance by two methods.** For a value that changes the conclusion, such as mark length, measure it with both a tape measure and coordinate surveying and compare.
 
+![Layout of ground control points and check points for drone photogrammetry (concept diagram)](../../fig51_gcp_checkpoints.svg)
+
 ### Author's calculation (assumed values) — obtaining RMSE from check-point residuals
 
 - In drone surveying, the plan residuals of five check points were 2.1, 3.4, 1.8, 4.6, and 2.9 cm.

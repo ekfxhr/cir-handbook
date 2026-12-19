@@ -50,6 +50,8 @@ In a deliberate collision, movement in which the driver does not avoid the dange
 5. **Avoidability.** From the speed and distance at the point of formation of the danger, the investigator calculates whether the driver could have stopped or avoided it (below).
 6. **Comparison.** If movement of other vehicles at the same place and in the same situation is in the video, the investigator compares it.
 
+![Speed change after the hazard arises — avoidance versus no braking and acceleration (concept diagram)](../../fig50_staged_speed.svg)
+
 ### Avoidability calculation
 
 When, at the moment the other vehicle changed course, the distance between the two vehicles is d, the speed of the following vehicle is v (m/s), perception-reaction time is t, and deceleration is a, the distance needed to stop is s = v·t + v² ÷ (2a) (Chapters 10 and 13). Because the other vehicle keeps moving, in practice the relative motion of the two vehicles is calculated at each time, but the first judgment is made with this equation.

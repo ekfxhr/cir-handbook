@@ -40,6 +40,8 @@ The impact speed in a pedestrian crash is harder to determine than in a vehicle-
 - The head can contact the vehicle even at low speed. The United Kingdom primer states that head contact can occur at about 15 mph (about 24 km/h) [1].
 - A table for guessing speed from vehicle damage alone is only an approximate relationship based on older body shapes [1]. Damage is used as data to check against results from other methods.
 
+![Phases of a pedestrian collision and the throw distance](../../fig48_ped_phases.svg)
+
 ## 2. Derivation of the throw-and-slide model
 
 Suppose the pedestrian is launched at speed v and angle θ, lands at the same height, and then slides to a stop with friction coefficient μ.

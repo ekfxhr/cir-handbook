@@ -50,6 +50,8 @@ En una colisión deliberada, queda en video un movimiento en el que el conductor
 5. **Evitabilidad.** A partir de la velocidad y distancia en el punto de formación del peligro, el investigador calcula si el conductor pudo haberse detenido o haberlo evitado (más abajo).
 6. **Comparación.** Si en el video aparece el movimiento de otros vehículos en el mismo lugar y situación, el investigador lo compara.
 
+![Cambio de velocidad tras surgir el peligro: maniobra de evitación frente a ausencia de frenado y aceleración (diagrama conceptual)](../../fig50_staged_speed.svg)
+
 ### Cálculo de evitabilidad
 
 Cuando, al momento en que el otro vehículo cambió de trayectoria, la distancia entre ambos vehículos es d, la velocidad del vehículo que sigue es v (m/s), el tiempo de percepción-reacción es t y la desaceleración es a, la distancia necesaria para detenerse es s = v·t + v² ÷ (2a) (Capítulos 10 y 13). Como el otro vehículo continúa moviéndose, en la práctica se calcula el movimiento relativo de ambos en cada instante, pero el primer juicio se realiza con esta ecuación.

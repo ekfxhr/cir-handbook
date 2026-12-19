@@ -40,6 +40,8 @@ La velocidad de impacto en un accidente con peatón es más difícil de determin
 - La cabeza puede contactar el vehículo incluso a baja velocidad. La guía británica indica que el contacto craneal puede producirse cerca de 15 mph (unos 24 km/h) [1].
 - Una tabla para estimar la velocidad solo a partir de daños del vehículo es únicamente una relación aproximada basada en formas de carrocería antiguas [1]. Los daños se utilizan como dato de contraste frente a otros métodos.
 
+![Fases del atropello y distancia de proyección](../../fig48_ped_phases.svg)
+
 ## 2. Derivación del modelo de proyección y deslizamiento
 
 Supóngase que el peatón es lanzado a velocidad v y ángulo θ, aterriza a la misma altura y luego se desliza hasta detenerse con coeficiente de fricción μ.

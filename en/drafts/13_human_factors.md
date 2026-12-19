@@ -62,6 +62,8 @@ Crash reconstruction establishes physically how a vehicle moved (Chapter 10). Bu
 5. **Recalculate at the speed limit.** If there was speeding, repeat the same calculation at the speed limit. If it could not have been avoided even at the speed limit, causation between speeding and the crash is disputed [7].
 6. **Write as a range.** Show the boundary at which the conclusion changes across ranges of reaction time, speed, and friction coefficient.
 
+![Avoidability — comparing the distance from the point of possible perception to the point of impact with the stopping distance](../../fig49_avoidability.svg)
+
 ### Author's calculation (assumed values) — stopping distance table (friction coefficient 0.70)
 
 | Speed | Reaction 0.7 seconds | Reaction 1.0 second | Reaction 1.5 seconds | Reaction 2.5 seconds |

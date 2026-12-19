@@ -74,6 +74,8 @@ Las herramientas de investigación de accidentes de tránsito se han ampliado de
 4. **Cuando use dron o escáner.** Ubique puntos de control por separado de los puntos de referencia. No introduzca los puntos de control en el procesamiento; mídalos aparte con cinta métrica o estación total [2].
 5. **Mida la misma distancia por dos métodos.** Para un valor que altere la conclusión, como la longitud de una huella, mídalo con cinta métrica y con topografía por coordenadas y compare.
 
+![Disposición de puntos de referencia y puntos de control en fotogrametría con dron (diagrama conceptual)](../../fig51_gcp_checkpoints.svg)
+
 ### Cálculo del autor (valores supuestos) — obtención de RMSE a partir de residuos de puntos de control
 
 - En un levantamiento con dron, los residuos en planta de cinco puntos de control fueron 2.1, 3.4, 1.8, 4.6 y 2.9 cm.
