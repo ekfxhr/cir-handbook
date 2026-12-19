@@ -3,7 +3,7 @@ title: "Crash-Type Investigation Cards"
 lang: en
 status: 검토 중
 source_file: source/drafts/91_crash_type_cards.md
-source_commit: c165feb
+source_commit: e6fc68d
 draft: 외부 초안 1차(2026-12-19)
 ---
 

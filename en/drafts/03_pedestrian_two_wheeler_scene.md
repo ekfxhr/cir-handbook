@@ -3,7 +3,7 @@ title: "Crash scenes by type — pedestrians, motorcycles, bicycles, personal mo
 lang: en
 status: 검토 중
 source_file: source/drafts/03_pedestrian_two_wheeler_scene.md
-source_commit: a2d08d5
+source_commit: e6fc68d
 draft: 외부 초안 1차(2026-12-19)
 ---
 

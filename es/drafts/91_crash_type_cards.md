@@ -3,7 +3,7 @@ title: "Tarjetas de investigación por tipo de accidente"
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/91_crash_type_cards.md
-source_commit: c165feb
+source_commit: e6fc68d
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
