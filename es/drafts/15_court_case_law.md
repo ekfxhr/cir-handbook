@@ -3,7 +3,7 @@ title: "Presentación judicial y jurisprudencia"
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/15_court_case_law.md
-source_commit: a2d08d5
+source_commit: 33f2533
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 
