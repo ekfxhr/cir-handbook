@@ -33,6 +33,9 @@
 | staging | 현장 위장 | 「현장 조작」은 쓰지 않음(증거물 조작과 섞임) | 12-14 |
 | posing | 사체 자세 연출(posing) | 이후 「자세 연출」 | 12-14 |
 | modus operandi | 범행수법(MO) | | 12-14 |
+| marauder (Canter, 4장 지리적 프로파일링) | 거점형 | 이 책의 제안 명칭. 첫 등장 「거점형(marauder)」 + 국내 문헌은 흔히 '약탈자(marauder)'로 옮긴다는 병기. 국내 문헌 인용은 원문 「약탈자」 그대로. 색인 「약탈자」 → 거점형 상호참조 | 12-19 |
+| commuter (Canter) | 통근형 | 국내 용례대로 | 12-19 |
+| predatory (stalker) (Mullen, 12장 스토킹) | 약탈형 | 국내 논문의 Mullen 다섯 유형 표기 그대로 | 12-19 |
 | (직책) | 범죄분석요원 또는 범죄분석관 | 「분석관」만 단독으로 쓰지 않음 | 12-19 |
 
 ## 3. 현장감식 (csr)
@@ -72,6 +75,8 @@
 | 현장 위장 | staging | 원어 | escenificación | 후보 대기 |
 | 사체 자세 연출 | posing | 원어 | | 후보 대기 |
 | 범행수법(MO) | modus operandi (MO) | 원어 | modus operandi (MO) | 원어 |
+| 거점형 · 통근형 | marauder · commuter | 원어 | | 후보 대기 |
+| 약탈형 | predatory (stalker) | 원어 | | 후보 대기 |
 | 범죄분석요원 · 범죄분석관 | crime analyst (profiler) | 영문판 현행 | analista criminal (perfilador) | 선택됨(시리즈_용어집 12-19) |
 
 - 「원어」: 영어가 원어인 개념이라 영어는 그대로다.
@@ -96,4 +101,4 @@
 | dfi 03·20장 임의제출 철회 | 이미 만든 복제본·탐색 결과는 즉시 삭제·반환한다(실무 권고). 근거(판례·규칙·논문)는 찾는 대로 붙인다 | 뜻 고정 | 12-19 |
 
 ## 4. 아직 정하지 않은 것
-- 약탈형(marauder / predatory): 외부작업 T 회신 뒤 저자에게 묻는다.
+- (없음)
