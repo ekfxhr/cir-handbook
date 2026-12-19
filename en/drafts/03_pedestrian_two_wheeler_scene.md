@@ -20,7 +20,7 @@ Measurement methods themselves are covered in Chapter 2, vehicle examination in 
 ## Learning objectives
 
 - Distinguish the legal status of pedestrians, bicycles, personal mobility devices, and motorcycles under the definitional provisions of the Road Traffic Act.
-- Know which provisions of the Act on Special Cases Concerning the Settlement of Traffic Accidents and the Act on the Aggravated Punishment, etc. of Specific Crimes are at issue by crash type, and select the scene evidence that will decide those issues.
+- Know which provisions of the Act on Special Cases Concerning the Settlement of Traffic Accidents and the Act on the Aggravated Punishment of Specific Crimes are at issue by crash type, and select the scene evidence that will decide those issues.
 - Find the point of impact in a pedestrian crash from multiple items of evidence, and measure throw distance from the correct reference point.
 - Distinguish and record the marks left when a motorcycle or bicycle falls and slides (scuff marks and gouge marks).
 - Check, in a personal mobility device crash, the type of device, rental records, and protective gear.
@@ -48,7 +48,7 @@ Measurement methods themselves are covered in Chapter 2, vehicle examination in 
 | Motorized bicycle | A motorcycle with displacement of 125 cc or less (for electric, maximum rated output of 11 kW or less), and the like | Article 2, subparagraph 19 [1] | Displacement and rated output (registration certificate, specification plate) |
 | Motorcycle | Automobile (over 125 cc, etc.) | Article 2, subparagraph 18(a)5) [1] | Registration number, displacement |
 
-- **Even for the same "two-wheeler," the law differs.** "Automobiles, etc." in Article 5-3 (hit-and-run vehicles) and Article 5-13 (child protection zones) of the Act on the Aggravated Punishment, etc. of Specific Crimes means automobiles, motorized bicycles, and some construction machinery [3]. A personal mobility device is defined as one kind of motorized bicycle (Road Traffic Act, Article 2, subparagraph 19-2), so it is included; a bicycle is not. If the type of device is not established at the scene, the applicable provisions waver later.
+- **Even for the same "two-wheeler," the law differs.** "Automobiles, etc." in Article 5-3 (hit-and-run vehicles) and Article 5-13 (child protection zones) of the Act on the Aggravated Punishment of Specific Crimes means automobiles, motorized bicycles, and some construction machinery [3]. A personal mobility device is defined as one kind of motorized bicycle (Road Traffic Act, Article 2, subparagraph 19-2), so it is included; a bicycle is not. If the type of device is not established at the scene, the applicable provisions waver later.
 - **Electric bicycles and personal mobility devices are different.** The Road Traffic Act includes electric bicycles in "bicycle" (Article 2, subparagraph 20) and excludes electric bicycles from motorized bicycles (Article 2, subparagraph 19(b)) [1]. Photograph whether it is pedal-assisted or throttle-only, and the product markings and specifications.
 
 ### Manner of travel and protective gear — standards for judging negligence
@@ -76,7 +76,7 @@ Measurement methods themselves are covered in Chapter 2, vehicle examination in 
 | Act on Special Cases Concerning the Settlement of Traffic Accidents, Article 3(2), proviso subparagraph 6 [2] | If a person is injured by violating Article 27(1) (duty to protect pedestrians on a crosswalk), prosecution is brought regardless of the victim's wishes | Whether the point of impact was inside the crosswalk, the pedestrian's state |
 | Proviso subparagraph 9 of the same Article [2] | Intrusion onto a sidewalk or violation of the manner of crossing a sidewalk | Whether the point of impact was on the sidewalk, marks of the vehicle mounting the sidewalk |
 | Proviso subparagraph 11 of the same Article [2] | Where, in a child protection zone, a child is injured by violating the duty of safe driving | Whether it was inside the protection zone, victim's age |
-| Act on the Aggravated Punishment, etc. of Specific Crimes, Article 5-13 [3] | Where a driver of an automobile, etc., in a child protection zone kills or injures a child (under 13): for death, life imprisonment or imprisonment for not less than 3 years; for injury, imprisonment for not less than 1 year and not more than 15 years or a fine of 5 million to 30 million won | Same as above; whether the vehicle is an "automobile, etc." |
+| Act on the Aggravated Punishment of Specific Crimes, Article 5-13 [3] | Where a driver of an automobile, etc., in a child protection zone kills or injures a child (under 13): for death, life imprisonment or imprisonment for not less than 3 years; for injury, imprisonment for not less than 1 year and not more than 15 years or a fine of 5 million to 30 million won | Same as above; whether the vehicle is an "automobile, etc." |
 | Pedestrian duties (Road Traffic Act, Article 10) [1] | If there is a crossing facility, cross there (paragraph (2)); if not, by the shortest distance (paragraph (3)); must not cross immediately in front of or behind a vehicle (paragraph (4)); must not cross in a no-crossing zone (paragraph (5)) | Pedestrian's crossing path and angle (judgment of negligence) |
 
 - "About to cross" (Article 27(1)) includes a state in which the pedestrian has not yet entered the crosswalk [1]. Which way the pedestrian was looking while standing near the curb, and whether the pedestrian had taken a first step, become issues, so record the video time and witness positions together.
@@ -106,7 +106,7 @@ Han Sang-yeon et al. (2021) analyzed 1,603 personal mobility device crashes in p
 | Time of day | 12 of 20 deaths (60%) at night. 7 of 10 single-vehicle deaths between 19:00 and 01:00 |
 | Fatal crashes with a clear cause | All 3 were falls caused by road potholes or speed bumps |
 
-- Scene implication: in a single-vehicle personal mobility device crash, a "road-surface defect" may be the cause. The road surface for tens of meters before the crash point (depressions, steps, manholes, speed bumps) must be preserved in photographs and dimensions to distinguish rider negligence from defective road management.
+- Scene implication: in a single-vehicle personal mobility device crash, a "road-surface defect" may be the cause. The road surface for tens of meters before the point of impact (depressions, steps, manholes, speed bumps) must be preserved in photographs and dimensions to distinguish rider negligence from defective road management.
 - In 2024, personal mobility device crashes numbered 2,232, down 6.6% from the previous year; motorcycle crashes numbered 15,290 and bicycle crashes 5,571 [10].
 
 ## 3. Scene procedure — pedestrian crashes
@@ -278,7 +278,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 | Jo Jeong-il, Oh Cheol, Kim Nam-il, and Jang Myeong-sun (2007) [6] | Comparison of existing models (Barzeley, Appel, Lee Su-beom, Hayashi) using 49 Korean pedestrian crashes | Mean percentage error 28.1–30.2%, with almost no difference among models. Throw distance about 1.4–37.2 m, estimated speed 10–82 km/h. Bumper height a significant variable for throw distance | Measure bumper height (mm above the ground) |
 | Jo Yong-jik and Lee Sang-su (2010) [7] | Bicycle throw distance–collision speed regression equation from 23 Korean vehicle-to-bicycle crashes | Y = 1.2642X + 23.919, R² 0.92, X 5–47 m. About 3% error in 2 validation cases | Bicycle final position and damaged part |
 | Kim Min-tae, Lee Sang-su, and Lee Cheol-gi (2010) [9] | Human-body–road-surface friction coefficient using a human model | Dry asphalt 0.59–0.62, dry concrete 0.59–0.61 | Road-surface type and dry/wet |
-| Han Sang-yeon et al. (2021) [8] | 1,603 personal mobility device crashes, 2017–2019 | 20 deaths, 60% at night, all 3 with a clear cause were falls due to road-surface defects | Record road-surface defects before the crash point |
+| Han Sang-yeon et al. (2021) [8] | 1,603 personal mobility device crashes, 2017–2019 | 20 deaths, 60% at night, all 3 with a clear cause were falls due to road-surface defects | Record road-surface defects before the point of impact |
 | Royal Society and RSE (2022) [4] | UK primer for courts on collision investigation | Throw-distance definition, motorcycle mark interpretation, ±5 mph range, underestimation in side and corner collisions | Measurement reference points |
 
 - In Jo Jeong-il et al. (2007), the new model equation is printed with different constant terms in the body equation and the regression-coefficient table (body -12.036, table 11.454), so this book does not reproduce the equation [6].
@@ -328,7 +328,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 | Helmet | Worn / not worn, chin strap, damage position |
 | Lighting | Headlight and taillight switches, examination requested |
 | Rental record (personal mobility device, shared bicycle) | Company, device number, time preservation was requested |
-| Road-surface defects | Positions and dimensions of depressions, steps, and manholes before the crash point |
+| Road-surface defects | Positions and dimensions of depressions, steps, and manholes before the point of impact |
 
 ## Using the practice lab
 
@@ -355,7 +355,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 | Item | Korea | United Kingdom | United States |
 |---|---|---|---|
 | Pedestrian protection duty | Stop temporarily when a pedestrian is crossing or about to cross a crosswalk (Road Traffic Act, Article 27(1)); on violation, proviso subparagraph 6 of the Act on Special Cases Concerning the Settlement of Traffic Accidents [1] [2] | — | State laws |
-| Child protection zone | Stop temporarily before a crosswalk without a signal device; aggravated punishment under Article 5-13 of the Act on the Aggravated Punishment, etc. of Specific Crimes [1] [3] | — | By state |
+| Child protection zone | Stop temporarily before a crosswalk without a signal device; aggravated punishment under Article 5-13 of the Act on the Aggravated Punishment of Specific Crimes [1] [3] | — | By state |
 | Personal mobility device | Defined as one kind of motorized bicycle; 25 km/h and 30 kg standards [1] | — | By state |
 | Throw-distance standard | No published Korean standard; "throw distance" (jeondogeori) in journal articles | Point of impact → final center-of-mass position [4] | Training by institution (Chapter 1) |
 | Motorcycle sliding deceleration | No published Korean standard | On-site drag test recommended [4] | Many SAE test papers [11] |
@@ -378,7 +378,7 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 | Calculating even broken marks (tumbling) as sliding | Mark the tumbling section separately and write the result as a minimum speed |
 | Writing a personal mobility device as a "bicycle" | Check the product, weight, and speed limit and determine its legal type |
 | Requesting rental-device driving records late | Check the company and device number at the scene and request preservation right away |
-| Not looking at the road surface in a single-vehicle personal mobility device crash | Preserve road-surface defects before the crash point in photographs and dimensions |
+| Not looking at the road surface in a single-vehicle personal mobility device crash | Preserve road-surface defects before the point of impact in photographs and dimensions |
 | Looking only at front-wheel paths in a large-vehicle right-turn crash | The rear wheels pass inside, so distinguish which wheel the marks belong to |
 | Requesting driving records from the transport company late | Within the retention period (6 months), and if possible obtain them right away at the scene |
 | Conducting a friction test on a dry road surface after the weather clears | Test under the same wetness conditions as at the crash, or note the difference |
@@ -430,9 +430,9 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 
 ## References
 
-- [1] Ministry of Government Legislation (2026). [「도로교통법」(법률 제21728호, 2026. 12. 3. 시행) [Road Traffic Act (Act No. 21728, effective Dec. 3, 2026)]](https://www.law.go.kr/법령/도로교통법). National Law Information Center — Articles 2, 10, 11, 13-2, 27, and 50 (including paragraph (5) on tachographs).
-- [2] Ministry of Government Legislation (2025). [「교통사고처리 특례법」(법률 제20634호, 2025. 6. 4. 시행) [Act on Special Cases Concerning the Settlement of Traffic Accidents (Act No. 20634, effective June 4, 2025)]](https://www.law.go.kr/법령/교통사고처리특례법). National Law Information Center — Articles 2 and 3 (proviso subparagraphs 6, 9, 11, and 12).
-- [3] Ministry of Government Legislation (2025). [「특정범죄 가중처벌 등에 관한 법률」(법률 제20878호, 2025. 7. 2. 시행) [Act on the Aggravated Punishment, etc. of Specific Crimes (Act No. 20878, effective July 2, 2025)]](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률). National Law Information Center — Articles 5-3 and 5-13.
+- [1] Ministry of Government Legislation (2026). [「도로교통법」(법률 제21728호, 2026. 12. 3. 시행) [Road Traffic Act (Act No. 21728, effective Dec. 3, 2026)]](https://www.law.go.kr/법령/도로교통법). Korean Law Information Center — Articles 2, 10, 11, 13-2, 27, and 50 (including paragraph (5) on tachographs).
+- [2] Ministry of Government Legislation (2025). [「교통사고처리 특례법」(법률 제20634호, 2025. 6. 4. 시행) [Act on Special Cases Concerning the Settlement of Traffic Accidents (Act No. 20634, effective June 4, 2025)]](https://www.law.go.kr/법령/교통사고처리특례법). Korean Law Information Center — Articles 2 and 3 (proviso subparagraphs 6, 9, 11, and 12).
+- [3] Ministry of Government Legislation (2025). [「특정범죄 가중처벌 등에 관한 법률」(법률 제20878호, 2025. 7. 2. 시행) [Act on the Aggravated Punishment of Specific Crimes (Act No. 20878, effective July 2, 2025)]](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률). Korean Law Information Center — Articles 5-3 and 5-13.
 - [4] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. Sections 2.2.2, 3.2, 3.5.3, and 4.2–4.7.
 - [5] 권선민, 장현봉 (2017). [보행자와 승용차의 충돌 위치에 따른 전도거리 패턴 분석 [Analysis of Throw Distance Patterns According to Collision Position Between a Pedestrian and a Passenger Car]](https://koreascience.or.kr/article/JAKO201711656578855.pdf). 한국ITS학회논문지 [Journal of Korean Society of Intelligent Transport Systems] 16(1), 90–100.
 - [6] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구 [A study on Pedestrian Accident Reconstruction Models: Comparison and Improvement]](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 [Journal of Korean Society of Transportation] 25(4), pp. 69–77.
@@ -441,4 +441,4 @@ In large-vehicle crashes, examine the problems arising from the long, high body 
 - [9] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구 [A Study on Estimating the Friction Coefficient Between the Human Body and Road Surface]](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 [Journal of Korean Society of Intelligent Transport Systems] 9(6), 54–62.
 - [10] 한국도로교통공단 (2025. 5. 29.). [2024년 교통사고 사망자 역대 최저... 고령 보행 사망자는 전년대비 증가 [2024 traffic crash deaths at a record low... elderly pedestrian deaths increase year on year]](https://www.koroad.or.kr/main/board/6/302887/board_view.do). Press release — Traffic AI Big Data Convergence Center, "Analysis of Major Traffic Crash Characteristics in 2024."
 - [11] Carter, T., Enderle, B., Gambardella, C., Trester, R. (1996). [Measurement of Motorcycle Slide Coefficients](https://doi.org/10.4271/961017). SAE Technical Paper 961017. — Abstract checked. Body values: secondary check pending (paywalled original). Day, T., Smith, J. (1984). [Friction Factors for Motorcycles Sliding on Various Surfaces](https://doi.org/10.4271/840250). SAE Technical Paper 840250 — Abstract checked.
-- [12] Ministry of Government Legislation. [「교통안전법」(법률 제19673호, 2024. 8. 17. 시행) [Traffic Safety Act (Act No. 19673, effective Aug. 17, 2024)]](https://www.law.go.kr/법령/교통안전법), Article 55; [「교통안전법 시행령」(대통령령 제36689호, 2026. 9. 15. 시행) [Enforcement Decree of the Traffic Safety Act (Presidential Decree No. 36689, effective Sept. 15, 2026)]](https://www.law.go.kr/법령/교통안전법시행령), Article 45. National Law Information Center.
+- [12] Ministry of Government Legislation. [「교통안전법」(법률 제19673호, 2024. 8. 17. 시행) [Traffic Safety Act (Act No. 19673, effective Aug. 17, 2024)]](https://www.law.go.kr/법령/교통안전법), Article 55; [「교통안전법 시행령」(대통령령 제36689호, 2026. 9. 15. 시행) [Enforcement Decree of the Traffic Safety Act (Presidential Decree No. 36689, effective Sept. 15, 2026)]](https://www.law.go.kr/법령/교통안전법시행령), Article 45. Korean Law Information Center.

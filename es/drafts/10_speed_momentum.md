@@ -130,14 +130,14 @@ La reconstrucción de accidentes conecta mediante leyes físicas las huellas, ve
 ### Ejemplo 2-2 — velocidad inmediatamente previa al frenado
 
 - Ingresando la velocidad inmediatamente previa al deslizamiento del Ejemplo 1, 64.3–69.0 km/h, en la ecuación de regresión coreana [2], resulta una velocidad inmediatamente previa al frenado de 70.3–74.9 km/h.
-- Por la ecuación física: si la desaceleración media fue de 0.5 g [2] durante un intervalo de frenado incompleto de 0.4–0.6 segundos [3], la disminución de velocidad es 0.5 × 9.81 × (0.4–0.6) = 2.0–2.9 m/s (7.1–10.6 km/h). Sumándola a 18.5 m/s inmediatamente antes del deslizamiento da 20.5–21.4 m/s ≈ 73.7–77.2 km/h.
-- Anote juntas la parte donde ambos métodos se superponen y la diferencia. Ejemplo de conclusión: «La velocidad inmediatamente previa al deslizamiento obtenida de la huella es de unos 64–69 km/h, y la velocidad inmediatamente previa al frenado, considerando el intervalo de frenado incompleto, se estima en unos 70–77 km/h (métodos y supuestos en apéndice)».
+- Por la ecuación física: si la desaceleración media fue de 0.5 g [2] durante un intervalo de frenado incompleto de 0.4–0.6 segundos [3], la disminución de velocidad es 0.5 × 9.81 × (0.4–0.6) = 2.0–2.9 m/s (7.1–10.6 km/h). Sumándola al rango de velocidad inmediatamente anterior al deslizamiento, 17.9–19.2 m/s (ejemplo 1), da 19.9–22.1 m/s ≈ 71.6–79.6 km/h.
+- Anote juntas la parte donde ambos métodos se superponen y la diferencia. Ejemplo de conclusión: «La velocidad inmediatamente previa al deslizamiento obtenida de la huella es de unos 64–69 km/h, y la velocidad inmediatamente previa al frenado, considerando el intervalo de frenado incompleto, se estima en unos 70–80 km/h (métodos y supuestos en apéndice)».
 
 ## 4. Velocidad a partir de una huella curva (huella de velocidad límite)
 
 - Una huella curva estriada indica que el vehículo estaba cerca de la velocidad máxima que podía mantener en esa curva [1].
 - Mida el radio de la huella en el lugar de los hechos y obtenga la velocidad con un valor estimado de fricción por deslizamiento. De ser posible, mida con estación total o escaneo láser [1].
-- Este método puede utilizarse cuando, en el tramo medido, la huella no se ensancha más de la mitad del ancho de vía o trocha (unos 1.5 m), con independencia de la presencia o ausencia de ABS [1].
+- Este método puede utilizarse cuando, en el tramo medido, la huella no se ensancha más de la mitad del ancho de vía o trocha (el ancho de vía suele ser de unos 1.5 m, es decir, unos 0.75 m), con independencia de la presencia o ausencia de ABS [1].
 - La incertidumbre cuando se desconoce la forma de conducción es de aproximadamente -13.5% a +10% (citando SAE 2017) [1].
 - Una huella curva generada al frenar bruscamente y girar tiene una forma similar, pero si se le aplica el método de velocidad límite se sobreestima la velocidad. Un control electrónico de estabilidad (ESC) reduce las huellas nítidas de velocidad límite [1].
 
@@ -211,7 +211,7 @@ Cálculo (ecuaciones básicas de geometría y mecánica):
 
 ## 7. Accidentes con peatones
 
-- La distancia de proyección peatonal se mide desde el punto de colisión hasta la posición final de detención del centro de masa del peatón [1].
+- La distancia de proyección peatonal se mide desde el punto de impacto hasta la posición final de detención del centro de masa del peatón [1].
 - La velocidad recibida por un peatón puede ser menor que la velocidad vehicular según la forma del frente del vehículo. Un ejemplo de la guía es un peatón a 36 millas por hora con un vehículo a 40 millas por hora (eficiencia 90%) [1].
 - En pruebas donde el vehículo golpeó con una esquina, la distancia de proyección fue un 10% menor. Existen estudios según los cuales, en una colisión lateral o de esquina con pequeño traslape, una fórmula de distancia de proyección puede subestimar mucho la velocidad [1].
 - Escriba el resultado como rango (por ejemplo, ±5 mph). Una velocidad «probable» no significa que sea el valor más plausible en ese caso. Una calzada mojada y la pendiente amplían la incertidumbre [1].
@@ -358,5 +358,5 @@ Velocidades de marcha organizadas en la guía británica para tribunales (m/s, p
 - [4] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구](https://koreascience.kr/article/JAKO201015537945366.pdf) [A study of estimating the friction coefficient between the human body and the road surface]. 한국ITS학회논문지 9(6), 54–62쪽.
 - [5] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf) [Measurement uncertainty in vehicle crash analysis]. 대한교통학회지 28(3), 119–130쪽.
 - [6] Horne, W. B., Dreher, R. C. (1963). [Phenomena of Pneumatic Tire Hydroplaning (NASA TN D-2056)](https://ntrs.nasa.gov/citations/19640000612). NASA Langley Research Center. — p. 5, ecuaciones (4) y (5) y supuestos; p. 13, presiones de inflado de automóviles y autobuses; p. 16, profundidad mínima de agua.
-- [7] 대법원 2025. 6. 12. 선고 2025도1049 판결 [Supreme Court Decision 2025Do1049 (June 12, 2025)]. [National Law Information Center](https://www.law.go.kr/판례/(2025도1049)).
+- [7] 대법원 2025. 6. 12. 선고 2025도1049 판결 [Supreme Court Decision 2025Do1049 (June 12, 2025)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2025도1049)).
 - [8] 수원지방법원 2019. 10. 10. 선고 2018노7638 판결 [Suwon District Court Decision 2018No7638 (Oct. 10, 2019)]. [CaseNote judgment text](https://casenote.kr/수원지방법원/2018노7638).

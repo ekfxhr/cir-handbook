@@ -116,7 +116,7 @@ El investigador deja como indicios físicos los hechos utilizados en este juicio
 
 | Error | Corrección |
 |---|---|
-| Afirmar que el lugar donde se concentraron escombros es el punto de colisión | Usarlo como indicador débil considerando la velocidad al momento de colisión y el tipo de vidrio [7] |
+| Afirmar que el lugar donde se concentraron escombros es el punto de impacto | Usarlo como indicador débil considerando la velocidad al momento de colisión y el tipo de vidrio [7] |
 | Mover una pieza abandonada sin sellarla o no fotografiar el lugar del hallazgo | Fotografiar posición y estado, contar con testigo y sellar [1] |
 | Devolver la ropa de la víctima sin examen | Obtener peritaje de la impresión vehicular [1] |
 | Afirmar un modelo acotado desde video hasta el año modelo y versión específica | Contrastar con indicios de piezas y pintura [9] |
@@ -160,14 +160,14 @@ El investigador deja como indicios físicos los hechos utilizados en este juicio
 
 ## Referencias
 
-- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. National Law Information Center — Articles 16, 20(4), 31(1), 32, and 33(2).
-- [2] 도로교통법(법률 제21728호, 2026. 12. 3. 시행) 제54조 제1항, 제148조, 제156조 제10호 [Road Traffic Act (Act No. 21728, in force Dec. 3, 2026), Articles 54(1), 148, and 156(10)]. [National Law Information Center](https://www.law.go.kr/법령/도로교통법).
-- [3] 특정범죄 가중처벌 등에 관한 법률(법률 제20878호, 2025. 7. 2. 시행) 제5조의3 [Act on the Aggravated Punishment, etc. of Specific Crimes (Act No. 20878, in force July 2, 2025), Article 5-3]. [National Law Information Center](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률).
-- [4] 대법원 2000. 3. 28. 선고 99도5023 판결 [Supreme Court Decision 99Do5023 (Mar. 28, 2000)]. [National Law Information Center](https://www.law.go.kr/판례/(99도5023)).
-- [5] 대법원 2010. 10. 14. 선고 2010도1330 판결 [Supreme Court Decision 2010Do1330 (Oct. 14, 2010)]. [National Law Information Center](https://www.law.go.kr/판례/(2010도1330)).
-- [6] 대법원 2007. 4. 12. 선고 2007도828 판결 [Supreme Court Decision 2007Do828 (Apr. 12, 2007)]. [National Law Information Center](https://www.law.go.kr/판례/(2007도828)).
+- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. Korean Law Information Center — Articles 16, 20(4), 31(1), 32, and 33(2).
+- [2] 도로교통법(법률 제21728호, 2026. 12. 3. 시행) 제54조 제1항, 제148조, 제156조 제10호 [Road Traffic Act (Act No. 21728, in force Dec. 3, 2026), Articles 54(1), 148, and 156(10)]. [Korean Law Information Center](https://www.law.go.kr/법령/도로교통법).
+- [3] 특정범죄 가중처벌 등에 관한 법률(법률 제20878호, 2025. 7. 2. 시행) 제5조의3 [Act on the Aggravated Punishment of Specific Crimes (Act No. 20878, in force July 2, 2025), Article 5-3]. [Korean Law Information Center](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률).
+- [4] 대법원 2000. 3. 28. 선고 99도5023 판결 [Supreme Court Decision 99Do5023 (Mar. 28, 2000)]. [Korean Law Information Center](https://www.law.go.kr/판례/(99도5023)).
+- [5] 대법원 2010. 10. 14. 선고 2010도1330 판결 [Supreme Court Decision 2010Do1330 (Oct. 14, 2010)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2010도1330)).
+- [6] 대법원 2007. 4. 12. 선고 2007도828 판결 [Supreme Court Decision 2007Do828 (Apr. 12, 2007)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2007도828)).
 - [7] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Sección 2.2.2 (p. 11).
 - [8] 손성건, 박하선, 이진숙, 홍성욱, 박성우, 조성희 (2000). [열분해-가스크로마토그라피에 의한 자동차 페인트 분석](https://www.koreascience.kr/article/JAKO200019068854903.page) [Analysis of automobile paint by pyrolysis gas chromatography]. 분석과학 13(1), 101–107쪽. doi:10.5806/AST.2000.13.1.101 — abstract.
 - [9] 이상엽 (2021). [뺑소니 사고조사를 위한 딥러닝 기반의 국산자동차 차종 분류](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002750507) [Deep-learning-based classification of Korean automobile models for hit-and-run crash investigation]. 한국치안행정논집 18(3), 171–185쪽. doi:10.25023/kapsa.18.3.202108.171 — abstract.
-- [10] 대법원 2002. 1. 11. 선고 2001도5369 판결 [Supreme Court Decision 2001Do5369 (Jan. 11, 2002)]. [National Law Information Center](https://www.law.go.kr/판례/(2001도5369)).
-- [11] 대법원 2001. 1. 5. 선고 2000도2563 판결 [Supreme Court Decision 2000Do2563 (Jan. 5, 2001)]. [National Law Information Center](https://www.law.go.kr/판례/(2000도2563)).
+- [10] 대법원 2002. 1. 11. 선고 2001도5369 판결 [Supreme Court Decision 2001Do5369 (Jan. 11, 2002)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2001도5369)).
+- [11] 대법원 2001. 1. 5. 선고 2000도2563 판결 [Supreme Court Decision 2000Do2563 (Jan. 5, 2001)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2000도2563)).

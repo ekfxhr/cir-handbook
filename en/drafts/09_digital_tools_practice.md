@@ -15,7 +15,7 @@ The tools of traffic crash investigation have widened from tape measures and cha
 
 ## Learning objectives
 
-- Apply, with digital tools, the method of fixing the crash point and the scene diagram requirements prescribed by the Traffic Accident Investigation Rules.
+- Apply, with digital tools, the method of fixing the point of impact and the scene diagram requirements prescribed by the Traffic Accident Investigation Rules.
 - Compare the uses and limits of tape measures, laser distance meters, total stations, satellite positioning (GNSS), laser scanners, and drone photogrammetry.
 - Place reference points and check points separately, and calculate root mean square error (RMSE) from check-point residuals.
 - Separate original material and working material, and leave the processing process so that another person can produce the same result.
@@ -34,7 +34,7 @@ The tools of traffic crash investigation have widened from tape measures and cha
 | Regulation | Content | Point to observe with digital tools |
 |---|---|---|
 | Investigation equipment (Article 3) | Prepare measuring equipment such as tape measures, measuring wheels, and breath alcohol testers, a camera capable of night photography, crash-scene marker lamps, and the like [1] | Surveying equipment, drones, and scanners are not separately written in the equipment list in the Rules. When using them, write the equipment name, version number, and calibration state in the investigation record |
-| Fixing the crash point (Article 11(1)) | The two-point method, measuring the distance from two origin points to a needed point, and the three-point method, measuring from three origin points [1] | A total station and GNSS are the same principle of measuring distance and direction from reference points. Leave the positions and names of the origin points (reference points) |
+| Fixing the point of impact (Article 11(1)) | The two-point method, measuring the distance from two origin points to a needed point, and the three-point method, measuring from three origin points [1] | A total station and GNSS are the same principle of measuring distance and direction from reference points. Leave the positions and names of the origin points (reference points) |
 | Points to confirm (Article 11(2)) | Course, point at which discovery was possible, point of danger recognition and emergency measures, point of collision, point of falling, witness position, tire marks, etc. [1] | Attach a name to each point and use the same name in the measurement log and the diagram |
 | Scene diagram (Article 14) | Plan view at a scale of 1:400 in principle, a three-dimensional view if needed, indication of direction, offender course points 1, 2, and 3, victim course points Ga, Na, and Da, moving points as dotted lines and stopped points as solid lines, rank and name of the preparer [1] | A digital diagram also uses scale, direction, and symbols under the same rules. A 3D model corresponds to a three-dimensional view |
 | Scene investigation system (Article 4-2) | The police officer dispatched to the scene enters, by work mobile telephone, matters of scene diagram preparation and photography, linked with the Traffic Police Work Management System (TCS) [1] | Preserve photographs and diagrams taken by mobile telephone as originals as well, and leave the entry time |
@@ -70,7 +70,7 @@ The tools of traffic crash investigation have widened from tape measures and cha
 
 1. **Set reference points.** Choose two or more fixed objects that remain after the crash (center of a manhole cover, curb corner, base of a utility pole) and attach names (Article 11 two-point and three-point methods) [1].
 2. **Open a measurement log.** Write the point name, measurement method, value, measurer, and time. The practice lab "Scene measurement" leaves the measurement log as CSV.
-3. **Measure marks and vehicles.** Measure from things likely to disappear (Chapter 2). For marks, measure the start, end, and bending points; for a curve, the chord and mid-ordinate; and for a vehicle, the four tire contact points.
+3. **Measure marks and vehicles.** Measure from things likely to disappear (Chapter 2). For marks, measure the start, end, and bending points; for a curve, the chord and middle ordinate; and for a vehicle, the four tire contact points.
 4. **When using a drone or scanner.** Place check points separately from reference points. Do not put check points into processing; measure them separately with a tape measure or total station [2].
 5. **Measure the same distance by two methods.** For a value that changes the conclusion, such as mark length, measure it with both a tape measure and coordinate surveying and compare.
 
@@ -180,7 +180,7 @@ The tools of traffic crash investigation have widened from tape measures and cha
 
 ## References
 
-- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. National Law Information Center — Articles 3, 4-2, 11, and 14.
+- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. Korean Law Information Center — Articles 3, 4-2, 11, and 14.
 - [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — test design, Tables 3 and 5–7. The laser-scanner values are from the abstract of the prior study cited by this paper, Kamnik, Nekrep Perc and Topolšek (2020, Accident Analysis & Prevention 135, 105391, doi:10.1016/j.aap.2019.105391). Pérez et al. cite this study as "4–6 mm," but the original abstract reports an average absolute difference of up to 6 cm from police measurements, and up to 17 cm in the coarsest point cloud.
 - [3] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf) [Measurement uncertainty in vehicle crash analysis]. 대한교통학회지 28(3), 119–130쪽.
 - [4] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.

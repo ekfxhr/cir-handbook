@@ -11,7 +11,7 @@ draft: 외부 초안 1차(2026-12-19)
 
 Calculations in traffic crash reconstruction begin with input values. What is the drag factor of that road surface, how many seconds after braking do that vehicle's wheels lock, and at that time and place how many meters ahead could the driver see a pedestrian? Input values that cannot be filled with literature values are obtained by experimenting under the same conditions. This chapter covers how to design, measure, record, and report such tests so they can be presented in court.
 
-Korea also has a foundation for real-vehicle tests. Korea Road Traffic Authority (KoROAD) researchers measured deceleration in the incomplete braking interval and sliding interval through real-vehicle braking tests of several vehicle types [9], and obtained braking elapsed time by road surface pavement [10] and the friction coefficient between the human body and road surface [12] by experiment. There is also research measuring the variability of measurement itself through repeated tests [8]. This chapter combines the methods of such research with practical courses at United States and United Kingdom training institutions to provide a basis on which a police investigation unit can directly design and operate reconstruction tests for its own cases.
+Korea also has a foundation for real-vehicle tests. Korea Road Traffic Authority (KoROAD) researchers measured deceleration in the pre-skid braking phase and sliding phase through real-vehicle braking tests of several vehicle types [9], and obtained braking elapsed time by road surface pavement [10] and the friction coefficient between the human body and road surface [12] by experiment. There is also research measuring the variability of measurement itself through repeated tests [8]. This chapter combines the methods of such research with practical courses at United States and United Kingdom training institutions to provide a basis on which a police investigation unit can directly design and operate reconstruction tests for its own cases.
 
 See Chapter 10 for calculation equations, Chapter 2 for scene measurement, Chapter 5 for EDR and video, Chapter 13 for perception and reaction, Chapter 12 for simulation software, and Chapter 15 for court submission. The practice lab "Drag test" and "Collision simulator" are places to insert this chapter's test results.
 
@@ -45,20 +45,20 @@ Extract from the case record all "input values filled by literature values or es
 | Case dispute | Question the test will answer (example) | Value to measure |
 |---|---|---|
 | Was the speed limit violated? | What is the locked-wheel braking drag factor of the same vehicle type on the crash road surface? | Drag factor f (mean and range) |
-| Speed before the marks | How many seconds and how many meters does that vehicle travel after braking until the wheels lock? | Time, distance, and deceleration in the incomplete braking interval |
+| Speed before the marks | How many seconds and how many meters does that vehicle travel after braking until the wheels lock? | Time, distance, and deceleration in the pre-skid braking phase |
 | Could it have been avoided? | At that time and place, how many meters ahead could a pedestrian be recognized? | Distance at which perception was possible |
 | Pedestrian impact speed | What is the friction coefficient when the human body slides on that road surface? | Human body–road surface friction coefficient |
 | Video speed | How accurate are the time interval and position measurement in that camera video? | Difference between reference vehicle speed and video-calculated value |
 | EDR value | How different is the EDR speed of that vehicle type from actual speed? | Difference between reference speedometer and EDR record |
 
-- Write the question in the first line of the test plan as "value to measure, unit, required accuracy." Example: "Locked-wheel braking drag factor of ○○ vehicle type on asphalt in lane 1 at the crash point, to two decimal places, range within ±0.03."
+- Write the question in the first line of the test plan as "value to measure, unit, required accuracy." Example: "Locked-wheel braking drag factor of ○○ vehicle type on asphalt in lane 1 at the point of impact, to two decimal places, range within ±0.03."
 - Do not put questions a test cannot answer (the driver's intent, that driver's actual reaction at the time of the crash) into a test. A test only shows "what usually happens to a person or vehicle under those conditions" (Chapter 13).
 
 ### Step 2 — Match conditions
 
 | Condition | What to match | If it cannot be matched |
 |---|---|---|
-| Place | Same road surface and same lane as the crash point. If not possible, same pavement and same wear | Write pavement type, wear, and slope and widen the result into a range |
+| Place | Same road surface and same lane as the point of impact. If not possible, same pavement and same wear | Write pavement type, wear, and slope and widen the result into a range |
 | Road surface state | Dry or wet, temperature | Write road surface temperature and weather |
 | Vehicle | Same vehicle type and model year, same tire specification and wear | Tabulate differences (vehicle type and tires) |
 | Load | Occupants and cargo at the time of the crash | Record test mass including measurement equipment weight |
@@ -141,7 +141,7 @@ Extract from the case record all "input values filled by literature values or es
 | 한인환·박승범 (2010) [8] | Repeatedly measured curve radius, straight-line distance, skid marks, yaw marks, friction coefficient, and deformation | Tape-measure straight-line distance had small variability, and curve radius had a large standard deviation of about 297 cm. The gravity-based friction coefficient device was almost the same as the actual skid value (about 1.0). Deformation measured from photographs alone had relative error of about 21–31%, and using CAD about 2–6% | Variability differs by measurement. Repeated measurement recommended |
 | 김길배·정우택·류태선·오영태 (2012) [9] | Real-vehicle braking 10 runs for passenger cars and 5 runs each for large vans and trucks (dry asphalt in Pyeongtaek and Seocheon) | Incomplete braking interval about 0.4–0.6 seconds. Sliding-interval deceleration about 0.73–0.79 G for passenger cars, about 0.67–0.75 G for vans, and about 0.54–0.72 G for trucks. As sliding start speed increased, friction coefficient decreased linearly | One road surface, dry conditions |
 | 임창식·최양원 (2010) [10] | Measured braking elapsed time and friction coefficient by special asphalt and anti-skid pavement with a decelerometer | Presented values by pavement type in a table (see original table for values) | Check pavement type |
-| 류태선 et al. (2009) [11] | Braking tests of two vehicles with fifth wheel, speed gun, and decelerometer | Calculated drag factor was higher than the commonly used 0.8, and speed immediately before braking was about 5–10 km/h higher than speed immediately before sliding | See original for vehicle types and speeds |
+| 류태선 et al. (2009) [11] | Braking tests of two vehicles with fifth wheel, speed gun, and decelerometer | Calculated drag factor was higher than the commonly used 0.8, and speed when braking began was about 5–10 km/h higher than speed at the start of sliding | See original for vehicle types and speeds |
 | 김민태 et al. (2010) [12] | Measured human body–road surface friction coefficient with a dummy | Dry asphalt 0.59–0.62, dry concrete 0.59–0.61 | Difference between dummy and real person |
 
 - All five studies were conducted by Korea Road Traffic Authority (KoROAD) or university researchers. If a police investigation unit uses the same methods for its own case, these studies become both the basis for the method and a standard against which to compare results.
@@ -166,7 +166,7 @@ The following is the author's proposal. Consultation with the Korean National Po
 
 | Task | Content | Parties to consult |
 |---|---|---|
-| Standard test procedures | Standard procedures and record sheets for five types: drag factor, incomplete braking interval, dragging, nighttime visibility, and video validation | KNPA, KoROAD |
+| Standard test procedures | Standard procedures and record sheets for five types: drag factor, pre-skid braking phase, dragging, nighttime visibility, and video validation | KNPA, KoROAD |
 | Test kit | Calibrated decelerometer, GNSS logger, illuminance meter, and dummy by provincial or metropolitan police agency | KNPA |
 | Test site agreements | Agreements to use closed test tracks, public road control procedure (Article 6) | Test track operating institutions, road management authorities |
 | Collection of test results | Collect test values by road surface, vehicle type, and speed as comparison data for the next case (including raw data and uncertainty) | KoROAD |
@@ -184,7 +184,7 @@ The following is the author's proposal. Consultation with the Korean National Po
 
 **(2) Determining number of repetitions.** If standard deviation is 0.021, the half-width of the 95% range of the mean is approximately t × 0.021 ÷ √n. At n = 5 it is about 0.026, and at n = 10 it is about 2.262 × 0.021 ÷ √10 ≈ 0.015. To reduce the half-width to within ±0.02, at least 7–8 runs are needed. Look at variability in the first few runs and determine the remaining number.
 
-**(3) Contribution of the incomplete braking interval to speed.** Using the incomplete braking interval of about 0.4–0.6 seconds from Korean tests [9], a vehicle at 62 km/h (about 17.2 m per second) travels about 6.9–10.3 m in that interval. Because deceleration has already begun in that interval, this distance is not added as is, but it shows why speed found from mark length alone comes out lower than "speed immediately before braking." 류태선 et al. reported that speed immediately before braking was about 5–10 km/h higher than speed immediately before sliding [11].
+**(3) Contribution of the pre-skid braking phase to speed.** Using the pre-skid braking phase of about 0.4–0.6 seconds from Korean tests [9], a vehicle at 62 km/h (about 17.2 m per second) travels about 6.9–10.3 m in that interval. Because deceleration has already begun in that interval, this distance is not added as is, but it shows why speed found from mark length alone comes out lower than "speed when braking began." 류태선 et al. reported that speed when braking began was about 5–10 km/h higher than speed at the start of sliding [11].
 
 ## Practical exercise — test plan form
 
@@ -272,7 +272,7 @@ This example was created for this book.
 3. A drag factor test was conducted 7 times, obtaining 0.71, 0.75, 0.73, 0.76, 0.72, 0.74, and 0.75. Find the mean, standard deviation, and 95% range, and find the speed range from an 18.0 m mark.
 4. By the method in Author's calculation 2, find the number of runs needed to reduce the half-width of the 95% range to within ±0.02 when standard deviation is 0.03.
 5. Design a nighttime pedestrian visibility test. Write what will not be told to observers, what will be measured, and what conditions will inevitably differ from the crash.
-6. The crash point is a four-lane two-way urban road. When a test must be conducted on that road surface, write step by step who must do what under Road Traffic Act, Article 6.
+6. The point of impact is a four-lane two-way urban road. When a test must be conducted on that road surface, write step by step who must do what under Road Traffic Act, Article 6.
 7. Discussion: Write, using Step 3 of this chapter and Chapter 13, the problem with the claim "because mean participant reaction time in the test was 1.2 seconds, the defendant also should have reacted within 1.2 seconds."
 
 ## Further reading
@@ -291,14 +291,14 @@ This example was created for this book.
 - [6] Michigan State Police. [Traffic Crash Reconstruction Training](https://www.michigan.gov/msp/divisions/spec-ops/inside-sod/traffic-crash-reconstruction-unit/traffic-crash-reconstruction-training). MSP.
 - [7] Connecticut POST (2022). [Specialized collision reconstruction training — Connecticut State Police](https://portal.ct.gov/-/media/POST/PDF_Documents/In-Service/2022/Specialized-collision-reconstruction-training---Connecticut-State-Police.pdf). — IPTM 보행자·자전거 고급 과정 안내 [pedestrian and bicycle advanced course information].
 - [8] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성 [Measurement uncertainty in vehicle crash analysis]](https://koreascience.kr/article/JAKO201019547059776.pdf). 대한교통학회지 28(3), pp. 119–130.
-- [9] 김길배, 정우택, 류태선, 오영태 (2012). [불완전 제동구간과 활주구간의 감속도 변화에 관한 연구 [Study on deceleration changes in the incomplete braking interval and sliding interval]](https://koreascience.kr/article/JAKO201233355897782.pdf). 대한교통학회지 30(5), pp. 83–90.
+- [9] 김길배, 정우택, 류태선, 오영태 (2012). [불완전 제동구간과 활주구간의 감속도 변화에 관한 연구 [Study on deceleration changes in the pre-skid braking phase and sliding phase]](https://koreascience.kr/article/JAKO201233355897782.pdf). 대한교통학회지 30(5), pp. 83–90.
 - [10] 임창식, 최양원 (2010). [노면 포장별 차량의 제동경과시간 및 마찰계수에 관한 실험적 연구 [Experimental study on vehicle braking elapsed time and friction coefficient by road surface pavement]](https://koreascience.or.kr/article/JAKO201001660924325.page). 대한토목학회논문집 30(6D), pp. 587–597. doi:10.12652/Ksce.2010.30.6D.587
-- [11] 류태선, 전진우, 박홍한, 이수범 (2009). [활주 직전과 제동 직전 속도의 상관관계 규명에 관한 연구 [Study to identify the correlation between speed immediately before sliding and speed immediately before braking]](https://koreascience.kr/article/JAKO200920258463119.page). 대한교통학회지 27(1), pp. 43–51.
+- [11] 류태선, 전진우, 박홍한, 이수범 (2009). [활주 직전과 제동 직전 속도의 상관관계 규명에 관한 연구 [Study to identify the correlation between speed at the start of sliding and speed at the start of braking]](https://koreascience.kr/article/JAKO200920258463119.page). 대한교통학회지 27(1), pp. 43–51.
 - [12] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구 [Study on estimation of the friction coefficient between the human body and the road surface]](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 9(6), pp. 54–62.
 - [13] JCGM (2008). [JCGM 100:2008 Evaluation of measurement data — Guide to the expression of uncertainty in measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e). BIPM. doi:10.59161/JCGM100-2008E — Section 4 (Type A and Type B evaluation). Monte Carlo is JCGM 101:2008.
 - [14] Forensic Science Regulator (2024). [Forensic science providers: validation (FSR-G-201), Issue 2](https://www.gov.uk/government/publications/forensic-science-providers-validation). GOV.UK.
 - [15] Forensic Science Regulator (2021). [Codes of Practice and Conduct, FSR-C-100 Issue 7](https://assets.publishing.service.gov.uk/media/651594106a423b0014f4c593/100_Codes_of_Practice_and_Conduct_-_Issue_7_-_Obsolete_version.pdf). — 교통사고 조사(ISO 17020) 인정 요구 [traffic crash investigation (ISO 17020) accreditation requirement]. 현행은 법정 실무규범 2판 [current version is the statutory Code of Practice, 2nd edition].
-- [16] 법제처 (2026). [「도로교통법」(법률 제21728호, 2026. 12. 3. 시행) [Road Traffic Act (Act No. 21728, effective Dec. 3, 2026)]](https://www.law.go.kr/법령/도로교통법). 국가법령정보센터 [National Law Information Center] — Article 6.
+- [16] 법제처 (2026). [「도로교통법」(법률 제21728호, 2026. 12. 3. 시행) [Road Traffic Act (Act No. 21728, effective Dec. 3, 2026)]](https://www.law.go.kr/법령/도로교통법). 국가법령정보센터 [Korean Law Information Center] — Article 6.
 - [17] 장명순, 이성관, 김진수, 홍성민, 이강진 (2011). [운전자 인지반응시간의 시대적 진화 연구 [Study on the historical evolution of driver perception-reaction time]](https://koreascience.or.kr/article/JAKO201113663900912.pdf). 교통 기술과 정책 8(6).
 - [18] Green, M. (2000). [“How Long Does It Take to Stop?” Methodological Analysis of Driver Perception-Brake Times](https://www.informahealthcare.com/doi/abs/10.1207/STHF0203_1). Transportation Human Factors 2(3), pp. 195–216.
 - [19] Forensic Science Regulator (2024). Regulator's notification 02/2024: estimating vehicle speed from video footage. GOV.UK — Chapter 1 [15].

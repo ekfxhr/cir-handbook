@@ -63,7 +63,7 @@ The recording sheets and forms from each chapter are collected here so that they
 | Helmet | Worn / not worn, chin strap, damage position |
 | Lighting | Headlight and taillight switches, examination requested |
 | Rental record (personal mobility device, shared bicycle) | Company, device number, time preservation was requested |
-| Road-surface defects | Positions and dimensions of depressions, steps, and manholes before the crash point |
+| Road-surface defects | Positions and dimensions of depressions, steps, and manholes before the point of impact |
 
 ## Damage record form
 

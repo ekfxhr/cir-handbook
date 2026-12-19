@@ -23,10 +23,10 @@ In a hit-and-run crash, the investigator must establish two facts. Which vehicle
 
 ## Key concepts
 
-- **Disposition criteria (Korea).** An injury hit-and-run is referred for prosecution under Article 5-3 of the Act on the Aggravated Punishment, etc. of Specific Crimes, and a property-damage hit-and-run that creates, or is likely to create, a traffic danger or obstruction on a road is referred under Article 148 of the Road Traffic Act. Where it is clear that only a parked or stopped vehicle was damaged and personal particulars were not given, the property-damage hit-and-run is dealt with by a penalty notice or a request for summary trial under Article 156(10) of the Road Traffic Act (Traffic Accident Investigation Rules, Article 20(4)) [1] [2] [3].
+- **Disposition criteria (Korea).** An injury hit-and-run is referred for prosecution under Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes, and a property-damage hit-and-run that creates, or is likely to create, a traffic danger or obstruction on a road is referred under Article 148 of the Road Traffic Act. Where it is clear that only a parked or stopped vehicle was damaged and personal particulars were not given, the property-damage hit-and-run is dealt with by a penalty notice or a request for summary trial under Article 156(10) of the Road Traffic Act (Traffic Accident Investigation Rules, Article 20(4)) [1] [2] [3].
 - **Post-crash measures.** A driver who has caused a traffic crash must immediately stop, rescue the injured and take other necessary measures, and provide personal particulars (name, telephone number, address, etc.) to the victim (Road Traffic Act, Article 54(1)) [2].
 - **Hit-and-run.** Knowing that a person has been injured in the crash, leaving the scene before fulfilling the duty to rescue and the like, thereby creating a state in which the person who caused the crash cannot be identified. Awareness need only be *dolus eventualis* (awareness of a possibility) [4].
-- **Need for measures.** If rescue or other measures were in fact not needed, no violation of Article 5-3 of the Act on the Aggravated Punishment, etc. of Specific Crimes or Article 148 of the Road Traffic Act is established. That need is judged, however, by considering together the site and extent of injury, the content of the crash and the circumstances after it, treatment, and the victim's age and state of health; and if the driver did not stop and check the victim's condition, the investigator must not readily judge that there was no need [5] [6].
+- **Need for measures.** If rescue or other measures were in fact not needed, no violation of Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes or Article 148 of the Road Traffic Act is established. That need is judged, however, by considering together the site and extent of injury, the content of the crash and the circumstances after it, treatment, and the victim's age and state of health; and if the driver did not stop and check the victim's condition, the investigator must not readily judge that there was no need [5] [6].
 
 ## 1. Facts to be proved and evidence
 
@@ -92,7 +92,7 @@ The investigator leaves the facts used in this judgment as physical evidence.
 
 - Even if personal particulars were given, if the driver knew of the injury and left without rescue measures, it is hit-and-run [10].
 - A lower-court judgment that denied the criminal intent for hit-and-run on the ground that the reason for leaving the scene was to conceal drinking was reversed [11].
-- If it is recognized that rescue measures were not needed, the driver cannot be punished under Article 5-3 of the Act on the Aggravated Punishment, etc. of Specific Crimes, and the case may be dealt with as a violation of the Act on Special Cases Concerning the Settlement of Traffic Accidents [6].
+- If it is recognized that rescue measures were not needed, the driver cannot be punished under Article 5-3 of the Act on the Aggravated Punishment of Specific Crimes, and the case may be dealt with as a violation of the Act on Special Cases Concerning the Settlement of Traffic Accidents [6].
 
 ## Case law and cases
 
@@ -101,7 +101,7 @@ The investigator leaves the facts used in this judgment as physical evidence.
 | Supreme Court Decision 99Do5023 (Mar. 28, 2000) [4] | Meaning of "hit-and-run," *dolus eventualis* awareness | If a crash that could have been known by checking is treated as nothing serious and the driver leaves, *dolus eventualis* awareness is recognized (reversed and remanded). Statements about the sensation of impact and physical evidence showing the size of impact are used together |
 | Supreme Court Decision 2000Do2563 (Jan. 5, 2001) [11] | Motive for leaving the scene and criminal intent for hit-and-run | Lower-court judgment denying criminal intent for hit-and-run because the purpose was to conceal drinking reversed (reversed and remanded) |
 | Supreme Court Decision 2001Do5369 (Jan. 11, 2002) [10] | Case in which identification data were given and the driver left | If the driver knew of the injury and left without rescue, it is hit-and-run even if identification data were given (reversed and remanded) |
-| Supreme Court Decision 2007Do828 (Apr. 12, 2007) [6] | Case in which rescue measures were not needed | No violation of the Act on the Aggravated Punishment, etc. of Specific Crimes is established; punishment for a violation of the Act on Special Cases Concerning the Settlement of Traffic Accidents is possible without amendment of the indictment (all appeals dismissed) |
+| Supreme Court Decision 2007Do828 (Apr. 12, 2007) [6] | Case in which rescue measures were not needed | No violation of the Act on the Aggravated Punishment of Specific Crimes is established; punishment for a violation of the Act on Special Cases Concerning the Settlement of Traffic Accidents is possible without amendment of the indictment (all appeals dismissed) |
 | Supreme Court Decision 2010Do1330 (Oct. 14, 2010) [5] | Criteria for judging the need for measures | Consider together the extent of injury, the content of the crash, the circumstances after the crash, and the like. If the driver did not stop and check, do not readily judge that there was no need (appeal dismissed) |
 
 - Decisions 99Do5023, 2000Do2563, 2001Do5369, and 2007Do828 cite Article 50(1) of the former Road Traffic Act (measures at the time of a crash). Article 54(1) of the current Road Traffic Act prescribes the same duty [2].
@@ -160,14 +160,14 @@ The investigator leaves the facts used in this judgment as physical evidence.
 
 ## References
 
-- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. National Law Information Center — Articles 16, 20(4), 31(1), 32, and 33(2).
-- [2] 도로교통법(법률 제21728호, 2026. 12. 3. 시행) 제54조 제1항, 제148조, 제156조 제10호 [Road Traffic Act (Act No. 21728, in force Dec. 3, 2026), Articles 54(1), 148, and 156(10)]. [National Law Information Center](https://www.law.go.kr/법령/도로교통법).
-- [3] 특정범죄 가중처벌 등에 관한 법률(법률 제20878호, 2025. 7. 2. 시행) 제5조의3 [Act on the Aggravated Punishment, etc. of Specific Crimes (Act No. 20878, in force July 2, 2025), Article 5-3]. [National Law Information Center](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률).
-- [4] 대법원 2000. 3. 28. 선고 99도5023 판결 [Supreme Court Decision 99Do5023 (Mar. 28, 2000)]. [National Law Information Center](https://www.law.go.kr/판례/(99도5023)).
-- [5] 대법원 2010. 10. 14. 선고 2010도1330 판결 [Supreme Court Decision 2010Do1330 (Oct. 14, 2010)]. [National Law Information Center](https://www.law.go.kr/판례/(2010도1330)).
-- [6] 대법원 2007. 4. 12. 선고 2007도828 판결 [Supreme Court Decision 2007Do828 (Apr. 12, 2007)]. [National Law Information Center](https://www.law.go.kr/판례/(2007도828)).
+- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. Korean Law Information Center — Articles 16, 20(4), 31(1), 32, and 33(2).
+- [2] 도로교통법(법률 제21728호, 2026. 12. 3. 시행) 제54조 제1항, 제148조, 제156조 제10호 [Road Traffic Act (Act No. 21728, in force Dec. 3, 2026), Articles 54(1), 148, and 156(10)]. [Korean Law Information Center](https://www.law.go.kr/법령/도로교통법).
+- [3] 특정범죄 가중처벌 등에 관한 법률(법률 제20878호, 2025. 7. 2. 시행) 제5조의3 [Act on the Aggravated Punishment of Specific Crimes (Act No. 20878, in force July 2, 2025), Article 5-3]. [Korean Law Information Center](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률).
+- [4] 대법원 2000. 3. 28. 선고 99도5023 판결 [Supreme Court Decision 99Do5023 (Mar. 28, 2000)]. [Korean Law Information Center](https://www.law.go.kr/판례/(99도5023)).
+- [5] 대법원 2010. 10. 14. 선고 2010도1330 판결 [Supreme Court Decision 2010Do1330 (Oct. 14, 2010)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2010도1330)).
+- [6] 대법원 2007. 4. 12. 선고 2007도828 판결 [Supreme Court Decision 2007Do828 (Apr. 12, 2007)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2007도828)).
 - [7] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Section 2.2.2 (p. 11).
 - [8] 손성건, 박하선, 이진숙, 홍성욱, 박성우, 조성희 (2000). [열분해-가스크로마토그라피에 의한 자동차 페인트 분석](https://www.koreascience.kr/article/JAKO200019068854903.page) [Analysis of automobile paint by pyrolysis gas chromatography]. 분석과학 13(1), 101–107쪽. doi:10.5806/AST.2000.13.1.101 — abstract.
 - [9] 이상엽 (2021). [뺑소니 사고조사를 위한 딥러닝 기반의 국산자동차 차종 분류](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002750507) [Deep-learning-based classification of Korean automobile models for hit-and-run crash investigation]. 한국치안행정논집 18(3), 171–185쪽. doi:10.25023/kapsa.18.3.202108.171 — abstract.
-- [10] 대법원 2002. 1. 11. 선고 2001도5369 판결 [Supreme Court Decision 2001Do5369 (Jan. 11, 2002)]. [National Law Information Center](https://www.law.go.kr/판례/(2001도5369)).
-- [11] 대법원 2001. 1. 5. 선고 2000도2563 판결 [Supreme Court Decision 2000Do2563 (Jan. 5, 2001)]. [National Law Information Center](https://www.law.go.kr/판례/(2000도2563)).
+- [10] 대법원 2002. 1. 11. 선고 2001도5369 판결 [Supreme Court Decision 2001Do5369 (Jan. 11, 2002)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2001도5369)).
+- [11] 대법원 2001. 1. 5. 선고 2000도2563 판결 [Supreme Court Decision 2000Do2563 (Jan. 5, 2001)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2000도2563)).

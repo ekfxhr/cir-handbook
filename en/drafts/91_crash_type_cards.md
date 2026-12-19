@@ -15,10 +15,10 @@ This appendix collects, for each crash type, on one card the "facts that separat
 
 ## How to read the cards
 
-- **Classification criteria.** The cards are divided by overlapping two criteria. One is the police disposition criteria (Traffic Accident Investigation Rules Article 20, Act on Special Cases Concerning the Settlement of Traffic Accidents Article 3(2) proviso, Act on the Aggravated Punishment, etc. of Specific Crimes, and the Road Traffic Act) [1] [2]. The other is the codes in Appendix 3 to the Investigation Rules, the Traffic Accident Statistical Data Sheet (⑪ crash type, ⑬ special crash, Party 1 and Party 2 action types, vehicle type, and road environment) [1].
+- **Classification criteria.** The cards are divided by overlapping two criteria. One is the police disposition criteria (Traffic Accident Investigation Rules Article 20, Act on Special Cases Concerning the Settlement of Traffic Accidents Article 3(2) proviso, Act on the Aggravated Punishment of Specific Crimes, and the Road Traffic Act) [1] [2]. The other is the codes in Appendix 3 to the Investigation Rules, the Traffic Accident Statistical Data Sheet (⑪ crash type, ⑬ special crash, Party 1 and Party 2 action types, vehicle type, and road environment) [1].
 - **Party 1 and Party 2.** In a vehicle-to-vehicle crash, the party with heavier fault, or if fault is equal, the party with lighter damage, is Party 1; in a vehicle-to-person crash, the driver is Party 1 (Investigation Rules Article 20-4) [1]. The cards' "separating facts" are the facts that determine this ranking and the disposition criteria.
 - **Fault-chart numbers.** Chart numbers from the General Insurance Association of Korea's Fault Ratio Standards (insurance) for automobile crashes are attached only as an index for finding the crash configuration [3]. Insurance fault ratios are criteria for dividing loss and are not grounds for the conclusion of a police investigation (Chapter 1).
-- **Case law.** Only decisions whose case number, decision date, and disposition were confirmed from the original text at the National Law Information Center or a full-text judgment record are included. Cases known only from media reports are not included. Decisions from the period of a former Act are marked "(former Act)." Lower-court decisions marked [5] had their case number, decision date, and disposition confirmed from the full judgment text, and the one-line summary of the case follows the organization in the case-law collection ledger (corrected as full-text comparison continues). Provisions at the time may differ from current provisions, so read them in comparison with the current provisions.
+- **Case law.** Only decisions whose case number, decision date, and disposition were confirmed from the original text at the Korean Law Information Center or a full-text judgment record are included. Cases known only from media reports are not included. Decisions from the period of a former Act are marked "(former Act)." Lower-court decisions marked [5] had their case number, decision date, and disposition confirmed from the full judgment text, and the one-line summary of the case follows the organization in the case-law collection ledger (corrected as full-text comparison continues). Provisions at the time may differ from current provisions, so read them in comparison with the current provisions.
 - **Securing order.** The "Secure first" field lists evidence that is easy to lose first. Scene preservation, measurement, and photography (Chapter 2) and securing video and EDR data (Chapter 5), which are common to all cards, are not repeated.
 
 ## Index by chapter
@@ -110,7 +110,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A8 Child protection zone
 
 - **Code:** protection zone, child · ⑪ 01–05 · student crash code
-- **Disposition criteria:** proviso subparagraph 11; Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-13
+- **Disposition criteria:** proviso subparagraph 11; Act on the Aggravated Punishment of Specific Crimes Article 5-13
 - **Secure first:** Official document designating the protection zone; time the dashcam passed the protection-zone sign; proof of the injured child's age; medical certificate
 - **Separating fact → evidence:** Whether inside the protection zone and whether it was recognized → signs and video / Whether speed exceeded 30 km/h → speed analysis (Chapters 5 and 10) / Avoidability → Chapter 13
 - **Case law:** Daejeon District Court Decision 2021Gohap75 (June 23, 2021) — acquitted [5] · Supreme Court Decision 2023Do18089 (Feb. 29, 2024) — all appeals dismissed [5] · Seoul High Court Decision 2023No1673 (Nov. 24, 2023) — fatal crash in a child protection zone while intoxicated (appeal to the Supreme Court) [4]
@@ -136,7 +136,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### A11 Running over a person lying on the road
 
 - **Code:** ⑪ other 05 · Party 2 other 31
-- **Disposition criteria:** Ordinary / if hit-and-run, Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-3
+- **Disposition criteria:** Ordinary / if hit-and-run, Act on the Aggravated Punishment of Specific Crimes Article 5-3
 - **Secure first:** Marks under the vehicle (Chapter 4), run-over marks, lighting, whether there was a preceding vehicle
 - **Separating fact → evidence:** Whether the lying person could have been seen → sight-line and lighting reenactment (Chapter 13) / Which vehicle caused the death → underbody marks and damage comparison
 - **Case law:** Supreme Court Decision 2010Do17506 (May 26, 2011) — late-night sloped alley; duty to slow down further and keep watch (reversed and remanded) [4] · Supreme Court Decision 2001Do5005 (Dec. 11, 2001) — successive running over following a preceding vehicle; causation and the following vehicle's duty of care [4] · Daegu District Court Decision 2022No2074 (May 23, 2023) — running over a victim lying between lanes (appeal to the Supreme Court) [4] · Supreme Court Decision 85Do833 (July 9, 1985) — exceptional situation ordinarily difficult to foresee (former Act) [4] · Busan District Court Decision 2025Godan3839 (Mar. 11, 2026) — running over a victim lying in a dark second lane under a bridge at night; insufficient proof of breach of the duty of care because of low-speed travel and other factors (acquitted) [6]
@@ -326,7 +326,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### C4 Personal mobility device (PM)
 
 - **Code:** vehicle type PM 09
-- **Disposition criteria:** Unlicensed (proviso subparagraph 7); intoxication (Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-11)
+- **Disposition criteria:** Unlicensed (proviso subparagraph 7); intoxication (Act on the Aggravated Punishment of Specific Crimes Article 5-11)
 - **Secure first:** Number of riders, device travel record, helmet
 - **Case law:** Supreme Court Decision 2022Do13430 (June 29, 2023) — "motorized bicycle" for dangerous driving causing injury includes an electric kickboard [4] · Supreme Court en banc Decision 2020Do16420 (Dec. 22, 2022) — punishment for drunk driving of an electric kickboard under the amended Act (reversed and remanded) [4]
 - **Related chapters:** 3, 5 · **Fault chart:** PM-1 onward
@@ -364,7 +364,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ### E1 Hit-and-run
 
-- **Code:** ⑬ hit-and-run · Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-3; Road Traffic Act Article 148 and Article 156 subparagraph 10
+- **Code:** ⑬ hit-and-run · Act on the Aggravated Punishment of Specific Crimes Article 5-3; Road Traffic Act Article 148 and Article 156 subparagraph 10
 - **Secure first:** Parts, paint, and glass left at the scene (Crime Scene Examination Handbook, Chapter 19); surrounding video
 - **Separating fact → evidence:** Identifying the offending vehicle → comparison of items left at the scene and damage (Chapters 4 and 7) / Possibility of awareness of the crash → impact size, sound, and vehicle damage
 - **Case law:** Supreme Court Decision 99Do5023 (Mar. 28, 2000) — meaning of "flight"; dolus eventualis awareness (reversed and remanded) [4] · Supreme Court Decision 2010Do1330 (Oct. 14, 2010) — requirements for flight [4] · Supreme Court Decision 2000Do2563 (Jan. 5, 2001) — leaving the scene and flight [4] · Supreme Court Decision 2001Do5369 (Jan. 11, 2002) — leaving without rescue after becoming aware of death or injury [4] · Supreme Court Decision 2007Do828 (Apr. 12, 2007) — necessity of rescue measures [4]
@@ -372,7 +372,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ### E2 Alcohol and drugs
 
-- **Code:** blood alcohol measurement value code · proviso subparagraph 8; Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-11
+- **Code:** blood alcohol measurement value code · proviso subparagraph 8; Act on the Aggravated Punishment of Specific Crimes Article 5-11
 - **Secure first:** Measurement record; record at the scene the three items in Investigation Rules Article 20(6) (amount drunk, crash circumstances, location, and damage, and behavior before and after the crash)
 - **Case law:** Supreme Court Decision 2017Do15519 (Jan. 25, 2018) — elements of dangerous driving causing death or injury (reversed and remanded) [4] · Seoul High Court Decision 2023No1673 (Nov. 24, 2023) — see A8 [4] · Changwon District Court Decision 2009Gojeong2 (May 21, 2009) — a "state in which normal driving is difficult" is not recognized from blood alcohol concentration alone; dangerous driving causing injury denied (fine of 2.5 million won) [4]
 - **Related chapters:** 1, 5
@@ -417,9 +417,9 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 
 ## References
 
-- [1] 경찰청 [Korean National Police Agency] (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center — Articles 20–21, Appendix 3.
-- [2] 「교통사고처리 특례법」(법률 제20634호, 2025. 6. 4. 시행) [Act on Special Cases Concerning the Settlement of Traffic Accidents (Act No. 20634, in force June 4, 2025)]. [National Law Information Center](https://www.law.go.kr/법령/교통사고처리특례법). Article 3(2) proviso.
+- [1] 경찰청 [Korean National Police Agency] (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center — Articles 20–21, Appendix 3.
+- [2] 「교통사고처리 특례법」(법률 제20634호, 2025. 6. 4. 시행) [Act on Special Cases Concerning the Settlement of Traffic Accidents (Act No. 20634, in force June 4, 2025)]. [Korean Law Information Center](https://www.law.go.kr/법령/교통사고처리특례법). Article 3(2) proviso.
 - [3] 손해보험협회 [General Insurance Association of Korea]. [자동차사고 과실비율 인정기준(2023. 6. 개정) [Fault Ratio Standards for Automobile Crashes (revised June 2023)]](https://accident.knia.or.kr). Fault Ratio Information Portal — chart numbers cited only as an index.
-- [4] 국가법령정보센터 판례 원문 [National Law Information Center, original case-law texts]. Each decision can be viewed at https://www.law.go.kr/판례/(사건번호). Some lower-court decisions are on case-law serial-number pages.
+- [4] 국가법령정보센터 판례 원문 [Korean Law Information Center, original case-law texts]. Each decision can be viewed at https://www.law.go.kr/판례/(사건번호). Some lower-court decisions are on case-law serial-number pages.
 - [5] 케이스노트 수록 판결서 전문 [CaseNote, full judgment texts]. Each decision can be viewed at https://casenote.kr/법원명/사건번호. Includes Constitutional Court decisions.
 - [6] 대법원 「전국법원 주요판결」과 각급 법원 「우리법원 주요판결」 게시 판결 요지·첨부 판결서 [Supreme Court "Major Decisions of Courts Nationwide" and each court's "Major Decisions of Our Court," posted judgment summaries and attached judgments]. Supreme Court website (https://www.scourt.go.kr) and each court's website — Busan District Court 2025Godan3839, Changwon District Court 2025Godan1906, Suwon District Court 2025Godan3872, Jeju District Court 2015Gojeong744, Ulsan District Court 2020Godan1154.

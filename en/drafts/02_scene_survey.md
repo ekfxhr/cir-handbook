@@ -18,7 +18,7 @@ A traffic crash scene disappears quickly. Vehicles are towed, the road is reopen
 - State the order of securing safety and recording evidence at a traffic crash scene.
 - Distinguish skid marks, yaw marks, tire prints, road-surface gouges and scratches, debris, and liquid marks.
 - Explain how to connect a tire mark to a vehicle.
-- Determine the crash point by the two-point and three-point methods and set measurement priorities.
+- Determine the point of impact by the two-point and three-point methods and set measurement priorities.
 - Make a scene diagram and photographs that conform to Korean regulations.
 
 ## Key principles
@@ -76,11 +76,11 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 - Connecting marks to a vehicle: compare tire condition, tire width, and track width with the mark, and look together at scuffing on the tire sidewall, tread pattern, and the vehicle's final position [2].
 
-### Step 4 — Determination of the crash point
+### Step 4 — Determination of the point of impact
 
 - A point related to the crash is indicated by setting two reference points (two-point method) or three reference points (three-point method) and measuring distances (Investigation Rules, Article 11(1)) [1].
 
-![Two-point and three-point methods: measuring distances to the crash point from two or three fixed reference points (numbers are examples)](../../fig41_two_three_point.svg)
+![Two-point and three-point methods: measuring distances to the point of impact from two or three fixed reference points (numbers are examples)](../../fig41_two_three_point.svg)
 
 - Investigate the following points and positional relationships by synthesizing the explanations of the parties and witnesses and the evidence (paragraph (2) of the same Article) [1].
 
@@ -118,10 +118,10 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 ### Step 6 — Diagram and photographs
 
 - For a Korean scene diagram drawn on the form in the Enforcement Rule of the Road Traffic Act, a scale of 1/400 is the principle. The scale may be changed according to the circumstances, but the scale and direction must always be indicated (Investigation Rules, Article 14(2)) [1].
-- Place the crash point in the center of the diagram and make the at-fault vehicle's direction of travel point up. Draw the movement path as a dotted line and the rest position as a solid line (paragraph (7) of the same Article) [1].
+- Place the point of impact in the center of the diagram and make the at-fault vehicle's direction of travel point up. Draw the movement path as a dotted line and the rest position as a solid line (paragraph (7) of the same Article) [1].
 - For point symbols, use 1, 2, 3 for the at-fault party's course and 가, 나, 다 for the victim's course (paragraph (5) of the same Article) [1]. The preparer writes rank and name and affixes a seal (paragraph (8) of the same Article) [1].
 
-![Korean scene diagram indication rules: crash point in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
+![Korean scene diagram indication rules: point of impact in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
 
 - The following must be photographed: the shape of the scene and the initial collision point and items left behind, vehicle damage, damage, forward sight distance to left and right, vehicle shape, skid marks and yaw marks, and blood, paint, glass fragments, and accessories (Investigation Rules, Article 15(1)) [1].
 - Because a scene is spread out widely, photograph it as a panorama (paragraph (2) of the same Article) [1]. Preserve digital photographs as unaltered originals and record the storage location [2]. For photography in general, see [Chapter 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) of the Crime Scene Examination Handbook.
@@ -189,7 +189,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 - [ ] Wrote all scene conditions in Article 10 of the Investigation Rules
 - [ ] Marked and measured the final rest positions of vehicles, motorcycles, pedestrians, and major debris
 - [ ] Recorded the type, start, end, length, and connected vehicle for each tire mark
-- [ ] Determined the crash point by the two-point or three-point method
+- [ ] Determined the point of impact by the two-point or three-point method
 - [ ] Kept the measurement order (evidence at risk → items to be moved → fixed facilities)
 - [ ] Wrote the scale, direction, and preparer on the diagram
 - [ ] Photographed all items in Article 15 of the Investigation Rules
@@ -203,7 +203,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 ## References
 
-- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center.
+- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center.
 - [2] California Commission on Peace Officer Standards and Training (2026). [Learning Domain 29: Traffic Collision Investigations, Version 5.0](https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_29-V5.0.pdf). POST Basic Course Workbook Series. pp. 2-16–2-31.
 - [3] James, W., McKinzie, S., Benson, W., Heise, C. (2015). [Crash Investigation and Reconstruction Technologies and Best Practices (FHWA-HOP-16-009)](https://rosap.ntl.bts.gov/view/dot/50639/dot_50639_DS1.pdf). U.S. Department of Transportation, Federal Highway Administration.
 - [4] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society.

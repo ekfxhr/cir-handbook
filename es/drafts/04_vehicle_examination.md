@@ -201,7 +201,7 @@ Si existe controversia sobre quién iba en el asiento del conductor, recolecte l
 
 ## Referencias
 
-- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center.
+- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center.
 - [2] California Commission on Peace Officer Standards and Training (2026). [Learning Domain 29: Traffic Collision Investigations, Version 5.0](https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_29-V5.0.pdf). POST Basic Course Workbook Series. pp. 2-18–2-21.
 - [3] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. Sección 2.2.3 (pp. 12–14), Sección 4 (pp. 26–36), Sección 5.2 (pp. 37–40).
 - [4] National Highway Traffic Safety Administration (2011). [NASS Analysis in Support of NHTSA's Frontal Small Overlap Program (DOT HS 811 522)](https://www.nhtsa.gov/node/21896). NHTSA. pp. 9–17.

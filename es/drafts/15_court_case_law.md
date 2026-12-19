@@ -171,12 +171,12 @@ Cuando exista una diferencia, identifique la causa en el siguiente orden:
 
 ## Referencias
 
-- [1] 형사소송법 [Criminal Procedure Act] (Act No. 22009, in force Oct. 2, 2026), Article 216(3), Article 221(2), Article 312(3) and (6), Article 313(1)–(3), Article 316(1), Article 318(1). [National Law Information Center](https://www.law.go.kr/법령/형사소송법).
-- [2] 경찰청 [Korean National Police Agency] (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center — Articles 14, 15, 16, and 19.
+- [1] 형사소송법 [Criminal Procedure Act] (Act No. 22009, in force Oct. 2, 2026), Article 216(3), Article 221(2), Article 312(3) and (6), Article 313(1)–(3), Article 316(1), Article 318(1). [Korean Law Information Center](https://www.law.go.kr/법령/형사소송법).
+- [2] 경찰청 [Korean National Police Agency] (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center — Articles 14, 15, 16, and 19.
 - [3] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Sección 1 (p. 6), Sección 3.1 (p. 15), Sección 4.3 (p. 27), Sección 6.3 (pp. 43–45).
-- [4] 대법원 1989. 3. 14. 선고 88도1399 판결 [Supreme Court Decision 88Do1399 (Mar. 14, 1989)]. [National Law Information Center](https://www.law.go.kr/판례/(88도1399)).
-- [5] 대법원 1989. 12. 26. 선고 89도1557 판결 [Supreme Court Decision 89Do1557 (Dec. 26, 1989)]. [National Law Information Center](https://www.law.go.kr/판례/(89도1557)).
-- [6] 대법원 2009. 3. 12. 선고 2008도8486 판결 [Supreme Court Decision 2008Do8486 (Mar. 12, 2009)]. [National Law Information Center](https://www.law.go.kr/판례/(2008도8486)).
-- [7] 대법원 2018. 2. 8. 선고 2017도14222 판결 [Supreme Court Decision 2017Do14222 (Feb. 8, 2018)]. [National Law Information Center](https://www.law.go.kr/판례/(2017도14222)).
-- [8] 대법원 2025. 6. 12. 선고 2025도1049 판결 [Supreme Court Decision 2025Do1049 (June 12, 2025)]. [National Law Information Center](https://www.law.go.kr/판례/(2025도1049)).
+- [4] 대법원 1989. 3. 14. 선고 88도1399 판결 [Supreme Court Decision 88Do1399 (Mar. 14, 1989)]. [Korean Law Information Center](https://www.law.go.kr/판례/(88도1399)).
+- [5] 대법원 1989. 12. 26. 선고 89도1557 판결 [Supreme Court Decision 89Do1557 (Dec. 26, 1989)]. [Korean Law Information Center](https://www.law.go.kr/판례/(89도1557)).
+- [6] 대법원 2009. 3. 12. 선고 2008도8486 판결 [Supreme Court Decision 2008Do8486 (Mar. 12, 2009)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2008도8486)).
+- [7] 대법원 2018. 2. 8. 선고 2017도14222 판결 [Supreme Court Decision 2017Do14222 (Feb. 8, 2018)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2017도14222)).
+- [8] 대법원 2025. 6. 12. 선고 2025도1049 판결 [Supreme Court Decision 2025Do1049 (June 12, 2025)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2025도1049)).
 - [9] 수원지방법원 2019. 10. 10. 선고 2018노7638 판결 [Suwon District Court Decision 2018No7638 (Oct. 10, 2019)]. [CaseNote judgment text](https://casenote.kr/수원지방법원/2018노7638).

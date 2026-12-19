@@ -161,7 +161,7 @@ The UK FSR notification (2024) requires the following for video speed estimation
 | Using the speed number on the dashcam image as the collision speed | There is GPS lag. Obtain it from fixed-point passing times [4] |
 | Trusting the frame rate as given in the file information | Check the actual storage interval [4] |
 | Obtaining video by recording a monitor with a mobile phone | Receive the original file [4] |
-| Using EDR wheel speed even over a sliding interval | Over sliding, locked, or airborne intervals it is not road speed [4] |
+| Using EDR wheel speed even over a sliding phase | Over sliding, locked, or airborne intervals it is not road speed [4] |
 | Drawing a conclusion from a single record | Check it against damage, marks, and video |
 | Writing video speed as a single value | Write the uncertainty as a range [5] |
 
@@ -183,13 +183,13 @@ The UK FSR notification (2024) requires the following for video speed estimation
 
 ## References
 
-- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center.
-- [2] 「자동차관리법」(법률 제21817호, 2026. 12. 17. 시행) [Motor Vehicle Management Act (Act No. 21817, effective Dec. 17, 2026)]. [National Law Information Center](https://www.law.go.kr/법령/자동차관리법). Article 29-3.
+- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center.
+- [2] 「자동차관리법」(법률 제21817호, 2026. 12. 17. 시행) [Motor Vehicle Management Act (Act No. 21817, effective Dec. 17, 2026)]. [Korean Law Information Center](https://www.law.go.kr/법령/자동차관리법). Article 29-3.
 - [3] NHTSA. [49 CFR Part 563 — Event Data Recorders](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-563). eCFR.
 - [4] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. Appendix A (pp. 49–57).
 - [5] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.
 - [6] NHTSA (2024). [Event Data Recorders, Final Rule, 89 FR 102810](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29862.htm). Federal Register.
 - [7] NHTSA (2026). [Event Data Recorders, Final Rule (phase-in), Docket NHTSA-2025-0050](https://www.govinfo.gov/content/pkg/FR-2026-05-18/html/2026-09849.htm). Federal Register 91(95).
 - [8] Institute of Police Technology and Management. [ACTAR Approved Training at IPTM](https://iptm.unf.edu/ACTAR.html). University of North Florida.
-- [9] 「도로교통법 시행령」(대통령령 제36881호, 2026. 12. 3. 시행) [Enforcement Decree of the Road Traffic Act (Presidential Decree No. 36881, effective Dec. 3, 2026)]. [National Law Information Center](https://www.law.go.kr/법령/도로교통법시행령). Article 32.
+- [9] 「도로교통법 시행령」(대통령령 제36881호, 2026. 12. 3. 시행) [Enforcement Decree of the Road Traffic Act (Presidential Decree No. 36881, effective Dec. 3, 2026)]. [Korean Law Information Center](https://www.law.go.kr/법령/도로교통법시행령). Article 32.
 - [10] SWGDE (2025). [Best Practices for Maintaining the Integrity of Imagery, 17-I-001-1.1](https://www.swgde.org/wp-content/uploads/2025/03/2025-03-03-Best-Practices-for-Maintaining-the-Integrity-of-Imagery-17-I-001-1.1.pdf). SWGDE.

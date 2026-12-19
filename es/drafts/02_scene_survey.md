@@ -123,7 +123,7 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 
 ![Korean scene diagram indication rules: crash point in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
 
-- Debe fotografiarse lo siguiente: la configuración del lugar de los hechos y el punto de colisión inicial y objetos abandonados, los daños del vehículo, los daños materiales, la distancia de visibilidad hacia adelante a izquierda y derecha, la forma del vehículo, las huellas de frenado y huellas de derrape, y la sangre, pintura, fragmentos de vidrio y accesorios (Reglamento de Investigación, Artículo 15(1)) [1].
+- Debe fotografiarse lo siguiente: la configuración del lugar de los hechos y el punto de impacto inicial y objetos abandonados, los daños del vehículo, los daños materiales, la distancia de visibilidad hacia adelante a izquierda y derecha, la forma del vehículo, las huellas de frenado y huellas de derrape, y la sangre, pintura, fragmentos de vidrio y accesorios (Reglamento de Investigación, Artículo 15(1)) [1].
 - Dado que un lugar de los hechos se extiende ampliamente, fotografíelo de forma panorámica (párrafo (2) del mismo Artículo) [1]. Conserve las fotografías digitales como originales inalterados y registre la ubicación de almacenamiento [2]. Para fotografía en general, véase el [Capítulo 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) del *Crime Scene Examination Handbook*.
 
 ### Paso 7 — Indicios
@@ -177,7 +177,7 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 | Error | Enfoque correcto |
 |---|---|
 | Remolcar primero los vehículos y buscar huellas después | Marcar y medir primero las posiciones finales de descanso y las huellas perecederas |
-| Determinar como punto de colisión el lugar con más escombros | Los escombros son un indicador débil. Evaluar junto con cambios en surcos, rayaduras y huellas de neumáticos [2] |
+| Determinar como punto de impacto el lugar con más escombros | Los escombros son un indicador débil. Evaluar junto con cambios en surcos, rayaduras y huellas de neumáticos [2] |
 | No vincular una huella de neumático a un vehículo | Consignar el fundamento de la vinculación a partir del ancho, el ancho de vía (trocha), el patrón de la banda de rodamiento y la posición del vehículo [2] |
 | Medir solo la longitud de una huella de derrape como si fuera un frenado recto | Para una curva, medir la cuerda y la flecha (ordenada media) (Capítulo 10) |
 | Elaborar un diagrama sin escala ni dirección | Indicar siempre la escala y la dirección (Artículo 14) [1] |
@@ -203,7 +203,7 @@ Las normas coreanas prescriben los aspectos que el investigador de accidentes de
 
 ## Referencias
 
-- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). National Law Information Center.
+- [1] Korean National Police Agency (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026; unofficial translation)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). Korean Law Information Center.
 - [2] California Commission on Peace Officer Standards and Training (2026). [Learning Domain 29: Traffic Collision Investigations, Version 5.0](https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_29-V5.0.pdf). POST Basic Course Workbook Series. pp. 2-16–2-31.
 - [3] James, W., McKinzie, S., Benson, W., Heise, C. (2015). [Crash Investigation and Reconstruction Technologies and Best Practices (FHWA-HOP-16-009)](https://rosap.ntl.bts.gov/view/dot/50639/dot_50639_DS1.pdf). U.S. Department of Transportation, Federal Highway Administration.
 - [4] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society.

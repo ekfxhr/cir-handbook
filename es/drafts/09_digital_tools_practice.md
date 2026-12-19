@@ -35,7 +35,7 @@ Las herramientas de investigación de accidentes de tránsito se han ampliado de
 |---|---|---|
 | Equipo de investigación (Artículo 3) | Preparar equipos de medición como cintas métricas, ruedas de medición y alcoholímetros, cámara apta para fotografía nocturna, lámparas de señalización de escena y similares [1] | Equipos de topografía, drones y escáneres no figuran por separado en la lista del Reglamento. Al usarlos, anote nombre del equipo, versión y estado de calibración en el expediente |
 | Fijación del punto de impacto (Artículo 11(1)) | Método de dos puntos, midiendo la distancia desde dos puntos de origen al punto requerido, y método de tres puntos, midiendo desde tres puntos de origen [1] | Una estación total y el GNSS responden al mismo principio de medir distancia y dirección desde puntos de referencia. Conserve posiciones y nombres de los puntos de origen (referencia) |
-| Puntos a confirmar (Artículo 11(2)) | Trayectoria, punto de posible descubrimiento, punto de reconocimiento del peligro y medidas de emergencia, punto de colisión, punto de caída, posición de testigos, huellas de neumáticos, etc. [1] | Asigne un nombre a cada punto y use el mismo nombre en la bitácora de medición y en el diagrama |
+| Puntos a confirmar (Artículo 11(2)) | Trayectoria, punto de posible descubrimiento, punto de reconocimiento del peligro y medidas de emergencia, punto de impacto, punto de caída, posición de testigos, huellas de neumáticos, etc. [1] | Asigne un nombre a cada punto y use el mismo nombre en la bitácora de medición y en el diagrama |
 | Diagrama del lugar de los hechos (Artículo 14) | Vista en planta a escala 1:400 por principio, vista tridimensional si es necesario, indicación de dirección, puntos de trayectoria del infractor 1, 2 y 3, puntos de trayectoria de la víctima Ga, Na y Da, puntos en movimiento con línea punteada y puntos detenidos con línea continua, rango y nombre de quien elabora [1] | Un diagrama digital también utiliza escala, dirección y símbolos bajo las mismas reglas. Un modelo 3D corresponde a una vista tridimensional |
 | Sistema de investigación en el lugar de los hechos (Artículo 4-2) | El agente de policía despachado al lugar ingresa, mediante teléfono móvil de servicio, los datos de preparación del diagrama y fotografías, vinculado al Sistema de Gestión de Trabajo de Policía de Tránsito (TCS) [1] | Conserve también como originales las fotografías y diagramas tomados con teléfono móvil y registre la hora de ingreso |
 
@@ -108,7 +108,7 @@ Las herramientas de investigación de accidentes de tránsito se han ampliado de
 ## 7. Práctica 5 — conexión con cálculo y simulación
 
 - Ingrese los valores de las Prácticas 1–4 en la Calculadora de reconstrucción del laboratorio de práctica. Para un valor con rango, ingrese tanto el mínimo como el máximo (Capítulo 10).
-- Los valores ingresados en el Simulador de colisiones (masa, punto de colisión, posición final) se toman de la bitácora de medición, y se registra la diferencia entre el resultado de simulación y los valores medidos (Capítulo 12).
+- Los valores ingresados en el Simulador de colisiones (masa, punto de impacto, posición final) se toman de la bitácora de medición, y se registra la diferencia entre el resultado de simulación y los valores medidos (Capítulo 12).
 - Al finalizar, verifique que el mismo valor sea idéntico en la bitácora de medición, diagrama, tabla de cálculo e informe.
 
 ## Uso del laboratorio de práctica
@@ -121,7 +121,7 @@ Las herramientas de investigación de accidentes de tránsito se han ampliado de
 **P.** El diagrama del testigo se elaboró a partir de fotografías con dron; ¿cómo conoce su exactitud?
 **R.** Medí por separado con cinta métrica y estación total cinco puntos de control no utilizados en el procesamiento y los comparé. La raíz del error cuadrático medio en planta fue de unos 3 cm y en altura de unos 6 cm. Una distancia usada para la conclusión, como la longitud de una huella, la volví a medir con cinta métrica y confirmé que coincidía.
 
-**P.** ¿El punto de colisión del diagrama es medido o estimado?
+**P.** ¿El punto de impacto del diagrama es medido o estimado?
 **R.** Es estimado. En el diagrama, los puntos medidos se trazaron con símbolos de línea continua y los estimados con símbolos distintos, y los fundamentos de estimación (inicio de escombros, posición del surco) figuran en la leyenda y en la tabla de cálculo del apéndice.
 
 **P.** Si otra persona procesa el mismo material, ¿saldrá el mismo resultado?
@@ -180,7 +180,7 @@ Las herramientas de investigación de accidentes de tránsito se han ampliado de
 
 ## Referencias
 
-- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. National Law Information Center — Articles 3, 4-2, 11, and 14.
+- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. Korean Law Information Center — Articles 3, 4-2, 11, and 14.
 - [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — diseño del ensayo, tablas 3 y 5–7. Los valores del escáner láser provienen del resumen del estudio previo citado por este artículo, Kamnik, Nekrep Perc y Topolšek (2020, Accident Analysis & Prevention 135, 105391, doi:10.1016/j.aap.2019.105391). Pérez et al. citan este estudio como «4–6 mm», pero el resumen original informa una diferencia absoluta media de hasta 6 cm respecto de las mediciones policiales, y de hasta 17 cm en la nube de puntos más gruesa.
 - [3] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf) [Measurement uncertainty in vehicle crash analysis]. 대한교통학회지 28(3), 119–130쪽.
 - [4] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.

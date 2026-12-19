@@ -169,12 +169,12 @@ Si una persona resulta lesionada en una misma colisión depende, más que de la 
 
 ## Referencias
 
-- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. National Law Information Center — Article 21.
-- [2] 보험사기방지 특별법(법률 제21066호, 2025. 10. 1. 시행) 제2조 제1호 [Special Act on Prevention of Insurance Fraud (Act No. 21066, in force Oct. 1, 2025), Article 2(1)]. [National Law Information Center](https://www.law.go.kr/법령/보험사기방지특별법).
+- [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙) [Korean National Police Agency (2026). Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]. Korean Law Information Center — Article 21.
+- [2] 보험사기방지 특별법(법률 제21066호, 2025. 10. 1. 시행) 제2조 제1호 [Special Act on Prevention of Insurance Fraud (Act No. 21066, in force Oct. 1, 2025), Article 2(1)]. [Korean Law Information Center](https://www.law.go.kr/법령/보험사기방지특별법).
 - [3] 서울지방경찰청 (2015). 교통범죄수사매뉴얼(내부 자료) [Seoul Metropolitan Police Agency (2015). Traffic Crime Criminal Investigation Manual (internal material)]. 서울지방경찰청 [Seoul Metropolitan Police Agency] — 「보험사기 여부의 판단」(127쪽 이하) ["Judging whether insurance fraud occurred" (p. 127 et seq.)].
 - [4] 류종익 (2021). [블랙박스 영상에서 고의충돌 차량 운전자의 차량 제어 특성 고찰](https://scholar.kyobobook.co.kr/article/detail/4010028381447) [A study of vehicle-control characteristics of drivers of deliberately colliding vehicles in dashcam video]. 안전문화연구 11, 65–74쪽. doi:10.52902/kjsc.2021.11.65 — abstract.
 - [5] 김명주, 윤일수 (2019). [저속 추돌사고에서 목 상해 조건에 대한 연구](https://koreascience.kr/article/JAKO201914456457859.page) [A study of neck-injury conditions in low-speed rear-end crashes]. 한국ITS학회논문지 18(2), 58–76쪽. doi:10.12815/kits.2019.18.2.58 — abstract.
-- [6] 대법원 2011. 2. 24. 선고 2010도17512 판결 [Supreme Court Decision 2010Do17512 (Feb. 24, 2011)]. [National Law Information Center](https://www.law.go.kr/판례/(2010도17512)).
-- [7] 대법원 2010. 2. 25. 선고 2009도14263 판결 [Supreme Court Decision 2009Do14263 (Feb. 25, 2010)]. [National Law Information Center](https://www.law.go.kr/판례/(2009도14263)).
+- [6] 대법원 2011. 2. 24. 선고 2010도17512 판결 [Supreme Court Decision 2010Do17512 (Feb. 24, 2011)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2010도17512)).
+- [7] 대법원 2010. 2. 25. 선고 2009도14263 판결 [Supreme Court Decision 2009Do14263 (Feb. 25, 2010)]. [Korean Law Information Center](https://www.law.go.kr/판례/(2009도14263)).
 - [8] 수원지방법원 평택지원 2022. 8. 24. 선고 2022고단874 판결 [Suwon District Court, Pyeongtaek Branch Decision 2022Godan874 (Aug. 24, 2022)]. [CaseNote judgment text](https://casenote.kr/수원지방법원평택지원/2022고단874).
 - [9] 이규성 (2019). [보험사기 유형에 따른 방지 대책](https://www.kiri.or.kr/report/downloadFile.do?docId=285) [Prevention measures by type of insurance fraud]. 보험연구원 글로벌 이슈(2019. 11. 11.), 12쪽 [Korea Insurance Research Institute, Global Issue (Nov. 11, 2019), p. 12].
