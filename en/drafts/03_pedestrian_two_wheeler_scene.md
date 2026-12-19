@@ -360,6 +360,11 @@ In large-vehicle crashes, the key points are problems arising from the long, hig
 | Throw-distance standard | No published Korean standard; "throw distance" (jeondogeori) in journal articles | Point of impact → final center-of-mass position [4] | Training by institution (Chapter 1) |
 | Motorcycle sliding deceleration | No published Korean standard | On-site drag test recommended [4] | Many SAE test papers [11] |
 
+### Which standard to follow
+
+- **Throw distance.** Korea has no public standard, and journal papers use the term "jeondo geori" (projection distance). The U.K. primer defines it as the distance from the point of impact to the final rest position of the pedestrian's centre of gravity, not to where the pedestrian first lands [4]. The risk this definition guards against is mixing the first landing point and the final position and putting the value into a speed formula built on a different definition. Follow the U.K. standard, whose definition is explicit. If the first landing point was found, record it separately, and check which definition the formula used was built on (Chapter 11).
+- **Motorcycle sliding deceleration.** Korea has no public standard. The U.K. primer recommends a drag test at the scene [4], and the United States has many SAE test papers [11]. Using a value obtained on a different road surface or vehicle type unchanged makes the speed wrong. A scene test on the same surface is better. If a test cannot be done, use the test-paper values as a range and record how the surface and vehicle type differ.
+
 ## Common mistakes
 
 | Mistake | Correction |

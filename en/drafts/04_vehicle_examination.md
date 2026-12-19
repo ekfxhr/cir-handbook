@@ -157,6 +157,11 @@ If there is a dispute over who was in the driver's seat, collect the following e
 | Crush measurement | No published Korean standard | NHTSA six-point measurement [4] | Requires a repeatable measurement procedure and expression as a range [3] |
 | Identifying the driver | No published Korean standard | Case studies of airbag traces [5] | Correspondence between injuries and interior damage [3] |
 
+### Which standard to follow
+
+- **Crush measurement.** Korea has no public standard. NHTSA in the United States uses a six-point measurement method [4], and the U.K. primer requires a repeatable measurement procedure and statement of a range [3]. The two standards complement each other. The six-point method fixes the measurement locations so that another person can measure the same places, and repeated measurement with a stated range guards against treating a single measurement as a definite value. Measure by the NHTSA six-point method, repeat the measurements as the U.K. primer requires, and record a range.
+- **Identifying the driver.** Korea has no public standard. U.S. case studies deal with airbag marks [5], and the U.K. primer with matching injuries to interior damage [3]. Deciding the driver from one kind of trace alone carries a high risk of error. Compare the two methods together, and record any inconsistency between them.
+
 ## Common mistakes
 
 | Mistake | Correction |

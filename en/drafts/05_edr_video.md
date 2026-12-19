@@ -125,6 +125,11 @@ The UK FSR notification (2024) requires the following for video speed estimation
 | Video speed estimation | No published Korean standard | — | Activity subject to the Code of Practice; ISO/IEC 17025 accreditation, validation, uncertainty, and review [5] |
 | Training | No published Korean standard | EDR Level I and II, tool technician, and video motion analysis courses [8] | — |
 
+### Which standard to follow
+
+- **EDR.** The Korean Motor Vehicle Management Act covers installation, notice, provision of information, and retrieval tools [2], and 49 CFR Part 563 in the United States sets the recorded data elements and format [3]. The two standards deal with different stages and do not conflict. Follow Korean legal procedure for obtaining and providing the data, and when reading recorded values, check the Part 563 element definitions (recording interval and range) and interpret the values accordingly.
+- **Video speed estimation.** Korea has no public standard. The United Kingdom brings this activity under its Code of Practice and requires 17025 accreditation, method validation, uncertainty, and review [5]. The risk these requirements guard against is producing a single speed value while hiding errors arising from frame intervals and lens distortion. Follow the U.K. standard: validate the method in advance, state the result as a range, and have another person recalculate from the same material.
+
 ## Common mistakes
 
 | Mistake | Correction |
