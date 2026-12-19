@@ -83,7 +83,7 @@ markdown_extensions:
 
 extra:
   # 언어판 공개 스위치(이 값 하나): 비어 있으면 한국어판만 빌드·배포한다. 예: [en] 또는 [en, es]
-  langs_on: []
+  langs_on: [en]
   this_lang: ko
   lang_base:
     ko: https://ekfxhr.github.io/cir-handbook/

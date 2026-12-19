@@ -18,7 +18,13 @@
   <meta name="claude:search" content="MoM(Manual of Manuals) · 교통사고 조사·재구성 핸드북 웹판입니다. 현장 조사·차량 감식·EDR·영상·재구성·법정을 Part별로 읽고, 브라우저 연습 시뮬레이터로 실습한다. MoM 시리즈와 같은 문서형 디자인.">
 {% endblock %}
 {% block announce %}
+  {%- if config.extra.this_lang == 'en' %}
+  <p class="mom-notice">This site and book are the author's personal work and are protected by copyright. <strong>Review edition:</strong> this English translation has been checked against the Korean original, and a final native-speaker review is in progress.</p>
+  {%- elif config.extra.this_lang == 'es' %}
+  <p class="mom-notice">Este sitio y el libro son obra personal del autor y están protegidos por derechos de autor. <strong>Edición de revisión:</strong> esta traducción al español está en revisión.</p>
+  {%- else %}
   <p class="mom-notice">이 사이트와 책은 저자 개인의 저작물이며 저작권법에 의해 보호받습니다.</p>
+  {%- endif %}
 {% endblock %}
 {% block content %}
   {% if page.meta.chap %}
