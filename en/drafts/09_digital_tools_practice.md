@@ -3,7 +3,7 @@ title: "Digital Analysis Tools in Practice — Surveying, Diagrams, Video, and E
 lang: en
 status: 검토 중
 source_file: source/drafts/09_digital_tools_practice.md
-source_commit: c88d20a
+source_commit: 0c2d955
 draft: 외부 초안 1차(2026-12-19)
 ---
 
