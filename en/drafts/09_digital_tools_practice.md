@@ -134,6 +134,11 @@ The tools of traffic crash investigation have widened from tape measures and cha
 | Method validation | No public criterion | Method validation and writing its state required; notification on estimating vehicle speed from video [4] [5] | By agency and certification criterion |
 | Research and development | Research on an artificial-intelligence-based traffic crash analysis system begun (2025, Police Lab 3.0) [7] | — | — |
 
+### Which standard to follow
+
+- **Measurement method.** The Korean rules set the two-point and three-point methods and the 1/400 diagram principle [1], and the U.S. material recommends a total station or laser scanning for measuring curved marks [9]. The Korean rules guard against being unable to find the same point again; the U.S. recommendation guards against the error of measuring a curve with a tape. Where tape error is large, as with curved marks, measuring with equipment is better. Extract the two-point distances of key points from the coordinates captured by the equipment, record them, and print the diagram at 1/400, and both standards are met.
+- **Method validation.** Korea has no public standard. The United Kingdom requires that methods be validated and that their validation status be stated [4] [5]. The error of a result from an unvalidated tool is unknown. Follow the U.K. standard: before using new equipment or software, test it on an object of known distance, and record the result and the tool's name and version in the report.
+
 ## Common mistakes
 
 | Mistake | Correct practice |

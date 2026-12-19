@@ -235,6 +235,11 @@ This example was created for this book.
 | Method validation | By institution | Validation expected before use in a case [14] | No public standard |
 | Road control | By institution | — | Road Traffic Act, Article 6 [16] |
 
+### Which standard to follow
+
+- **Method validation.** Korea has no public standard. The U.K. Forensic Science Regulator expects every method used in criminal justice to be validated before it is used in casework [14]. The error of the results of an unvalidated test method is unknown. Follow the U.K. standard: when planning a reconstruction test, keep the results of repeating the method under the same conditions together with its uncertainty.
+- **Road control.** In Korea, control is carried out under Article 6 of the Road Traffic Act [16]. Because preventing injury during the test comes first, first follow the procedure for prohibition or restriction of passage by the provincial or metropolitan police chief (Step 5).
+
 ## Common mistakes
 
 - Doing "crash reconstruction" without a question.

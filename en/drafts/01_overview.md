@@ -147,6 +147,11 @@ The scope this book deals with is investigation that establishes the facts of a 
 | Individual accreditation | Road Traffic Accident Appraiser (officially recognized national private qualification) [7] | ACTAR examination and 5-year continuing education [11] [12] | — |
 | Quality requirements | No public Korean standard | By agency | Estimating vehicle speed from video requires 17025 accreditation [15]; collision investigation as a whole is outside the application of the Code [14] |
 
+### Which standard to follow
+
+- **Staged training.** Korea has KoROAD's basic and analysis courses, but no public sequence or mandatory requirements [18]. U.S. training institutions make each course a prerequisite for the next, so that trainees progress only in the order at-scene investigation → advanced investigation → reconstruction [8] [10] [16]. A fixed sequence guards against doing reconstruction calculations before learning scene measurement. Individuals can take the Korean courses in the order basic → analysis and follow this book's Foundation · Practitioner · Advanced levels (Section 4) alongside them. Agency-level course requirements are covered in Chapter 16, Section 5.
+- **Quality requirements.** Korea has no public standard. The United Kingdom requires 17025 accreditation for video speed estimation [15]. For activities that produce numerical results, follow the U.K. standard (method validation, statement of a range, review) (Chapters 5 and 14).
+
 ## Common mistakes
 
 | Mistake | Correct approach |

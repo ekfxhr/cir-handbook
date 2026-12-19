@@ -125,6 +125,11 @@ Crash reconstruction establishes physically how a vehicle moved (Chapter 10). Bu
 | Reaction time standard | Road design 2.5 seconds (signalized intersection 1.0 second, unsignalized intersection 2.0 seconds) [2], court decision example 0.7–1.0 seconds [8] | No table of representative values, range of 0.5–3.5 seconds cited [1] | Road design AASHTO 2.5 seconds [2] |
 | Legal judgment | Avoidability and causation judged from examination results [7] [8] | Expert states range and basis [1] | By institution and court |
 
+### Which standard to follow
+
+- **Reaction time.** Korean road design uses 2.5 seconds (1.0 second at signalized intersections, 2.0 seconds at unsignalized intersections) [2], and there are decisions that used 0.7–1.0 second [8]. The U.K. primer gives no table of representative values and cites a range of 0.5 to 3.5 seconds or more [1]. Design values are set generously to cover most drivers, so using one unchanged as the reaction time of the driver in a particular case risks misjudging avoidability. The U.K. approach of using a range rather than a single value is better. Use the design value and the values in decisions as end points of the range or as comparison values, and record which value was chosen for this case and why, with the grounds.
+- **Legal judgment.** Korean courts judge avoidability and causation on the basis of expert results [7] [8]. The U.K. primer asks experts to state a range and its grounds [1]. The two standards do not conflict: expert results given as a range with grounds become material on which the court can judge.
+
 ## Common mistakes
 
 | Mistake | Correct approach |

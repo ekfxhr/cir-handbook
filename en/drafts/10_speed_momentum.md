@@ -305,6 +305,10 @@ Walking speeds organized in the primer for courts in the United Kingdom (m/s, 15
 | Speed notation | No public Korean criterion | Move from minimum speed to best estimate; notation as a range [1] | By agency |
 | Reconstruction education and certification | Traffic crash reconstruction and vehicle kinematics in the subjects of the Road Traffic Accident Appraiser (KoROAD-administered national certificate) examination (Chapter 1) | Police investigator qualifications (UCPD, etc.) [1] | Reconstruction 80-hour course, ACTAR examination (Chapter 1) |
 
+### Which standard to follow
+
+- **Speed statement.** Korea has no public standard. The United Kingdom is moving from the minimum speed traditionally reported by police to the best estimate, with results written as a range [1]. Writing only the minimum speed does not disadvantage the defendant in criminal proceedings, but when avoidability or fault ratio is assessed it risks being read as a value lower than the actual one. Writing a range is better. State the best estimate together with the range, and where a minimum speed is needed, state the lower end of the range explicitly, meeting both standards.
+
 ## Common mistakes
 
 | Mistake | Correct practice |

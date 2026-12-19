@@ -108,6 +108,10 @@ In traffic crash reconstruction, computers are used in three ways: calculation (
 | Guidance | No public standard. Korean reliability studies [5] [7] | Primer for courts summarizes simulation limits, validation, and disclosure of default values [1] |
 | Research | Studies comparing with actual measurement [5] [7], pedestrian multibody model study [6] | Citation of staged collision validation studies [1] |
 
+### Which standard to follow
+
+- **Guidance.** Korea has no public standard but has reliability studies [5] [7]. The U.K. primer for courts sets out the limits of simulation, validation, and disclosure of default values [1]. The risk the U.K. primer guards against is producing a desired result by changing default values or fitting inputs without that fact becoming visible. Follow the U.K. standard: record in the report the program name and version, the default values changed and why, and the results of a sensitivity analysis in which input values were varied.
+
 ## Common mistakes
 
 | Mistake | Correct approach |

@@ -136,6 +136,12 @@ Suppose the pedestrian is launched at speed v and angle θ, lands at the same he
 | Expression of results | No public standard | Expressed as a range (for example, ±5 mph) [1] |
 | Korean and local data | Korean crash regression equations (pedestrian and bicycle) [3] [4], human body–road surface friction experiment [5] | Citation of tests and research [1] |
 
+### Which standard to follow
+
+- **Definition of throw distance.** Korean studies differ in their definitions [2] [3], and the U.K. primer defines it as the distance from the point of impact to the final rest position of the centre of gravity [1]. Putting a value measured under one definition into a formula built on another makes the speed wrong. Measure according to the U.K. standard, whose definition is explicit, and when using a Korean regression, select the value again to match the definition on which that formula was built.
+- **Statement of results.** Korea has no public standard. The U.K. primer writes results as a range [1]. Follow range statement.
+- **Korean and local data.** Korean crash regressions [3] [4] and human body–road friction experiments [5] reflect Korean vehicle types and road surfaces. The foreign tests cited by the U.K. primer [1] may involve different vehicle types and surfaces. If the crash falls within the definition and data range of the Korean data, use the Korean formula first; if it falls outside, use a foreign formula and state the reason. Calculating with both formulas and showing the overlapping range makes the result more robust.
+
 ## Common mistakes
 
 | Mistake | Correct approach |
