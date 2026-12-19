@@ -43,7 +43,7 @@ La reconstrucción de accidentes conecta mediante leyes físicas las huellas, ve
 | g | Aceleración gravitacional 9.81 | m/s² |
 | a | Desaceleración = μg | m/s² |
 
-- km/h = m/s × 3.6. Calcule en m/s y convierta solo el resultado a km/h.
+- v (km/h) = 3.6 × v (m/s). Calcule en m/s y convierta solo el resultado a km/h. Las desaceleraciones expresadas como múltiplos de g (como 0.865 g) equivalen al factor de arrastre en una vía horizontal.
 
 ## 2. Obtención del coeficiente de fricción
 
@@ -219,7 +219,7 @@ Cálculo (ecuaciones básicas de geometría y mecánica):
 
 ### Velocidad de marcha — valor de entrada para el análisis tiempo–distancia
 
-Velocidades de marcha organizadas en la guía británica para tribunales (m/s, percentiles 15, 50 y 85) [1]
+Velocidades de marcha organizadas en la guía británica para tribunales (m/s; percentiles 15, 50 y 85; para los 3 años la guía solo da un intervalo) [1]
 
 | Sujeto | Caminando | Trotando | Corriendo |
 |---|---|---|---|
