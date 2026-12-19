@@ -3,7 +3,7 @@ title: "Crash Reconstruction — Speed, Time, and Distance Calculations"
 lang: en
 status: 검토 중
 source_file: source/drafts/10_speed_momentum.md
-source_commit: 510e5c6
+source_commit: a796c1d
 draft: 외부 초안 1차(2026-12-19)
 ---
 

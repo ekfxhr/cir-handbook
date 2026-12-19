@@ -3,7 +3,7 @@ title: "Human Factors — Perception, Reaction, and Visibility"
 lang: en
 status: 검토 중
 source_file: source/drafts/13_human_factors.md
-source_commit: 510e5c6
+source_commit: a796c1d
 draft: 외부 초안 1차(2026-12-19)
 ---
 
