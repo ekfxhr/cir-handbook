@@ -78,7 +78,7 @@ The need for measures is considered together with what the driver actually did a
 
 > In most cases, it can be judged that rescue measures were not needed only if the defendant, by talking directly with the victim, gave the victim an opportunity to state pain, or at least stopped and checked the victim's condition with the defendant's own eyes; if that was not done, it must not readily be judged that rescue measures were not needed.
 >
-> — Supreme Court Decision 2010Do1330 (Oct. 14, 2010), reasons [5]
+> — Supreme Court Decision 2010Do1330 (Oct. 14, 2010), reasons (unofficial translation) [5]
 
 The investigator leaves the facts used in this judgment as physical evidence.
 

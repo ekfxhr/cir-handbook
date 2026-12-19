@@ -289,7 +289,7 @@ Walking speeds organized in the primer for courts in the United Kingdom (m/s, 15
 | Suwon District Court Decision 2018No7638 (Oct. 10, 2019) [8] | Pedestrian jaywalking at night; avoidability for a motorcycle driver | Citing about 16.93 m from the start of the straight section to collision, general perception-reaction time, and braking distance, the court considered it difficult to assert avoidance even if the speed limit had been observed, reversed the lower-court judgment, and pronounced acquittal |
 
 > Unless there are circumstances such as that, if the driver had proceeded observing the speed limit, the driver could have avoided the collision after discovering the victim … a substantial causal relationship cannot be considered to exist.
-> — Part of the summary of Supreme Court Decision 2025Do1049 [7]
+> — Part of the summary of Supreme Court Decision 2025Do1049 (unofficial translation) [7]
 
 - Both decisions asked not "did the driver speed?" but "if it had been the speed limit, would the result have differed?" This is the reason the stopping-distance calculation in this chapter (Sections 3 and 8) must be done at both the actual speed and the speed limit and submitted together. For the grounds for reaction-time assumptions and the point at which perception was possible, follow Chapter 13.
 

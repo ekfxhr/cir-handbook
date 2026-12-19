@@ -51,7 +51,7 @@ The Supreme Court regarded an on-site investigation conducted without a warrant 
 
 > Photographs reenacting the circumstances at the time of the crash in accordance with a confession made by the defendant, who had been a suspect, in the presence of a judicial police assistant, and an on-site investigation report prepared by the judicial police assistant consisting of the contents of that statement, cannot be used as material for finding the facts of the crime so long as the defendant denies all of the circumstances of that reenactment of the offense in open court.
 >
-> — Supreme Court Decision 89Do1557 (Dec. 26, 1989), summary of holding (a) [5]
+> — Supreme Court Decision 89Do1557 (Dec. 26, 1989), summary of holding (a) (unofficial translation) [5]
 
 This was a case in which a truck struck a motorcycle while overtaking it [5]. Photographs reenacted according to the suspect's explanation share the fate of the suspect's statement. Establish the point of impact and paths of travel with evidence independent of statements, such as tire marks, debris distribution, damage pairing (matching contact damage) (Chapters 2 and 4), and video and EDR data (Chapter 5).
 
