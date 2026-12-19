@@ -83,7 +83,7 @@ En la reconstrucción de accidentes de tránsito, las computadoras se utilizan d
 ## 5. Animación y tribunal
 
 - La animación se usa para responder preguntas de «¿qué pasaría si…?», pero existe el riesgo de mostrar una escena que viole las leyes de la física [1]. Indique si se basa en resultados de simulación o si se creó solo como ilustración.
-- Puede utilizarse para mostrar un rango, como el intervalo temporal en que un peatón se vuelve progresivamente visible [1]. No haga que una sola escena parezca un «hecho».
+- Puede utilizarse para mostrar un rango, como el intervalo temporal en que un peatón se vuelve progresivamente visible [1]. No haga que una sola escena parezca un «hecho». Al mostrar una pantalla, indique que la escena es una combinación dentro del rango de resultados y presente junto a ella los rangos de entrada y el rango de resultados.
 
 ## Uso del laboratorio de práctica
 

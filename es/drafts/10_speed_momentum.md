@@ -154,6 +154,7 @@ Cálculo (ecuaciones básicas de geometría y mecánica):
 - Cuerda C = 30.0 m, flecha M = 1.50 m → R = 900 ÷ 12 + 0.75 = 75.75 m.
 - μ = 0.70 → v = √(0.70 × 9.81 × 75.75) = 22.8 m/s ≈ 82.1 km/h.
 - Aplicando la incertidumbre de -13.5%–+10% resultan unos 71–90 km/h [1]. Redacte la conclusión como este rango.
+- Si el rango abarca un umbral de decisión (por ejemplo, más de 20 km/h sobre el límite de velocidad), no afirme que se superó ni que no se superó; informe juntos el rango y el umbral. Afirme que se superó solo cuando todo el rango quede por encima.
 
 ### Curva con peralte
 
@@ -194,7 +195,7 @@ Cálculo (ecuaciones básicas de geometría y mecánica):
 ## 6. Proyección y deslizamiento
 
 - Si un objeto voló entre dos puntos conocidos, su velocidad inicial puede obtenerse de la distancia y ángulo de lanzamiento. La resistencia del aire es despreciable para un objeto pequeño y pesado [1].
-- Si se desconoce el ángulo de lanzamiento, calcule a 45 grados, que da la máxima distancia en un plano horizontal, y obtenga la velocidad mínima. Incluso si se usa 30–60 grados, el error no supera el 8% [1].
+- Si se desconoce el ángulo de lanzamiento, calcule a 45 grados, que da la máxima distancia en un plano horizontal, y obtenga la velocidad mínima. En un plano horizontal donde la resistencia del aire es despreciable, aunque se use 30–60 grados el error no supera el 8% [1]. Si las alturas de lanzamiento y de caída difieren, use la ecuación de «Caída con diferencia de altura» más abajo.
 - La distancia de proyección de un vehículo completo no se mide hasta el punto de aterrizaje, sino como la distancia horizontal recorrida por el centro de masa [1].
 - Existe un valor empírico según el cual la desaceleración de un vehículo que dio vueltas y rodó es de aproximadamente 0.4–0.65 g, aunque la parte baja es más común y hay pruebas cercanas a 0.3 g [1].
 
@@ -212,7 +213,7 @@ Cálculo (ecuaciones básicas de geometría y mecánica):
 ## 7. Accidentes con peatones
 
 - La distancia de proyección peatonal se mide desde el punto de impacto hasta la posición final de detención del centro de masa del peatón [1].
-- La velocidad recibida por un peatón puede ser menor que la velocidad vehicular según la forma del frente del vehículo. Un ejemplo de la guía es un peatón a 36 millas por hora con un vehículo a 40 millas por hora (eficiencia 90%) [1].
+- La velocidad recibida por un peatón puede ser menor que la velocidad vehicular según la forma del frente del vehículo. Un ejemplo de la guía es un peatón a 36 millas por hora con un vehículo a 40 millas por hora (eficiencia 90%) [1]. Esta eficiencia es un valor de ejemplo; no la traslade a un caso con un frente vehicular de forma distinta.
 - En pruebas donde el vehículo golpeó con una esquina, la distancia de proyección fue un 10% menor. Existen estudios según los cuales, en una colisión lateral o de esquina con pequeño traslape, una fórmula de distancia de proyección puede subestimar mucho la velocidad [1].
 - Escriba el resultado como rango (por ejemplo, ±5 mph). Una velocidad «probable» no significa que sea el valor más plausible en ese caso. Una calzada mojada y la pendiente amplían la incertidumbre [1].
 

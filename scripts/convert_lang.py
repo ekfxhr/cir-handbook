@@ -53,7 +53,8 @@ def main(lang):
     base = read(os.path.join(SITE, 'mkdocs.base.yml'))
     from langs import alternate_yaml
     base = alternate_yaml(base)
-    rep = [(r'^site_name:.*$', f'site_name: "{TITLES[lang]}"'),
+    DESC = {'en': 'MoM (Manual of Manuals) · Crash/Collision Investigation and Reconstruction Handbook — from the scene to reconstruction and court, with a practice lab. Web edition.', 'es': 'MoM (Manual of Manuals) · Crash/Collision Investigation and Reconstruction Handbook. Web edition.'}
+    rep = [(r'^site_name:.*$', f'site_name: "{TITLES[lang]}"'), (r'^site_description:.*$', f'site_description: "{DESC[lang]}"'),
            (r'^site_url:.*$', f'site_url: https://ekfxhr.github.io/cir-handbook/{lang}/'),
            (r'^docs_dir:.*$', f'docs_dir: docs_{lang}'), (r'^site_dir:.*$', f'site_dir: dist/{lang}'),
            (r'^(\s+)language: ko$', rf'\1language: {lang}'), (r'^(\s+)this_lang: ko$', rf'\1this_lang: {lang}')]

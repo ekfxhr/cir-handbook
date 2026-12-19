@@ -83,7 +83,7 @@ In traffic crash reconstruction, computers are used in three ways: calculation (
 ## 5. Animation and court
 
 - Animation is used to answer "what if …" questions, but there is a risk of showing a scene that violates the laws of physics [1]. State whether it is based on simulation results or made only as a picture.
-- It can be used to show a range, such as the time range over which a pedestrian becomes increasingly visible [1]. Do not make one scene look like "fact."
+- It can be used to show a range, such as the time range over which a pedestrian becomes increasingly visible [1]. Do not make one scene look like "fact." When showing a screen, state that the scene is one combination within the range of results, and give the input ranges and result range with it.
 
 ## Using the practice lab
 

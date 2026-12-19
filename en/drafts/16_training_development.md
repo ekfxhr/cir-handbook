@@ -111,7 +111,7 @@ The tasks confirmed from public materials, the survey, and the comparison table 
 3. **Continuing education.** The appraiser qualification has continuing education [5]. A periodic training requirement for the traffic accident investigator job itself was not confirmed in public criteria.
 4. **Reporting results as ranges.** Put the method of reporting calculation results as ranges with grounds (Chapter 15, Section 3) into forms and training. The United Kingdom is changing to 'best estimate' speed reporting [9].
 5. **Quality criteria.** Korean quality criteria for activities whose results come out as numbers, such as video speed estimation, were not confirmed. The United Kingdom requires laboratory accreditation [11].
-6. **Practice-centered training.** 91.9% of respondents in the 2017 survey wanted practice-oriented training [13]. This book's practice lab and each chapter's exercises can be linked to practice in training curricula.
+6. **Practice-centered training.** 91.9% of respondents in the 2017 survey (308 traffic police officers nationwide) wanted practice-oriented training [13]. This book's practice lab and each chapter's exercises can be linked to practice in training curricula.
 7. **Investigation system.** Along with an analysis that of about 1 million traffic crashes a year, crashes investigated by the police are about 230,000, a reorganization of the investigation system including minor-crash handling and insurance information sharing has been proposed [12].
 
 ## 6. Example one-year learning plan

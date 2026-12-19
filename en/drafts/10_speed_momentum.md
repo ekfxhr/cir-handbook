@@ -154,6 +154,7 @@ Calculation (basic equations of geometry and mechanics):
 - Chord C = 30.0 m, middle ordinate M = 1.50 m → R = 900 ÷ 12 + 0.75 = 75.75 m.
 - μ = 0.70 → v = √(0.70 × 9.81 × 75.75) = 22.8 m/s ≈ 82.1 km/h.
 - Applying uncertainty of -13.5%–+10% gives about 71–90 km/h [1]. Write the conclusion as this range.
+- If the range straddles a decision threshold (for example, more than 20 km/h over the speed limit), do not state that the threshold was or was not exceeded; report the range and the threshold together. State that the threshold was exceeded only when the whole range lies above it.
 
 ### Curve with superelevation
 
@@ -194,7 +195,7 @@ Calculation (basic equations of geometry and mechanics):
 ## 6. Projectile motion and sliding
 
 - If an object was thrown between two known points, its initial speed can be obtained from the distance and launch angle. Air resistance is negligible for a small, heavy object [1].
-- If the launch angle is not known, calculate at 45 degrees, which gives the maximum distance on a horizontal plane, and obtain the minimum speed. Any angle from 30 to 60 degrees gives an error of no more than 8% [1].
+- If the launch angle is not known, calculate at 45 degrees, which gives the maximum distance on a horizontal plane, and obtain the minimum speed. On a level surface where air resistance is negligible, any angle from 30 to 60 degrees gives an error of no more than 8% [1]. If launch and landing heights differ, use the equation in "Projectile motion with a drop" below.
 - For a whole vehicle, throw distance is measured as the horizontal travel of the center of mass, not to the landing point [1].
 - The drag factor for a tumbling or rolling vehicle is empirically about 0.4–0.65 g, but values toward the lower end are more common, and some tests are near 0.3 g [1].
 
@@ -212,7 +213,7 @@ Calculation (basic equations of geometry and mechanics):
 ## 7. Pedestrian crashes
 
 - Pedestrian throw distance is measured from the point of impact to the final rest position of the pedestrian's center of mass [1].
-- Depending on the shape of the vehicle front, the speed imparted to a pedestrian can be lower than the vehicle speed. An example in the primer is a pedestrian at 36 miles per hour with a vehicle at 40 miles per hour (efficiency 90%) [1].
+- Depending on the shape of the vehicle front, the speed imparted to a pedestrian can be lower than the vehicle speed. An example in the primer is a pedestrian at 36 miles per hour with a vehicle at 40 miles per hour (efficiency 90%) [1]. This efficiency is an example value; do not carry it over to a case with a differently shaped vehicle front.
 - In tests in which the vehicle struck with a corner, throw distance was about 10% shorter. Research indicates that in a side collision or a small-overlap corner collision, a throw-distance formula can greatly underestimate speed [1].
 - Write the result as a range (for example, ±5 mph). A "probable" speed does not mean that it is the most plausible value in that case. A wet road surface and gradient widen uncertainty [1].
 

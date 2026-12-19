@@ -170,7 +170,7 @@ Suppose the pedestrian is launched at speed v and angle θ, lands at the same he
 - Throw-and-slide model v = √(2μgs) ÷ (cosθ + μ sinθ); if the angle is unknown, v_min = √(2μgs ÷ (1 + μ²)). The result is a lower bound for pedestrian speed.
 - Correcting for mass ratio and efficiency when converting to vehicle speed widens the range. A wide range is the honest result.
 - Korean research found that tumbling distance drops sharply when lateral impact position exceeds about 60 cm from the vehicle center [2]. Measure lateral position in cm.
-- The mean error of models compared using Korean crashes was about 30% [3]. Narrow the range with several methods and independent data.
+- The mean percentage error of four models compared using 49 Korean pedestrian crashes was about 28–30% [3]. Narrow the range with several methods and independent data.
 
 ## Exercises
 

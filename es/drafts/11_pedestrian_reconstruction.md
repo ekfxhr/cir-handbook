@@ -170,7 +170,7 @@ Supóngase que el peatón es lanzado a velocidad v y ángulo θ, aterriza a la m
 - Modelo de proyección y deslizamiento: v = √(2μgs) ÷ (cosθ + μ sinθ); si se desconoce el ángulo, v_min = √(2μgs ÷ (1 + μ²)). El resultado es una cota inferior de la velocidad peatonal.
 - Corregir por relación de masas y eficiencia al convertir a velocidad vehicular amplía el rango. Un rango amplio es el resultado honesto.
 - Investigaciones coreanas hallaron que la distancia de proyección cae bruscamente cuando la posición lateral supera unos 60 cm desde el centro del vehículo [2]. Mida la posición lateral en cm.
-- El error medio de los modelos comparados en accidentes coreanos fue de alrededor del 30% [3]. Estreche el rango con varios métodos y datos independientes.
+- El error porcentual medio de cuatro modelos comparados con 49 atropellos coreanos fue de alrededor del 28–30% [3]. Estreche el rango con varios métodos y datos independientes.
 
 ## Ejercicios
 
