@@ -3,7 +3,7 @@ title: "Copyright and How to Use This Book"
 lang: en
 status: 검토 중
 source_file: source/drafts/000_front_matter.md
-source_commit: 510e5c6
+source_commit: 6885f0b
 draft: 외부 초안 1차(2026-12-19)
 ---
 

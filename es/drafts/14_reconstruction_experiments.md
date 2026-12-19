@@ -3,7 +3,7 @@ title: "Ensayos de reconstrucción de accidentes — Diseño, medición e inform
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/14_reconstruction_experiments.md
-source_commit: dd4423f
+source_commit: 6885f0b
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 

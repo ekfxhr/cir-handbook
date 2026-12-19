@@ -3,7 +3,7 @@ title: "Reconstrucción de accidentes — cálculos de velocidad, tiempo y dista
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/10_speed_momentum.md
-source_commit: dd4423f
+source_commit: 6885f0b
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 

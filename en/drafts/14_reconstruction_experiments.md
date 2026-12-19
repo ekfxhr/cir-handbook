@@ -3,7 +3,7 @@ title: "Crash Reconstruction Tests — Design, Measurement, and Reporting"
 lang: en
 status: 검토 중
 source_file: source/drafts/14_reconstruction_experiments.md
-source_commit: a796c1d
+source_commit: 6885f0b
 draft: 외부 초안 1차(2026-12-19)
 ---
 
