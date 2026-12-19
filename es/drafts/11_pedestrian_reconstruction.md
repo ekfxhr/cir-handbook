@@ -181,7 +181,7 @@ Supóngase que el peatón es lanzado a velocidad v y ángulo θ, aterriza a la m
 ## Referencias
 
 - [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Sections 4.2–4.4.
-- [2] 권선민, 장현봉 (2017). [보행자와 승용차의 충돌 위치에 따른 전도거리 패턴 분석 [Analysis of tumbling distance patterns by collision position between a pedestrian and a passenger car]](https://koreascience.or.kr/article/JAKO201711656578855.pdf). 한국ITS학회논문지 16(1), pp. 90–100 — Table 4.
+- [2] 권선민, 장현봉 (2017). [보행자와 승용차의 충돌 위치에 따른 전도거리 패턴 분석 [Analysis of tumbling distance patterns by collision position between a pedestrian and a passenger car]](https://koreascience.or.kr/article/JAKO201711656578855.pdf). 한국ITS학회논문지 16(1), pp. 90–100 — Tabla 4.
 - [3] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구 [A study on Pedestrian Accident Reconstruction Models: Comparison and Improvement]](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 25(4), pp. 69–77.
 - [4] 조용직, 이상수 (2010). [자전거 전도거리를 이용한 충돌속도 예측 모형 개발에 관한 연구 [Study on development of a collision speed prediction model using bicycle tumbling distance]](https://koreascience.kr/article/JAKO201019547059578.pdf). 대한교통학회지 28(1), pp. 87–96.
 - [5] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구 [Study on estimation of the friction coefficient between the human body and the road surface]](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 9(6), pp. 54–62.

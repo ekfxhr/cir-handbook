@@ -157,9 +157,9 @@ Registre los hechos utilizados para juzgar la causalidad directa de la siguiente
 
 ## Referencias
 
-- [1] Act on Special Cases Concerning the Settlement of Traffic Accidents (Act No. 20634, effective June 4, 2025), Article 3(2), proviso subparagraph 1. [National Law Information Center](https://www.law.go.kr/법령/교통사고처리특례법).
+- [1] Ley de Casos Especiales Relativos a la Resolución de Accidentes de Tránsito (Ley n.º 20634, vigente desde el 4 de junio de 2025), artículo 3(2), inciso 1 de la salvedad (traducción no oficial). [National Law Information Center](https://www.law.go.kr/법령/교통사고처리특례법).
 - [2] 대법원 2012. 3. 15. 선고 2011도17117 판결 [Supreme Court Decision 2011Do17117 (Mar. 15, 2012)]. [National Law Information Center](https://www.law.go.kr/판례/(2011도17117)).
-- [3] Enforcement Rule of the Road Traffic Act (Ordinance of the Ministry of the Interior and Safety No. 658, effective Dec. 3, 2026), Article 6(2), Appendix 2, "Types of Signals Displayed by Traffic Signal Devices and Meanings of Signals" (amended Jan. 21, 2022). [National Law Information Center](https://www.law.go.kr/법령/도로교통법시행규칙).
+- [3] Reglamento de Ejecución de la Ley de Tráfico Vial (Ordenanza del Ministerio del Interior y Seguridad n.º 658, vigente desde el 3 de diciembre de 2026), artículo 6(2), Apéndice 2, «Tipos de señales de los dispositivos de semáforo y su significado» (modificado el 21 de enero de 2022) (traducción no oficial). [National Law Information Center](https://www.law.go.kr/법령/도로교통법시행규칙).
 - [4] 손현호, 성상훈, 이철기, 이현수 (2023). [접근속도와 상충지점 기반 동적황색신호시간 산정 연구 [A Study on Dynamic Yellow Signal Time Estimation Based on Approach Speed and Conflict Point]](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002989268). 한국ITS학회논문지 [Journal of Korean Society of Intelligent Transport Systems] 22(4), 14–34. doi:10.12815/kits.2023.22.4.14 — pp. 15–16.
 - [5] 대법원 2018. 12. 27. 선고 2018도14262 판결 [Supreme Court Decision 2018Do14262 (Dec. 27, 2018)]. [National Law Information Center](https://www.law.go.kr/판례/(2018도14262)).
 - [6] 대법원 2005. 7. 28. 선고 2004도5848 판결 [Supreme Court Decision 2004Do5848 (July 28, 2005)]. [National Law Information Center](https://www.law.go.kr/판례/(2004도5848)).

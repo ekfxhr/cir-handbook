@@ -302,7 +302,7 @@ Velocidades de marcha organizadas en la guía británica para tribunales (m/s, p
 | Elemento | Corea | Reino Unido | Estados Unidos |
 |---|---|---|---|
 | Notación de velocidad | Sin criterio coreano público | Paso de velocidad mínima a mejor estimada; notación como rango [1] | Según el organismo |
-| Educación y certificación en reconstrucción | Reconstrucción de accidentes y cinemática vehicular en el examen de Perito Tasador de Accidentes de Tráfico Vial (KoROAD) (Capítulo 1) | Calificaciones de investigadores policiales (UCPD, etc.) [1] | Curso de reconstrucción de 80 horas, examen ACTAR (Capítulo 1) |
+| Educación y certificación en reconstrucción | Reconstrucción de accidentes y cinemática vehicular en el examen de Tasador de Accidentes de Tráfico Vial (KoROAD) (Capítulo 1) | Calificaciones de investigadores policiales (UCPD, etc.) [1] | Curso de reconstrucción de 80 horas, examen ACTAR (Capítulo 1) |
 
 ### Qué criterio seguir
 
@@ -352,11 +352,11 @@ Velocidades de marcha organizadas en la guía británica para tribunales (m/s, p
 
 ## Referencias
 
-- [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. Section 3 (pp. 15–25), Section 4 (pp. 26–36, Table 1), Section 5.2 (pp. 37–40), Section 6 (pp. 42–46), Appendix B.4.
-- [2] 류태선, 전진우, 박홍한, 이수범 (2009). [활주 직전과 제동 직전 속도의 상관관계 규명에 관한 연구](https://koreascience.kr/article/JAKO200920258463119.page) [A study to identify the correlation between speed immediately before sliding and speed immediately before braking]. 대한교통학회지 27(1), 43–51쪽. — p. 47 experimental conditions, p. 48 deceleration and equation (9), p. 49 equations (10) and (12).
+- [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. Sección 3 (pp. 15–25), Sección 4 (pp. 26–36, Tabla 1), Sección 5.2 (pp. 37–40), Sección 6 (pp. 42–46), Apéndice B.4.
+- [2] 류태선, 전진우, 박홍한, 이수범 (2009). [활주 직전과 제동 직전 속도의 상관관계 규명에 관한 연구](https://koreascience.kr/article/JAKO200920258463119.page) [A study to identify the correlation between speed immediately before sliding and speed immediately before braking]. 대한교통학회지 27(1), 43–51쪽. — p. 47, condiciones experimentales; p. 48, desaceleración y ecuación (9); p. 49, ecuaciones (10) y (12).
 - [3] 김길배, 정우택, 류태선, 오영태 (2012). [불완전 제동구간과 활주구간의 감속도 변화에 관한 연구](https://koreascience.kr/article/JAKO201233355897782.pdf) [A study of deceleration change in the incomplete braking interval and the sliding interval]. 대한교통학회지 30(5), 83–90쪽.
 - [4] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구](https://koreascience.kr/article/JAKO201015537945366.pdf) [A study of estimating the friction coefficient between the human body and the road surface]. 한국ITS학회논문지 9(6), 54–62쪽.
 - [5] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf) [Measurement uncertainty in vehicle crash analysis]. 대한교통학회지 28(3), 119–130쪽.
-- [6] Horne, W. B., Dreher, R. C. (1963). [Phenomena of Pneumatic Tire Hydroplaning (NASA TN D-2056)](https://ntrs.nasa.gov/citations/19640000612). NASA Langley Research Center. — p. 5 equations (4) and (5) and assumptions, p. 13 passenger-car and bus inflation pressures, p. 16 minimum water depth.
+- [6] Horne, W. B., Dreher, R. C. (1963). [Phenomena of Pneumatic Tire Hydroplaning (NASA TN D-2056)](https://ntrs.nasa.gov/citations/19640000612). NASA Langley Research Center. — p. 5, ecuaciones (4) y (5) y supuestos; p. 13, presiones de inflado de automóviles y autobuses; p. 16, profundidad mínima de agua.
 - [7] 대법원 2025. 6. 12. 선고 2025도1049 판결 [Supreme Court Decision 2025Do1049 (June 12, 2025)]. [National Law Information Center](https://www.law.go.kr/판례/(2025도1049)).
 - [8] 수원지방법원 2019. 10. 10. 선고 2018노7638 판결 [Suwon District Court Decision 2018No7638 (Oct. 10, 2019)]. [CaseNote judgment text](https://casenote.kr/수원지방법원/2018노7638).

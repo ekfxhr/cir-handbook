@@ -168,9 +168,9 @@ La reconstrucción de accidentes establece físicamente cómo se desplazó un ve
 
 ## Referencias
 
-- [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Section 6 (perception and reaction).
-- [2] 장명순, 이성관, 김진수, 홍성민, 이강진 (2011). [운전자 인지반응시간의 시대적 진화 연구 [Study on the historical evolution of driver perception-reaction time]](https://koreascience.or.kr/article/JAKO201113663900912.pdf). 교통 기술과 정책 8(6) — p. 55 (definition and design standards), p. 57, Table 2 (stopping sight distance by design speed).
-- [3] 이대희, 박진수 (2019). [고령운전자 인지반응시간에 대한 연구 [Study on older driver perception-reaction time]](https://koreascience.or.kr/article/JAKO201917659636783.page). 한국안전학회지 34(1), pp. 70–75. doi:10.14346/JKOSOS.2019.34.1.70 — pp. 72–73 (Table 4).
+- [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — Sección 6 (percepción y reacción).
+- [2] 장명순, 이성관, 김진수, 홍성민, 이강진 (2011). [운전자 인지반응시간의 시대적 진화 연구 [Study on the historical evolution of driver perception-reaction time]](https://koreascience.or.kr/article/JAKO201113663900912.pdf). 교통 기술과 정책 8(6) — p. 55 (definition and design standards), p. 57, Tabla 2 (stopping sight distance by design speed).
+- [3] 이대희, 박진수 (2019). [고령운전자 인지반응시간에 대한 연구 [Study on older driver perception-reaction time]](https://koreascience.or.kr/article/JAKO201917659636783.page). 한국안전학회지 34(1), pp. 70–75. doi:10.14346/JKOSOS.2019.34.1.70 — pp. 72–73 (Tabla 4).
 - [4] 이수정 et al. (2011). [Effects of Secondary Tasks on Vehicle Speed and Distance during Driving and Brake Response Time during Unexpected Situation](https://www.koreascience.or.kr/article/JAKO201119950686951.pdf). 대한인간공학회지 30(3), pp. 403–408. doi:10.5143/JESK.2011.30.3.403
 - [5] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정) [Traffic Accident Investigation Rules (KNPA Directive No. 1213, partially amended July 24, 2026)]](https://www.law.go.kr/행정규칙/교통사고조사규칙). 국가법령정보센터 [National Law Information Center] — Article 11(2), Article 18(1).
 - [6] 대법원 2022. 6. 16. 선고 2022도1401 판결 [Supreme Court Decision 2022Do1401 (June 16, 2022)]. [국가법령정보센터 [National Law Information Center]](https://www.law.go.kr/판례/(2022도1401)).
