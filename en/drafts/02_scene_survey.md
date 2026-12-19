@@ -164,6 +164,12 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 | Diagram | 1/400 in principle, direction indicated (Article 14) [1] | Scale diagram from measurement results | — |
 | Measurement technology | No public Korean standard | Federal Highway Administration report: cost and training hours by tool [3] | — |
 
+### Which standard to follow
+
+- **Point determination.** The three countries' standards guard against the same risk: the same point must be findable again after towing and cleanup. The Korean two-point and three-point methods are the required form for the on-site investigation report and the diagram (Article 11) [1]. When reference points are far apart or there are many marks, two-point and three-point measurement alone multiplies the number of measurements and accumulates error. In that case the baseline (coordinate) method of the U.S. course material is more efficient [2]. At the scene, the investigator captures coordinates with the baseline method or a total station and also records the two-point distances of key points from those coordinates, meeting both standards.
+- **Diagram.** The Korean 1/400 principle and direction indication let diagrams of different cases be compared on the same basis [1]. The U.S. "scale diagram from measurement results" keeps the diagram from departing from the measurements [2]. The two do not conflict: print the diagram drawn from the measurements at 1/400 and indicate the direction.
+- **Measurement technology.** Korea has no public standard by tool. When choosing equipment, weigh the cost and training hours by tool compiled in the Federal Highway Administration report [3] together with accuracy. Record which equipment was used and its accuracy.
+
 ## Common mistakes
 
 | Mistake | Correct approach |
