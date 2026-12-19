@@ -3,7 +3,7 @@ title: "Pedestrian Collision Reconstruction"
 lang: en
 status: 초벌 검수 중
 source_file: source/drafts/11_pedestrian_reconstruction.md
-source_commit: 510e5c6
+source_commit: ad74296
 draft: 외부 초안 1차(2026-12-19)
 ---
 
