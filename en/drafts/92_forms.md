@@ -3,7 +3,7 @@ title: "Forms"
 lang: en
 status: 검토 중
 source_file: source/drafts/92_forms.md
-source_commit: f51567d
+source_commit: c88d20a
 draft: scripts/forms92.py로 각 장 서식에서 뽑음
 ---
 

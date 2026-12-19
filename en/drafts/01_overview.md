@@ -3,7 +3,7 @@ title: "Overview of Traffic Crash Investigation — Purpose, System, and Compete
 lang: en
 status: 검토 중
 source_file: source/drafts/01_overview.md
-source_commit: a796c1d
+source_commit: c88d20a
 draft: 외부 초안 1차(2026-12-19)
 ---
 

@@ -3,7 +3,7 @@ title: "Accidentes en intersecciones con semáforos — análisis de fases semaf
 lang: es
 status: 초벌 검수 중
 source_file: source/drafts/06_signal_intersection.md
-source_commit: aa08caf
+source_commit: c88d20a
 draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 통일
 ---
 

@@ -3,7 +3,7 @@ title: "Court Submission and Case Law"
 lang: en
 status: 검토 중
 source_file: source/drafts/15_court_case_law.md
-source_commit: f9f96db
+source_commit: c88d20a
 draft: 외부 초안 1차(2026-12-19)
 ---
 

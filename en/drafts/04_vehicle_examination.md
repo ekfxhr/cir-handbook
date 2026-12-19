@@ -3,7 +3,7 @@ title: "Examination of crash vehicles"
 lang: en
 status: 검토 중
 source_file: source/drafts/04_vehicle_examination.md
-source_commit: aebd015
+source_commit: c88d20a
 draft: 외부 초안 1차(2026-12-19)
 ---
 
