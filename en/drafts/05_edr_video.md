@@ -3,7 +3,7 @@ title: "Electronic records and video — EDR and video speed analysis"
 lang: en
 status: 검토 중
 source_file: source/drafts/05_edr_video.md
-source_commit: 510e5c6
+source_commit: 80d0149
 draft: 외부 초안 1차(2026-12-19)
 ---
 
