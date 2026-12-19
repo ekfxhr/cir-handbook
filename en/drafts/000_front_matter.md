@@ -40,6 +40,34 @@ draft: 외부 초안 1차(2026-12-19)
 - The calculators and simulator in the practice lab are for learning the principles. Their results do not replace an expert examination or a reconstruction report.
 - Statutes and rules are those in effect as of the reference date. Check the current provisions before applying them.
 
+## How to read this book
+
+### What this book does
+
+- **Textbook.** It explains the principles by which marks are made and why the formulas work as they do.
+- **Research archive.** It collects the original figures of studies, standards, and case law with their sources.
+- **Manual.** It gives scene procedures, measurement methods, recording forms, and checklists.
+- **Guide.** It sets Korean rules beside U.S. and U.K. standards and states which standard is better and why, and how to meet both (each chapter's "Which standard to follow").
+
+### Guide by reader
+
+| Reader | Read first | Then | Where to look |
+|---|---|---|---|
+| Researchers and experts | Chapter 1 (investigation system and comparison), Chapter 15 (court submission and case law) | Chapters 10–14 (reconstruction, simulation, human factors, reconstruction tests) | Each chapter's "Comparison by country" and "Which standard to follow," References, case law in Appendix 91 |
+| Field practitioners | Chapter 2 (scene investigation and measurement), Chapters 3, 4, and 5 (scenes by type, vehicles, EDR and video) | Chapters 6–8 (signalized intersections, hit-and-run, deliberate crashes) | Each chapter's checklist, Appendix 91 "Crash-Type Investigation Cards" |
+| New learners | Chapter 1 → Chapter 2 → drawing a scene diagram in the practice lab | Chapter 10 and the practice lab calculator | Appendix 91, "Notation" and "Terminology and number notation" below |
+
+### Notation
+
+| Notation | Meaning |
+|---|---|
+| [To be verified] | Content not confirmed by public sources, or on which sources disagree so that no conclusion can be drawn |
+| Secondary check pending | A value confirmed only from a secondary source because the primary source could not be checked directly |
+| Abstract checked | Only the abstract of a paper was checked; the figures in the body were not |
+| Author's calculation (assumed values) | Calculated by the author by putting assumed values into values from a source; the assumed values are stated |
+| Example / worked example | Numbers made up to show a principle; not values from an actual case |
+| Author's note | The author's judgment or experience, not a source |
+
 ## How to use this book
 
 ### This book and the Crime Scene Examination Handbook
@@ -79,15 +107,6 @@ The Foundation · Practitioner · Advanced level is stated at the head of each c
 
 - Sources are given as [n] at the end of a sentence. Numbering starts anew in each chapter.
 - Reference lists are written in the order "Author (year). Title. Medium."
-
-### Meaning of notations
-
-| Notation | Meaning |
-|---|---|
-| [To be verified] | Content not verified in public materials, or on which no conclusion was reached because sources do not agree |
-| secondary check pending | A value checked only in secondary material because the primary source could not be checked directly |
-| Example | Numbers created to show a principle. They are not values from an actual case |
-| Author's note | The author's judgment and experience, not a source |
 
 ### Terminology and number notation
 

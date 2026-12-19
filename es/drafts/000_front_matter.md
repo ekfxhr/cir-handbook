@@ -40,6 +40,34 @@ draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 �
 - Las calculadoras y el simulador del laboratorio de práctica están diseñados para aprender los principios. Sus resultados no sustituyen un peritaje ni un informe de reconstrucción.
 - Las leyes y normas corresponden a las vigentes en la fecha de referencia. Verifique las disposiciones actuales antes de aplicarlas.
 
+## Cómo leer este libro
+
+### Qué hace este libro
+
+- **Libro de texto.** Explica los principios por los que se forman las huellas y por qué las fórmulas funcionan como funcionan.
+- **Archivo de investigación.** Reúne las cifras originales de estudios, normas y jurisprudencia con sus fuentes.
+- **Manual.** Ofrece procedimientos en el lugar, métodos de medición, formularios de registro y listas de verificación.
+- **Guía.** Pone las normas coreanas junto a los criterios de Estados Unidos y del Reino Unido, e indica qué criterio es mejor y por qué, y cómo cumplir ambos («Qué criterio seguir» en cada capítulo).
+
+### Guía por lector
+
+| Lector | Leer primero | Después | Dónde consultar |
+|---|---|---|---|
+| Investigadores y expertos | Capítulo 1 (sistema de investigación y comparación), capítulo 15 (presentación ante el tribunal y jurisprudencia) | Capítulos 10–14 (reconstrucción, simulación, factores humanos, ensayos de reconstrucción) | «Comparación por país» y «Qué criterio seguir» de cada capítulo, Referencias, jurisprudencia del Apéndice 91 |
+| Profesionales de campo | Capítulo 2 (investigación y medición en el lugar), capítulos 3, 4 y 5 (lugares por tipo, vehículos, EDR y video) | Capítulos 6–8 (intersecciones semaforizadas, fuga, accidentes deliberados) | Lista de verificación de cada capítulo, Apéndice 91 «Fichas de investigación por tipo de accidente» |
+| Quienes empiezan | Capítulo 1 → capítulo 2 → trazar un croquis en el laboratorio de práctica | Capítulo 10 y la calculadora del laboratorio de práctica | Apéndice 91, «Notación» y «Terminología y notación numérica» más abajo |
+
+### Notación
+
+| Notación | Significado |
+|---|---|
+| [Por verificar] | Contenido no confirmado por fuentes públicas, o en el que las fuentes discrepan y no se puede concluir |
+| Verificación secundaria pendiente | Valor confirmado solo con una fuente secundaria porque no se pudo consultar directamente la fuente primaria |
+| Resumen verificado | Solo se verificó el resumen del artículo; no las cifras del texto |
+| Cálculo del autor (valores supuestos) | Cálculo del autor introduciendo valores supuestos en valores de una fuente; se indican los valores supuestos |
+| Ejemplo / ejemplo de cálculo | Números creados para mostrar un principio; no son valores de un caso real |
+| Nota del autor | Juicio o experiencia del autor, no una fuente |
+
 ## Cómo usar este libro
 
 ### Este libro y el Crime Scene Examination Handbook
@@ -79,15 +107,6 @@ El nivel Fundamentos · Profesional · Avanzado se indica al comienzo de cada ca
 
 - Las fuentes se indican como [n] al final de una oración. La numeración se reinicia en cada capítulo.
 - Las listas de referencias se redactan en el orden «Autor (año). Título. Medio.»
-
-### Significado de las notaciones
-
-| Notación | Significado |
-|---|---|
-| [Por verificar] | Contenido no verificado en materiales públicos, o sobre el cual no se alcanzó una conclusión porque las fuentes discrepan |
-| verificación secundaria pendiente | Valor comprobado únicamente en material secundario porque no fue posible verificar directamente la fuente primaria |
-| Ejemplo | Números creados para mostrar un principio. No corresponden a valores de un caso real |
-| Nota del autor | Juicio y experiencia del autor, no una fuente |
 
 ### Terminología y notación numérica
 
