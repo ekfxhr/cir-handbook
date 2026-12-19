@@ -167,7 +167,7 @@
 
 - [1] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society — 4.2–4.4절.
 - [2] 권선민, 장현봉 (2017). [보행자와 승용차의 충돌 위치에 따른 전도거리 패턴 분석](https://koreascience.or.kr/article/JAKO201711656578855.pdf). 한국ITS학회논문지 16(1), 90–100쪽 — 표 4.
-- [3] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 25(4), 69쪽부터(끝쪽 2차 확인).
+- [3] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 25(4), 69–77쪽.
 - [4] 조용직, 이상수 (2010). [자전거 전도거리를 이용한 충돌속도 예측 모형 개발에 관한 연구](https://koreascience.kr/article/JAKO201019547059578.pdf). 대한교통학회지 28(1), 87–96쪽.
 - [5] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 9(6), 54–62쪽.
 - [6] Carter, T., Enderle, B., Gambardella, C., Trester, R. (1996). [Measurement of Motorcycle Slide Coefficients](https://doi.org/10.4271/961017). SAE Technical Paper 961017 — 초록 확인, 본문 수치 2차 확인.

@@ -421,7 +421,7 @@
 - [3] 법제처 (2025). [「특정범죄 가중처벌 등에 관한 법률」(법률 제20878호, 2025. 7. 2. 시행)](https://www.law.go.kr/법령/특정범죄가중처벌등에관한법률). 국가법령정보센터 — 제5조의3, 제5조의13.
 - [4] The Royal Society, Royal Society of Edinburgh (2022). [Forensic collision investigation: a primer for courts](https://royalsociety.org/-/media/about-us/programmes/science-and-law/des7309science-and-the-law-primercollision63101.pdf). The Royal Society. 2.2.2, 3.2, 3.5.3, 4.2–4.7절.
 - [5] 권선민, 장현봉 (2017). [보행자와 승용차의 충돌 위치에 따른 전도거리 패턴 분석](https://koreascience.or.kr/article/JAKO201711656578855.pdf). 한국ITS학회논문지 16(1), 90–100쪽.
-- [6] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 25(4), 69쪽부터(끝쪽 2차 확인).
+- [6] 조정일, 오철, 김남일, 장명순 (2007). [보행자-차량 충돌사고 재현모형 비교분석 및 개선 연구](https://www.koreascience.or.kr/article/JAKO200707341558317.pdf). 대한교통학회지 25(4), 69–77쪽.
 - [7] 조용직, 이상수 (2010). [자전거 전도거리를 이용한 충돌속도 예측 모형 개발에 관한 연구](https://koreascience.kr/article/JAKO201019547059578.pdf). 대한교통학회지 28(1), 87–96쪽.
 - [8] 한상연, 이철기, 윤일수, 윤여일, 나재필 (2021). [PM(Personal Mobility) 교통사고 특성 및 사망사고 발생 요인 분석](https://koreascience.kr/article/JAKO202111037332951.pdf). 한국ITS학회논문지 20(1), 100–118쪽. doi:10.12815/kits.2021.20.1.100
 - [9] 김민태, 이상수, 이철기 (2010). [인체와 노면간의 마찰계수 추정에 관한 연구](https://koreascience.kr/article/JAKO201015537945366.pdf). 한국ITS학회논문지 9(6), 54–62쪽.

@@ -40,7 +40,7 @@
 | 레이저 거리계 | 한 점에서 다른 점까지 거리 | 장비 사양과 교정 성적서 | 빠르다 | 겨냥점이 정확해야 한다 |
 | 토털스테이션 | 기준점에서 각 점의 각도·거리 → 좌표 | 곡선 흔적 반지름 측정에 권고 [9] | 점마다 좌표가 남는다 | 시야가 가린 점은 옮겨 세워야 한다 |
 | 위성측위(RTK GNSS) | 각 점의 좌표 | 한 연구의 장비 사양: 평면 1–2 cm, 높이 2–3 cm [2] | 기준점 측량에 좋다 | 건물·나무 사이에서 약해진다 |
-| 지상 레이저 스캐너 | 현장 전체의 점군 | 외국 시험에서 수 mm 수준 보고(2차 확인) [2] | 흔적·차량·도로를 한꺼번에 남긴다 | 장비가 비싸고 먼 곳은 점이 성기다 |
+| 지상 레이저 스캐너 | 현장 전체의 점군 | 외국 연출 사고 현장 시험에서 경찰 줄자 측정과 비교한 거리 차이가 평균 최대 6 cm(가장 성긴 점군에서 최대 17 cm) [2] | 흔적·차량·도로를 한꺼번에 남긴다 | 장비가 비싸고 먼 곳은 점이 성기다 |
 | 드론 사진측량 | 사진으로 만든 정사영상·점군 | 기준점 배치에 따라 평면 3–8 cm, 높이 4–40 cm(아래 연구) [2] | 넓은 현장을 빨리 남긴다, 차로에 서는 시간이 준다 | 기준점이 적으면 높이 오차가 크다. 비행 제한 |
 
 - 곡선의 반지름처럼 계산으로 얻는 값은 작은 측정 오차가 크게 불어난다. 국내 반복 측정 연구에서 곡선반경의 표준편차는 약 297 cm로 컸다 [3]. 요마크 반경은 여러 번 재고, 가능하면 토털스테이션이나 레이저 스캔으로 잰다 [3] [9].
@@ -165,7 +165,7 @@
 ## 출처 References
 
 - [1] 경찰청 (2026). [「교통사고 조사규칙」(경찰청훈령 제1213호, 2026. 7. 24. 일부개정)](https://www.law.go.kr/행정규칙/교통사고조사규칙). 국가법령정보센터 — 제3조, 제4조의2, 제11조, 제14조.
-- [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — 시험 설계, 표 3·5–7. 레이저 스캐너 수치는 이 논문이 인용한 선행 연구 Perc·Topolšek(2020, Accident Analysis & Prevention 135, 105391, doi:10.1016/j.aap.2019.105391)의 4–6 mm(원 논문 2차 확인).
+- [2] Pérez, J. A., Gonçalves, G. R., Morillo Barragan, J. R., Fuentes Ortega, P., Caracol Palomo, A. A. M. (2024). [Low-cost tools for virtual reconstruction of traffic accident scenarios](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064080). Heliyon 10(9), e29709. doi:10.1016/j.heliyon.2024.e29709 — 시험 설계, 표 3·5–7. 레이저 스캐너 수치는 이 논문이 인용한 선행 연구 Kamnik·Nekrep Perc·Topolšek(2020, Accident Analysis & Prevention 135, 105391, doi:10.1016/j.aap.2019.105391)의 초록 값이다. Pérez 등은 이 연구를 「4–6 mm」로 인용했으나, 원 논문 초록이 밝힌 현장 거리 비교 결과는 경찰 측정 대비 평균 절대차 최대 6 cm, 가장 성긴 점군에서 최대 17 cm다.
 - [3] 한인환, 박승범 (2010). [차량 사고 분석에서 측정의 불확실성](https://koreascience.kr/article/JAKO201019547059776.pdf). 대한교통학회지 28(3), 119–130쪽.
 - [4] Forensic Science Regulator (2024). [Regulator's notification 02/2024: estimating vehicle speed from video footage](https://www.gov.uk/government/publications/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage/regulators-notification-02-2024-estimating-vehicle-speed-from-video-footage-accessible). GOV.UK.
 - [5] Forensic Science Regulator (2024). [Forensic science providers: validation (FSR-G-201), Issue 2](https://www.gov.uk/government/publications/forensic-science-providers-validation). GOV.UK.
