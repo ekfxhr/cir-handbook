@@ -86,7 +86,7 @@ Each chapter's checklist and exercises are that chapter's competence checklist. 
 | Individual certification | Road Traffic Accident Appraiser (KoROAD-administered national certificate) (nationally accredited private qualification) [8] | ACTAR examination (Theory and Practical or Case Study) [3] | — |
 | Continuing education | 14 hours when the appraiser qualification validity period expires [5] | 80 hours every 5 years for ACTAR accreditation [4] | — |
 | Institutional requirements | No qualification requirement in the Investigation Rules [6] | Michigan State Police: 2 years of additional training after the reconstruction course, more than 1,000 hours of training, and mandatory ACTAR accreditation after 2 years [10] | Video speed estimation requires laboratory accreditation (17025) [11] |
-| Review of results | Re-investigation on a party's request (re-investigation team of the superior agency); if dissatisfied, a private deliberation committee [6] | By institution | Reporting is changing from ⟦BT [9]: minimum speed to best estimate speed⟧ [9] |
+| Review of results | Re-investigation on a party's request (re-investigation team of the superior agency); if dissatisfied, a private deliberation committee [6] | By institution | Reporting is changing from minimum speeds to 'best estimate' speeds [9] |
 
 ## 4. The re-investigation system and quality management (Korea)
 
@@ -109,7 +109,7 @@ The tasks confirmed from public materials, the survey, and the comparison table 
 1. **Levels and completion order.** KoROAD basic and analysis courses exist, but there are no public criteria for which courses must be completed in which order to handle which crashes (Sections 2 and 3). U.S. training institutions set the order through prerequisites [1] [2].
 2. **Linking qualification and work.** A Korean individual qualification (Road Traffic Accident Appraiser) exists, but the Investigation Rules contain no requirement linking it to traffic accident investigator assignment or reconstruction work [6] [8]. The Michigan State Police makes accreditation mandatory for those in charge of reconstruction [10].
 3. **Continuing education.** The appraiser qualification has continuing education [5]. A periodic training requirement for the traffic accident investigator job itself was not confirmed in public criteria.
-4. **Reporting results as ranges.** Put the method of reporting calculation results as ranges with grounds (Chapter 15, Section 3) into forms and training. The United Kingdom is changing to ⟦BT [9]: best estimate speed⟧ reporting [9].
+4. **Reporting results as ranges.** Put the method of reporting calculation results as ranges with grounds (Chapter 15, Section 3) into forms and training. The United Kingdom is changing to 'best estimate' speed reporting [9].
 5. **Quality criteria.** Korean quality criteria for activities whose results come out as numbers, such as video speed estimation, were not confirmed. The United Kingdom requires laboratory accreditation [11].
 6. **Practice-centered training.** 91.9% of respondents in the 2017 survey wanted practice-oriented training [13]. This book's practice lab and each chapter's exercises can be linked to practice in training curricula.
 7. **Investigation system.** Along with an analysis that of about 1 million traffic crashes a year, crashes investigated by the police are about 230,000, a reorganization of the investigation system including minor-crash handling and insurance information sharing has been proposed [12].

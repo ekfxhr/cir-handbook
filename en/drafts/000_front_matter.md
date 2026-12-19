@@ -16,7 +16,7 @@ draft: 외부 초안 1차(2026-12-19)
 | Title | Crash/Collision Investigation and Reconstruction Handbook — From the Scene to Reconstruction and the Courtroom (working title) |
 | English title | Crash/Collision Investigation and Reconstruction Handbook |
 | Series | MoM (Manual of Manuals) |
-| Companion volumes | MoM · Crime Scene Investigation Handbook, MoM · Latent Fingerprint and Bloodstain Reagent Handbook, MoM · Digital Forensics Investigation Handbook |
+| Companion volumes | MoM · Crime Scene Examination Handbook, MoM · Handbook of Reagents for Latent Fingermark and Blood Enhancement, MoM · Digital Forensic Investigation Handbook |
 | Author | Ikjoon Oh (former Head of Behavioral Science Unit and Head of Forensic Science Unit, Seoul Metropolitan Police Agency) |
 | Edition and printing | [To be determined] |
 | Publisher | [To be determined] |
@@ -42,9 +42,9 @@ draft: 외부 초안 1차(2026-12-19)
 
 ## How to use this book
 
-### This book and the Crime Scene Investigation Handbook
+### This book and the Crime Scene Examination Handbook
 
-This book takes the traffic crash investigation part of the Crime Scene Investigation Handbook, sets it apart, and expands it. Content common to both fields, such as scene preservation, photography, measurement in general, collection of trace evidence, packaging of evidence, and requesting expert examination, is linked to the relevant chapters of the Crime Scene Investigation Handbook.
+This book takes the traffic crash investigation part of the Crime Scene Examination Handbook, sets it apart, and expands it. Content common to both fields, such as scene preservation, photography, measurement in general, collection of trace evidence, packaging of evidence, and requesting expert examination, is linked to the relevant chapters of the Crime Scene Examination Handbook.
 
 ### Chapter structure
 

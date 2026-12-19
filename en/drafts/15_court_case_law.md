@@ -72,7 +72,7 @@ Transferred to traffic crash investigation, this is as follows.
 
 ## 3. Writing reports
 
-In the on-site investigation report, record measured facts without indeterminate concepts [2]. Record calculations and judgments separately in an analysis or expert report. A fact is a single measured value, but a calculation result is a range reflecting the range of input values. The Royal Society primer states that ⟦BT [3]: pedestrian throw speed⟧ is given as a range but the middle of the range is not the most plausible value for that crash, and that a single exact reaction time cannot be scientifically justified [3]. It also states that police reports have traditionally recorded the ⟦BT [3]: minimum speed⟧, which is appropriate for criminal cases but can cause misunderstanding in civil cases, so reporting is changing to ⟦BT [3]: best estimate speed⟧ [3].
+In the on-site investigation report, record measured facts without indeterminate concepts [2]. Record calculations and judgments separately in an analysis or expert report. A fact is a single measured value, but a calculation result is a range reflecting the range of input values. The Royal Society primer states that pedestrian throw speed is given as a range but the middle of the range is not the most plausible value for that crash, and that a single exact reaction time cannot be scientifically justified [3]. It also states that police reports have traditionally recorded the minimum speed, which is appropriate for criminal cases but can cause misunderstanding in civil cases, so reporting is changing to 'best estimate' speeds [3].
 
 | Report item | Content to record | Basis chapter |
 |---|---|---|

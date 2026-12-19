@@ -9,7 +9,7 @@ draft: 외부 초안 1차(2026-12-19)
 
 # Electronic records and video — EDR and video speed analysis
 
-In a traffic crash today, more of the circumstances remain in recording devices than on the road surface. A vehicle's event data recorder (EDR) records speed, accelerator pedal, and braking for the few seconds immediately before the collision, and dashcams and CCTV record the crash scene. Recording devices, however, record only set items under set conditions, and video time and images cannot be trusted as they are. This chapter covers how to obtain electronic records and video, read their values, and note their limitations. For seizure and imaging procedures for digital evidence, see Chapter 20 of the Crime Scene Investigation Handbook (https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html) and the companion volume, the Digital Forensic Investigation Handbook (https://ekfxhr.github.io/dfi-handbook/). This is the intermediate level of this book (Chapter 1, Section 4).
+In a traffic crash today, more of the circumstances remain in recording devices than on the road surface. A vehicle's event data recorder (EDR) records speed, accelerator pedal, and braking for the few seconds immediately before the collision, and dashcams and CCTV record the crash scene. Recording devices, however, record only set items under set conditions, and video time and images cannot be trusted as they are. This chapter covers how to obtain electronic records and video, read their values, and note their limitations. For seizure and imaging procedures for digital evidence, see Chapter 20 of the Crime Scene Examination Handbook (https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html) and the companion volume, the Digital Forensic Investigation Handbook (https://ekfxhr.github.io/dfi-handbook/). This is the intermediate level of this book (Chapter 1, Section 4).
 
 **Not covered in this chapter:** criminal-investigation techniques such as inquiries into communications and location records, and criminal-investigation procedures for tracking and arresting a vehicle recorded on video. This chapter goes as far as obtaining and reading records and video and noting their limitations.
 
@@ -23,7 +23,7 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 ## Key concepts
 
 - **Obtain recording devices before the record is lost.** Police rules require the investigator to investigate whether the offending vehicle has a video recording device storing driving records, and its contents (Traffic Accident Investigation Rules, Article 12, subparagraph 7) [1]. Records are overwritten or deleted, so decide at the scene first whether to obtain them.
-- **Recorded values are values with conditions attached.** ⟦BT [4]: The wheel speed in an event data recorder does not represent speed over the road when the wheels were airborne, sliding, or locked⟧ [4]. ⟦BT [4]: The speed display on a video image comes from GPS and can lag the actual speed by more than 1 second⟧ [4].
+- **Recorded values are values with conditions attached.** If driven wheels are off the road, the vehicle is starting to slide sideways, or wheels are locked under heavy braking, "the wheel rotational speed will not be related to the speed of the vehicle along the road" [4]. The speed display in a dashcam caption is usually derived from GPS and "will lag behind the recorded events by a second or more, depending on the device" [4].
 - **Video speed is a measurement.** The UK Forensic Science Regulator (FSR) treats estimating vehicle speed from video as a forensic science activity and requires validation of the method, evaluation of uncertainty, and review by a second practitioner [5].
 
 ## 1. Event data recorder (EDR)
@@ -53,10 +53,10 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 
 ### Extraction procedure
 
-1. Confirm the basis for obtaining the vehicle (seizure or voluntary submission) and the scope of extraction (Chapter 20 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
+1. Confirm the basis for obtaining the vehicle (seizure or voluntary submission) and the scope of extraction (Chapter 20 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
 2. Before extraction, photograph the vehicle condition, ignition state, instrument panel, and battery connection.
 3. Decide with the extraction specialist how power cutoff and battery disconnection affect the record. Record the vehicle before manipulating it.
-4. Record the extraction tool, version, vehicle identification number, extraction time, and extractor, and preserve the original extraction file and report. Leave a hash value (Chapter 14 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
+4. Record the extraction tool, version, vehicle identification number, extraction time, and extractor, and preserve the original extraction file and report. Leave a hash value (Chapter 14 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
 5. Check the interpretation against vehicle damage, tire marks and road-surface marks, and video. Do not draw a conclusion from a single record alone.
 
 - Overseas training institutions offer EDR use as separate courses. IPTM in the United States runs Event Data Recorder Use in Traffic Crash Reconstruction - Level I and Level II (40 hours each) and a CDR tool technician course (16 hours; 8 hours for some vehicle models) [8].
@@ -65,7 +65,7 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 
 | Record | Characteristics | Limitations | Source |
 |---|---|---|---|
-| ⟦BT [4]: Tachograph (driving recorder)⟧ | Records speed every 1 second (some every 0.25 seconds at a crash) | Calibration error appears as a percentage and can usually be corrected. The speed file is usually overwritten within 14 days | [4] |
+| Tachograph (driving recorder) | Records speed every 1 second (some every 0.25 seconds at a crash) | Calibration error appears as a percentage and can usually be corrected. The speed file is usually overwritten within 14 days | [4] |
 | Vehicle fleet-management and insurance devices | Calculate speed every second | Often show only minute-by-minute averages, and accelerometer accuracy may be insufficient during abrupt maneuvers | [4] |
 | Navigation (GPS) | Position and time | Accuracy is usually a few meters | [4] |
 | Mobile phone | Position and speed | Smoothing and filtering can hide abrupt speed changes (including a collision), and the algorithm is often undisclosed | [4] |
@@ -77,8 +77,8 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 ### Obtaining it
 
 - Check at the scene right away the locations and retention periods of the crash vehicle, nearby vehicles, and building and road CCTV. Many devices have short retention periods.
-- ⟦BT [4]: Obtain the original file⟧. Re-recording a monitor screen with a mobile phone greatly reduces resolution, loses metadata, and can throw off the frame rate [4].
-- Keep the original unchanged and review and process a copy. Leave a hash value each time it is copied (Chapter 14 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) [10].
+- Obtain the original file. Re-recording a monitor screen with a mobile phone greatly reduces resolution, loses metadata, and can throw off the frame rate [4].
+- Keep the original unchanged and review and process a copy. Leave a hash value each time it is copied (Chapter 14 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) [10].
 
 ### Time and frames
 

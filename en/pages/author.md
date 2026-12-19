@@ -41,7 +41,7 @@ description: "Ikjoon Oh, author of the MoM Crash/Collision Investigation and Rec
 
 ## Background to writing
 
-This book is a textbook that places Korean Traffic Accident Investigation Rules and public U.S. and U.K. criteria together and organizes traffic crash investigation from scene investigation to reconstruction and the courtroom. Content common to crime scenes is covered in the sister volume *MoM · Crime Scene Investigation Handbook*, and digital evidence in *MoM · Digital Forensic Investigation Handbook*.
+This book is a textbook that places Korean Traffic Accident Investigation Rules and public U.S. and U.K. criteria together and organizes traffic crash investigation from scene investigation to reconstruction and the courtroom. Content common to crime scenes is covered in the sister volume *MoM · Crime Scene Examination Handbook*, and digital evidence in *MoM · Digital Forensic Investigation Handbook*.
 
 ## Contact
 

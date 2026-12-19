@@ -32,8 +32,8 @@ See Chapter 10 for calculation equations, Chapter 2 for scene measurement, Chapt
 - **One test answers one question.** The goal "reconstruct the crash" cannot be measured. Ask for one number, such as "what is the locked-wheel braking drag factor of this vehicle on this road surface?"
 - **Match conditions that change the result to the crash, and record other conditions.** Road surface, tires, vehicle type, slope, and weather change the result. For conditions that could not be matched, write what differed and how.
 - **Once is not measurement.** The same object must be measured many times to know variability. Korean repeated measurement research showed that the magnitude of variability differs greatly among length, friction coefficient, and deformation measurements [8].
-- **State results as ranges.** ⟦BT [13]: The international Guide to the expression of uncertainty in measurement (GUM) requires combining Type A evaluation obtained from repeated measurements and Type B evaluation obtained from other information such as calibration certificates and specifications to produce combined standard uncertainty⟧ [13].
-- **Methods must be validated.** ⟦BT [14]: The United Kingdom Forensic Science Regulator expects all methods used in criminal justice to be validated before use in a case⟧ [14], and ⟦BT [15]: included traffic crash investigation among activities requiring accreditation (ISO/IEC 17020)⟧ [15].
+- **State results as ranges.** The international Guide to the expression of uncertainty in measurement (GUM) combines Type A evaluation ("by the statistical analysis of series of observations") and Type B evaluation ("by means other than the statistical analysis of series of observations," such as calibration certificates and specifications) into the combined standard uncertainty [13].
+- **Methods must be validated.** It is the expectation of the United Kingdom Forensic Science Regulator "that all methods routinely employed within the Criminal Justice System (CJS), whether for intelligence or evidential use, will be validated prior to their use on live casework material" [14], and its Codes of Practice listed "Forensic collision investigations (ISO 17020)" among the activities requiring accreditation [15].
 - **Do not let people get hurt.** Conduct tests in a controlled place, with a safety officer and emergency medical readiness. If a public road is used, secure a legal basis for prohibiting or restricting passage (Step 5).
 
 ## Procedure
@@ -87,7 +87,7 @@ Extract from the case record all "input values filled by literature values or es
 | Tape measure, laser distance meter, total station | Mark length, rest position | Variability measured by repeated measurement [8] | Repeated measurement values |
 | Drag sled and spring scale | Drag factor (dragging) | Korean research reported that a gravity-based device was almost the same as the actual skid value and a spring-scale device came out low [8] | Device method, weight |
 | Illuminance meter | Brightness | Nighttime visibility tests | Measurement height and direction |
-| Video equipment | Record of the whole process | All tests | Time synchronization (Crime Scene Investigation Handbook, Chapter 11, "time comparison table") |
+| Video equipment | Record of the whole process | All tests | Time synchronization (Crime Scene Examination Handbook, Chapter 11, "time comparison table") |
 
 - For each item of equipment, write the calibration certificate number and validity period on the test record sheet. Uncertainty in the calibration certificate becomes a Type B evaluation input [13].
 - Do not leave measurement to only one item of equipment. Measuring the same value once more by another method (decelerometer and mark length, GNSS and speed gun) can find equipment error.

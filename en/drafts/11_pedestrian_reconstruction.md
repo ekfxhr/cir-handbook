@@ -23,8 +23,8 @@ The impact speed in a pedestrian crash is harder to determine than in a vehicle-
 
 ## Key concepts
 
-- **Throw distance.** ⟦BT [1]: The distance from the point of impact to the final rest position of the pedestrian's center of mass⟧ [1]. It is measured to the position of the body, not to shoes or personal belongings.
-- **Minimum speed and range.** Because throw angle, friction coefficient, and impact efficiency are unknown, the result is written as a lower bound or a range. The United Kingdom primer for courts also writes a range (for example, ±5 mph) and states that a ⟦BT [1]: "probable" speed⟧ does not mean the most likely value in that case [1].
+- **Throw distance.** "[T]he distance along the roadway from the point of impact to the final resting position of their centre of gravity" [1]. It is measured to the position of the body, not to shoes or personal belongings.
+- **Minimum speed and range.** Because throw angle, friction coefficient, and impact efficiency are unknown, the result is written as a lower bound or a range. The United Kingdom primer for courts also writes a range (for example, ±5 mph) and states that a 'probable' speed does not mean the most likely value in that case [1].
 - **Range of application of a model.** A regression equation can be trusted only within the data used to create it (vehicle type, speed range, collision configuration). In a study comparing four existing models using 49 Korean crashes, the mean error across models was similar, at 28.1–30.2% [3]. That means every model carries an error of about 30%.
 
 ## 1. Phases of the collision and marks

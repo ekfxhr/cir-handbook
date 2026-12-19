@@ -30,7 +30,7 @@ Results from the practice lab are for educational use. Conclusions in an actual 
 
 ## How to read this book
 
-Each chapter is labeled with its level: Foundation · Practitioner · Advanced. If you are taking on traffic crash investigation for the first time, start with Chapters 1 and 2 and the scene-diagramming tool in the practice lab; if you are learning reconstruction, start with Chapter 10 and the calculator in the practice lab. Topics shared with criminal scene work—such as scene preservation, photography, and evidence packaging—are cross-referenced to the companion volume, the *Crime Scene Investigation Handbook*.
+Each chapter is labeled with its level: Foundation · Practitioner · Advanced. If you are taking on traffic crash investigation for the first time, start with Chapters 1 and 2 and the scene-diagramming tool in the practice lab; if you are learning reconstruction, start with Chapter 10 and the calculator in the practice lab. Topics shared with criminal scene work—such as scene preservation, photography, and evidence packaging—are cross-referenced to the companion volume, the *Crime Scene Examination Handbook*.
 
 December 2026
 

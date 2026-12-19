@@ -9,7 +9,7 @@ draft: 외부 초안 1차(2026-12-19)
 
 # Examination of crash vehicles
 
-A crash vehicle is a record of the collision. The crushed shape shows where and in what direction it was struck, the bulbs and seat belts show the state at the moment of collision, and traces inside the vehicle show who was sitting where. This chapter covers how to record and read such information from a crash vehicle. For vehicles at a crime scene (vehicles as evidence), see Chapter 30 of the Crime Scene Investigation Handbook (https://ekfxhr.github.io/csr-handbook/book/30-vehicles.html); for collecting trace evidence such as paint and glass, see Chapter 19 of the Crime Scene Investigation Handbook (https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html). This is the intermediate level of this book (Chapter 1, Section 4).
+A crash vehicle is a record of the collision. The crushed shape shows where and in what direction it was struck, the bulbs and seat belts show the state at the moment of collision, and traces inside the vehicle show who was sitting where. This chapter covers how to record and read such information from a crash vehicle. For vehicles at a crime scene (vehicles as evidence), see Chapter 30 of the Crime Scene Examination Handbook (https://ekfxhr.github.io/csr-handbook/book/30-vehicles.html); for collecting trace evidence such as paint and glass, see Chapter 19 of the Crime Scene Examination Handbook (https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html). This is the intermediate level of this book (Chapter 1, Section 4).
 
 **Not covered in this chapter:** investigation of vehicle ownership and registration relationships, and criminal investigation of vehicle-related crimes such as unregistered "ghost" vehicles, illegal structural modifications, and stolen vehicles.
 
@@ -49,10 +49,10 @@ Korean rules require the following to be clearly investigated for the offending 
 
 ### Step 2 — Recording damage
 
-- **Separate ⟦BT [4]: direct damage⟧ from ⟦BT [4]: induced damage⟧.** Direct damage is damage caused by contact with the other vehicle or object. Induced damage is damage caused by impact force transmitted over a distance or arising during rescue work [4].
+- **Separate direct damage from induced damage.** Direct damage is damage caused by contact with the other vehicle or object. Induced damage is damage caused by impact force transmitted over a distance or arising during rescue work [4].
 - The direct-damage area may bear an imprint of the shape (headlight rim, license plate, diameter of a post) and height of the other object. Measure the height above the ground and compare it with the part of the other vehicle at the same height.
 - The direction of impact is estimated from the damage [3]. Consider together the direction in which sheet metal was pushed, the direction in which components were bent, and the direction of scratch marks.
-- Photograph in the order of overall views (four corners at 45 degrees), mid-range views of the damaged area, and close-ups (with a scale) (Chapter 14 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
+- Photograph in the order of overall views (four corners at 45 degrees), mid-range views of the damaged area, and close-ups (with a scale) (Chapter 14 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
 
 ### Step 3 — Measuring crush
 
@@ -79,10 +79,10 @@ Crush measurement is the basis for calculations estimating speed from damage (Ch
 | Tires | Tread depth, air pressure, shape of damage and puncture (distinguishing before and after the collision) | A specialist may be needed to distinguish a puncture after the collision from one before it [3] |
 | Braking system | Brake fluid, piping damage, pad and disc condition | Judging whether the damage was caused by the collision [3] |
 | Steering system | Separation or breakage of linkages | Same |
-| Bulbs (filament) | ⟦BT [3]: A filament bulb can show whether it was on, and is used to judge whether the brake lights were on at the collision⟧ [3] | ⟦BT [3]: There is no equivalent method for LED lights and the like⟧. Automatic emergency braking can turn on the brake lights without driver operation [3] |
+| Bulbs (filament) | An analysis of filament bulbs "can also yield information as to whether the bulb was illuminated," for example whether the brake lights were illuminated at impact [3] | "No method is yet known for performing the same analysis with light-emitting diode (LED) lamps". Automatic emergency braking can turn on the brake lights without driver operation [3] |
 | Instrument panel | In some speedometers, the needle stops when power is cut off by the collision, and that value can show the speed at that moment [3] | Reliability differs by vehicle model, and it may not be the speed at the start of the collision [3] |
 
-- Before removing a bulb from the vehicle, photograph its position (such as left brake light) and condition, and package it separately so it does not break. Leave the reading to expert examination (Chapter 21 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/21-lab-submission.html).
+- Before removing a bulb from the vehicle, photograph its position (such as left brake light) and condition, and package it separately so it does not break. Leave the reading to expert examination (Chapter 21 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/21-lab-submission.html).
 - Photograph devices before touching or operating them. Do not disturb components before the investigation [2].
 
 ### Step 5 — Occupants and seat belts
@@ -98,29 +98,29 @@ If there is a dispute over who was in the driver's seat, collect the following e
 | Evidence | Content | Source |
 |---|---|---|
 | Airbag | Hot gas from a deployed airbag leaves scorch marks on clothing in the shape of the airbag seams, and the patterns of the driver and front-passenger airbags differ. Lubricating powder from some airbags, and hair, fibers, and cosmetics, transfer between the person and the airbag | [5] |
-| Biological traces on the airbag | Collect DNA from blood, saliva, and skin-contact traces | Chapter 18 of the Crime Scene Investigation Handbook (https://ekfxhr.github.io/csr-handbook/book/18-biological-evidence.html) |
+| Biological traces on the airbag | Collect DNA from blood, saliva, and skin-contact traces | Chapter 18 of the Crime Scene Examination Handbook (https://ekfxhr.github.io/csr-handbook/book/18-biological-evidence.html) |
 | Seat belt | Seat-belt marks and injury position, belt damage | [3] |
 | Interior contact traces | Correspondence between injured parts and interior damage (steering wheel, instrument panel, knee bolster, pillars) | [3] |
 | Seat and mirrors | Estimate the driver's build from seat position and mirror angle (for reference) | — |
 | Video and electronic records | Interior dashcam video, seat-belt wearing record in the event data recorder | Chapter 5 |
 
-- Remove the airbag so traces do not transfer or become contaminated, and place it separately in paper packaging. Place clothing separately for each person as well (Chapters 19 and 20 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html and https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
+- Remove the airbag so traces do not transfer or become contaminated, and place it separately in paper packaging. Place clothing separately for each person as well (Chapters 19 and 20 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html and https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
 - In two U.S. cases, traces transferred between the airbag and clothing became evidence identifying the driver [5].
 
 ### Step 7 — The vehicle in a pedestrian crash
 
 - A pedestrian is usually struck first in the legs, and then the torso and head contact the vehicle. Head contact with the vehicle is rare below about 15 mph (about 24 km/h) and becomes common above that [3].
 - Measure the height and position of vehicle damage (bumper, hood, lower windshield, roof) and match them with the pedestrian's height and injury heights [3].
-- The UK primer for courts introduces approximate benchmarks for adult pedestrian crashes: ⟦BT [3]: below 12 mph mainly dust marks; around 15 mph head contact with the hood; at 25–30 mph head contact with the lower part of the windshield and a distinct dent; above 30 mph possible roof contact⟧ [3].
+- The UK primer for courts introduces approximate benchmarks for adult pedestrian crashes: below 12 mph, damage generally limited to cleaning of dust and dirt; at 15 mph, head contacts generally on the bonnet (hood); at 25–30 mph, head contacts near the bottom of the windscreen (windshield) and clearly defined dents to body panels; above 30 mph, body contact with the roof might occur [3].
   - These benchmarks come from older boxy passenger cars, and there is no recognized formula for obtaining speed from damage. Collision speed cannot reliably be determined from windshield damage [3].
 - If the pedestrian was walking or running, a series of contact marks remains on the vehicle. Walking speed can be guessed from their spacing, but precise claims must be examined with caution [3].
-- Collect fibers from the pedestrian's clothing and skin and blood traces from the vehicle (Chapters 18 and 19 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/18-biological-evidence.html and https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html).
+- Collect fibers from the pedestrian's clothing and skin and blood traces from the vehicle (Chapters 18 and 19 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/18-biological-evidence.html and https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html).
 
 ### Step 8 — The vehicle in a hit-and-run crash
 
 - To identify the offending vehicle from items left at the scene (paint, glass, and component fragments), obtain expert examination of vehicle traces remaining on the victim's body and clothing (Traffic Accident Investigation Rules, Article 16(2)) [1].
 - In serious and fatal crashes, vehicle electronic devices, paint samples, and trace evidence can be collected [2].
-- When a suspect vehicle appears, check physical fitting of the fractured surfaces of damaged components against fragments from the scene (Chapter 19 of the Crime Scene Investigation Handbook, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html), comparison of paint layers, and repair traces.
+- When a suspect vehicle appears, check physical fitting of the fractured surfaces of damaged components against fragments from the scene (Chapter 19 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html), comparison of paint layers, and repair traces.
 - Property-damage-only hit-and-run (damaging only a parked or stopped vehicle without giving personal details) also has separate disposition criteria (Traffic Accident Investigation Rules, Article 20(4); Chapter 1) [1]. Paint and video are the main evidence for identifying the vehicle.
 
 ### Practice — Damage record form

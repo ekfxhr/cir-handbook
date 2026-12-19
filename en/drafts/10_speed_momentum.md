@@ -9,13 +9,13 @@ draft: 외부 초안 1차(2026-12-19)
 
 # Crash Reconstruction — Speed, Time, and Distance Calculations
 
-Crash reconstruction connects the marks, vehicles, and records collected in Chapters 2, 4, and 5 by physical laws and explains what happened immediately before the crash and at the moment of collision. This chapter covers the basic calculations of reconstruction (speed from tire marks, limiting speed from a curved mark, momentum, projection, and time–distance) and the limits of each calculation. More important than calculation is writing the grounds for input values and the range of the result. For event reconstruction in general at a crime scene, see [Chapter 34](https://ekfxhr.github.io/csr-handbook/book/34-reconstruction.html) of the Crime Scene Investigation Handbook. This is the Advanced level of this book (Chapter 1, Section 4).
+Crash reconstruction connects the marks, vehicles, and records collected in Chapters 2, 4, and 5 by physical laws and explains what happened immediately before the crash and at the moment of collision. This chapter covers the basic calculations of reconstruction (speed from tire marks, limiting speed from a curved mark, momentum, projection, and time–distance) and the limits of each calculation. More important than calculation is writing the grounds for input values and the range of the result. For event reconstruction in general at a crime scene, see [Chapter 34](https://ekfxhr.github.io/csr-handbook/book/34-reconstruction.html) of the Crime Scene Examination Handbook. This is the Advanced level of this book (Chapter 1, Section 4).
 
 **Not covered in this chapter:** interrogation techniques for examining the credibility of statements, and legal judgment determining Party 1, Party 2, and disposition from calculation results (Chapter 1, disposition criteria).
 
 ## Learning objectives
 
-- Explain the difference between "⟦BT [1]: minimum speed⟧" and "⟦BT [1]: best-estimate speed⟧."
+- Explain the difference between "minimum speed" and "best estimate speed."
 - Calculate speed from braking-mark length and friction coefficient, and combine it correctly when there is an end speed.
 - Derive the braking-distance equation from conservation of energy, and reflect gradient, change of road surface, and the incomplete braking interval.
 - State the friction-coefficient ranges and test conditions of Korean full-vehicle braking experiments.
@@ -27,7 +27,7 @@ Crash reconstruction connects the marks, vehicles, and records collected in Chap
 
 ## Key principles
 
-- **Write as a range.** Police reports have traditionally written the ⟦BT [1]: minimum speed⟧ supported by the calculation, and this works in favor of the side bearing responsibility. In the United Kingdom, under FSR requirements, there is a move to "⟦BT [1]: best estimate⟧" speed [1]. An expert must state a range [1].
+- **Write as a range.** Police reports have traditionally written the minimum speed supported by the calculation, and this works in favor of the side bearing responsibility. In the United Kingdom, under FSR requirements, there is a move to "best estimate" speed [1]. An expert must state a range [1].
 - **The grounds for input values determine the conclusion.** Friction coefficient, measured length, mass, and angle are all written together with their grounds (test, measurement, literature). A representative value without grounds is not used.
 - **Check by several methods.** Confirm whether results from marks, damage, video, and EDR fit each other (Chapter 5). Do not draw a conclusion from the result of one method alone.
 - **Physics cannot explain people.** Perception and reaction are in the domain of psychology, not physics, so there are only general principles, not laws [1].
@@ -67,7 +67,7 @@ Crash reconstruction connects the marks, vehicles, and records collected in Chap
 ### Wet road surface and hydroplaning
 
 - The friction coefficient of a wet road surface varies greatly with water depth, pavement texture, tire tread depth, and speed. A publicly available Korean full-vehicle test value for a wet road surface was not found. Create the same wetness state as at the time of the crash and test at the scene (Chapter 14); if testing is not possible, write that fact and the grounds for the value used.
-- For ⟦BT [6]: hydroplaning⟧, in which water completely separates the tire and the road surface, a report of the National Aeronautics and Space Administration (NASA) of the United States stated that the onset speed can be written simply, with tire inflation pressure p (psi), as V = 9√p knots, or V = 10.35√p miles per hour [6]. Converted to km/h and kPa, V ≈ 6.34√p (kPa).
+- For hydroplaning, in which water completely separates the tire and the road surface, a report of the National Aeronautics and Space Administration (NASA) of the United States stated that the onset speed can be written simply, with tire inflation pressure p (psi), as V = 9√p knots, or V = 10.35√p miles per hour [6]. Converted to km/h and kPa, V ≈ 6.34√p (kPa).
 - Assumptions of this equation: contact pressure is equal to inflation pressure, the density of standing water is equal to that of water, and the lift coefficient is about 0.7. It is an equation suited to a smooth tire or a pattern with blocked tread, or when water depth is deeper than tread depth [6].
 - The same report considered the minimum water depth needed for hydroplaning to be about 0.1–0.4 inches (about 2.5–10 mm) depending on the tire and road surface [6], and stated that a passenger car with an inflation pressure of 16–30 psi can hydroplane even at a speed lower than the speed limit at the time (60–70 miles per hour) [6].
 - Example: a passenger car at an inflation pressure of 207 kPa (30 psi) has V ≈ 6.34 × √207 ≈ 91 km/h, and at 165 kPa (24 psi) about 82 km/h. This value is only a reference point assuming a tire with worn tread and deep water. It has meaning only if the tread depth and inflation pressure of the crash vehicle's tires (Chapter 4) and the water depth and drainage state at the crash point (Chapter 2) are recorded together.

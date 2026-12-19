@@ -32,8 +32,8 @@ Measurement methods themselves are covered in Chapter 2, vehicle examination in 
 
 - **The boundary between pedestrians and "vehicles."** Bicycles and personal mobility devices are "vehicles" under the Road Traffic Act. A person crossing a crosswalk riding a bicycle is not a pedestrian, but a person who dismounts and pushes it across is protected as a pedestrian (Article 13-2(6) and Article 27(1)) [1]. Whether the person was riding or pushing at the moment of the crash determines which law applies.
 - **Point of impact.** The place on the road surface where the person first contacted the vehicle. Almost every calculation in a pedestrian crash (throw distance, crossing distance, walking time) starts here. The point of impact is determined not by one mark but by the place where several marks overlap.
-- **Throw distance.** ⟦BT [4]: The distance measured along the road from the point of impact to the final position of the pedestrian's center of mass⟧. It is not the distance to the place where the pedestrian first landed [4].
-- **Types of motorcycle marks.** There are marks where the tire slid, marks where vehicle-body metal scraped the road surface (scuff marks), and marks where a component dug into the road surface (gouge marks). ⟦BT [4]: A continuous mark means sliding; marks broken at intervals mean tumbling (bouncing while falling)⟧ [4].
+- **Throw distance.** "[T]he distance along the roadway from the point of impact to the final resting position of their centre of gravity" (quoted from the U.K. primer). It is not the distance to the place where the pedestrian first landed [4].
+- **Types of motorcycle marks.** There are marks where the tire slid, marks where vehicle-body metal scraped the road surface (scuff marks), and marks where a component dug into the road surface (gouge marks). "tumbling marks will usually be intermittent whereas sliding marks will be more continuous" [4].
 - **A light vehicle slows greatly in a collision.** When a heavy vehicle strikes a pedestrian, the vehicle's speed drops only slightly. For a light vehicle such as a motorcycle, that deceleration becomes too large to ignore [4]. Because of this difference, the formulas for passenger-car crashes cannot be used as they are for motorcycle crashes.
 
 ## 1. Legal status — who is a "pedestrian" and what is a "vehicle" (Korea)
@@ -165,7 +165,7 @@ Figure 2. Points and distances measured at a pedestrian crash scene.
 ### Step 4 — What to obtain from the person and the vehicle
 
 - **Pedestrian:** height, weight, age, shoe type (photograph of sole pattern), clothing color (night visibility, Chapter 13), belongings. Confirm injured parts and heights (cm from the sole of the foot) from medical or postmortem examination records. Compare leg injury height with bumper height and head injury with the vehicle-body contact part (Chapter 4, Step 7).
-- **Vehicle:** positions of contact traces on the bumper, hood, windshield, and roof (height above the ground, lateral position from the vehicle centerline), fibers, hair, and bloodstains (trace-evidence procedure in the Crime Scene Investigation Handbook). The height and position of the contact part are clues for estimating pedestrian posture and collision speed. The UK primer for courts organized the approximate relationship between where the head contacts the vehicle and speed, but notes that this is based on older passenger-car shapes and cannot be used as it is for present-day vehicles [4] (Chapter 11).
+- **Vehicle:** positions of contact traces on the bumper, hood, windshield, and roof (height above the ground, lateral position from the vehicle centerline), fibers, hair, and bloodstains (trace-evidence procedure in the Crime Scene Examination Handbook). The height and position of the contact part are clues for estimating pedestrian posture and collision speed. The UK primer for courts organized the approximate relationship between where the head contacts the vehicle and speed, but notes that this is based on older passenger-car shapes and cannot be used as it is for present-day vehicles [4] (Chapter 11).
 - **Video:** nearby CCTV and vehicle dashcams have short retention periods. First note camera positions at the scene and request that they be obtained (Chapter 5).
 
 ## 4. Scene procedure — motorcycles, bicycles, and personal mobility devices
@@ -181,8 +181,8 @@ Figure 2. Points and distances measured at a pedestrian crash scene.
 |---|---|---|---|
 | Tire sliding mark (front and rear wheels) | One or two lines | Braking before falling. If only the rear wheel locks, a wavering mark | Start and end, distinguish front and rear |
 | Tire scrub mark | Short, thick, rubbed mark | Wheel pushed sideways at the moment of collision [4] | Position and direction |
-| ⟦BT [4]: scuff mark⟧ | Thin, long metallic mark, white line | Vehicle body slid over the road surface [4] | Start and end, which component made it (handlebar end, footboard, muffler) |
-| ⟦BT [4]: gouge mark⟧ | Short, deeply dug mark | A heavy component pressed the road surface with great force. Common near the point of impact | Depth, compare with the component |
+| scuff mark | Thin, long metallic mark, white line | Vehicle body slid over the road surface [4] | Start and end, which component made it (handlebar end, footboard, muffler) |
+| gouge mark | Short, deeply dug mark | A heavy component pressed the road surface with great force. Common near the point of impact | Depth, compare with the component |
 | Paint mark | Vehicle-body paint deposited on the road surface [4] | Which vehicle-body part it is | Collect a sample |
 | Marks broken at intervals | Short marks repeated with gaps | The motorcycle tumbled (bounced while falling) [4] | Position of each mark |
 
@@ -194,7 +194,7 @@ Figure 2. Points and distances measured at a pedestrian crash scene.
 
 - Sliding deceleration of a fallen motorcycle is less accurate than tire marks. Published tests were mostly conducted on level ground, so values differ if there is a gradient; a fiberglass cover (fairing) tends to lower friction; and grass friction varies with grass type, length, and wetness [4].
 - There are test results showing that deceleration when first striking the ground is greater than during sliding, so state whether this initial deceleration was included in the calculation [4].
-- ⟦BT [4]: The best method is to conduct a drag test on the same road surface⟧ [4] (Chapter 14 experiment type table, "Drag factor by dragging"). For that, the motorcycle type (sport, cruiser, scooter), presence of a cover, surface contacting the ground, and road-surface paving type must be recorded at the scene.
+- "A better approach, when possible, is to measure the coefficient of friction by means of a drag test at the scene" [4] (Chapter 14 experiment type table, "Drag factor by dragging"). For that, the motorcycle type (sport, cruiser, scooter), presence of a cover, surface contacting the ground, and road-surface paving type must be recorded at the scene.
 - In the United States, results of tests sliding various motorcycles over asphalt, dirt, and gravel have been published (for example, a study testing 8 motorcycles at 48 and 97 km/h on their left and right sides) [11]. Values and conditions of application are organized from the original texts in Chapter 11.
 - ABS installation is increasing on motorcycles over 125 cc, and the UK primer for courts noted that test data for interpreting tire marks left by ABS motorcycles are not yet sufficient [4]. Check and record whether the vehicle has ABS.
 

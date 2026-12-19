@@ -23,10 +23,10 @@ In traffic crash reconstruction, computers are used in three ways: calculation (
 
 ## Key concepts
 
-- **Animation and simulation.** ⟦BT [1]: Animation is a picture showing "what if …," so a scene that violates the laws of physics can also be made. Simulation is a model constrained so that vehicles and people follow the laws of physics⟧ [1]. When presenting either in court, distinguish and state which it is.
-- **Fitting.** ⟦BT [1]: A simulation solves the equations of motion at short time intervals and compares the predicted result with evidence such as tire marks and rest positions. It repeats this, adjusting initial conditions, until the fit is satisfactory⟧ [1].
-- **Limits of validation.** ⟦BT [1]: Even when based on correct physics, apart from seeing how much the result varies when input values are changed, there is no universal method to test the accuracy and reliability of a simulation. No validation test can cover all crash situations, and programs cannot be ranked⟧ [1].
-- **Default values.** ⟦BT [1]: A model relies on idealized mathematics and default settings. If the user changed a default value, what was changed and why must be stated. Changing a parameter to an unrealistic value to obtain a fit reduces accuracy, and that is hard to notice⟧ [1].
+- **Animation and simulation.** Animations are used to answer "what if …" questions; their creator has complete control of the velocity and direction of all objects, "with the risk that they might put forward scenarios that actually violate the laws of physics." In simulations, vehicles and people are "constrained to obey the laws of physics" [1]. When presenting either in court, distinguish and state which it is.
+- **Fitting.** A simulation repeatedly solves "the equations of motion, momentum, etc over successive small time increments," and the predicted outcome "is then compared with the known data, such as the tyre marks found at the scene"; the starting conditions are adjusted until the fit is satisfactory [1].
+- **Limits of validation.** "There is no universally accepted method to test the accuracy and reliability of a simulation other than to check the sensitivity of its predictions to the input data, assuming it is based on correct physics." No validation test will encompass all possible scenarios, and "it is not possible to rank the various programs in order of merit" [1].
+- **Default values.** Every simulation program is based on "a series of idealised mathematical models" and a library of default settings. It may need to be clarified "not only which default values have been overwritten, but also whether it was appropriate to do so." Altering parameters "to unrealistic values in order to get a match" can degrade accuracy in a manner that is hard to detect [1].
 
 ## 1. Types of programs and principles
 

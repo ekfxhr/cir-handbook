@@ -364,7 +364,7 @@ Used to find related cards from the main-text chapters. It is the reverse collec
 ### E1 Hit-and-run
 
 - **Code:** ⑬ hit-and-run · Act on the Aggravated Punishment, etc. of Specific Crimes Article 5-3; Road Traffic Act Article 148 and Article 156 subparagraph 10
-- **Secure first:** Parts, paint, and glass left at the scene (Crime Scene Investigation Handbook, Chapter 19); surrounding video
+- **Secure first:** Parts, paint, and glass left at the scene (Crime Scene Examination Handbook, Chapter 19); surrounding video
 - **Separating fact → evidence:** Identifying the offending vehicle → comparison of items left at the scene and damage (Chapters 4 and 7) / Possibility of awareness of the crash → impact size, sound, and vehicle damage
 - **Case law:** Supreme Court Decision 99Do5023 (Mar. 28, 2000) — meaning of "flight"; dolus eventualis awareness (reversed and remanded) [4] · Supreme Court Decision 2010Do1330 (Oct. 14, 2010) — requirements for flight [4] · Supreme Court Decision 2000Do2563 (Jan. 5, 2001) — leaving the scene and flight [4] · Supreme Court Decision 2001Do5369 (Jan. 11, 2002) — leaving without rescue after becoming aware of death or injury [4] · Supreme Court Decision 2007Do828 (Apr. 12, 2007) — necessity of rescue measures [4]
 - **Related chapters:** 4, 7

@@ -9,7 +9,7 @@ draft: 외부 초안 1차(2026-12-19)
 
 # Traffic Crash Scene Investigation and Measurement
 
-A traffic crash scene disappears quickly. Vehicles are towed, the road is reopened, debris is swept away, and when it rains, tire marks fade. This chapter deals with the order of securing safety at the scene and then finding, recording, and measuring marks that are liable to disappear first. For general principles of measurement methods, see [Chapter 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) of the Crime Scene Investigation Handbook; for 3D scanning and drones, see [Chapter 15](https://ekfxhr.github.io/csr-handbook/book/15-video-3d-drone.html) of the Crime Scene Investigation Handbook. This chapter deals with marks and indications specific to traffic crash scenes. It is the Foundation stage of this book (Chapter 1, Section 4).
+A traffic crash scene disappears quickly. Vehicles are towed, the road is reopened, debris is swept away, and when it rains, tire marks fade. This chapter deals with the order of securing safety at the scene and then finding, recording, and measuring marks that are liable to disappear first. For general principles of measurement methods, see [Chapter 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) of the Crime Scene Examination Handbook; for 3D scanning and drones, see [Chapter 15](https://ekfxhr.github.io/csr-handbook/book/15-video-3d-drone.html) of the Crime Scene Examination Handbook. This chapter deals with marks and indications specific to traffic crash scenes. It is the Foundation stage of this book (Chapter 1, Section 4).
 
 **Not covered in this chapter:** suspect and witness interrogation techniques, and criminal investigation that tracks a vehicle through video around the scene. For people at the scene, only contact details and confirmation of what they witnessed are dealt with.
 
@@ -23,7 +23,7 @@ A traffic crash scene disappears quickly. Vehicles are towed, the road is reopen
 
 ## Key principles
 
-- **Safety first.** The investigator first secures the investigator's own safety with traffic cones, blocking equipment, and a reflective vest [2]. A U.S. Federal Highway Administration report cites a figure from the federal traffic incident management program that ⟦BT [3]: for every additional minute a crash scene remains in a hazardous condition, the likelihood of a secondary crash increases by 2.8%⟧ [3].
+- **Safety first.** The investigator first secures the investigator's own safety with traffic cones, blocking equipment, and a reflective vest [2]. A U.S. Federal Highway Administration report cites a figure from the federal traffic incident management program that "for every minute that the primary incident continues to be a hazard, the chance of being involved in a secondary collision increases by 2.8 percent" [3].
 - **Perishable evidence first.** Measurement is done in the order of evidence at risk, items that will be moved, and fixed facilities [2].
 - **Points are measured from reference points.** Korean regulations require a point related to the crash to be indicated by measuring distances from two reference points (two-point method) or three reference points (three-point method) (Traffic Accident Investigation Rules, Article 11(1)) [1].
 - **A mark becomes evidence when it is connected to a vehicle.** Compare tire condition, tire width and track width (the distance between the left and right wheels), tread pattern, and vehicle position with the mark [2].
@@ -67,7 +67,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 | Skid mark | A tire mark produced when a wheel stops rotating because of hard braking and slides on the road surface (Investigation Rules, Article 2) [1] | Braking start location, direction of travel, length (basis for speed calculation, Chapter 10) |
 | Yaw mark | A curved mark produced when a wheel rotates and slides sideways because of hard steering, etc. (Investigation Rules, Article 2) [1] | Radius of the curve (critical speed calculation, Chapter 10) [4] |
 | Tire print | A tread pattern left by a rolling tire passing over a soft surface or liquid [2] | Vehicle identification, direction of travel |
-| ABS mark | ⟦BT [4]: a faint mark left when the anti-lock braking system operates⟧ [4] | Braking location. Harder to find than a locked-wheel mark |
+| ABS mark | marks from ABS-equipped vehicles, which "can sometimes, but not always" be produced and are "much less distinct" than locked-wheel marks [4] | Braking location. Harder to find than a locked-wheel mark |
 | Road-surface gouge and scratch | Marks where the vehicle body or a part gouged or scratched the road surface | The shape of the gouge allows an inference about what scratched the road surface [2] |
 | Debris | Fragments of glass, paint, and parts | ⟦BT [2]: only a weak indicator pointing to the collision point⟧ [2] |
 | Liquid | Splashing, flowing, pooling, and absorption of coolant, oil, and blood | ⟦BT [2]: where it pooled is where the liquid stopped⟧ [2] |
@@ -104,7 +104,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 | ⟦BT [2]: baseline (station line) method⟧ | Set a stable baseline when reference points are far apart | [2] |
 | ⟦BT [2]: triangulation method⟧ | Measure from two fixed points when the terrain is uneven | [2] |
 
-- Among measurement tools, laser surveying equipment is the most accurate, and reliability decreases in the order of steel and fiberglass tape measures, measuring wheels, pacing, odometers, and visual estimation [2]. For inspection criteria by tool, see [Chapter 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) of the Crime Scene Investigation Handbook.
+- Among measurement tools, laser surveying equipment is the most accurate, and reliability decreases in the order of steel and fiberglass tape measures, measuring wheels, pacing, odometers, and visual estimation [2]. For inspection criteria by tool, see [Chapter 12](https://ekfxhr.github.io/csr-handbook/book/12-sketch-measurement.html) of the Crime Scene Examination Handbook.
 
 | Tool | Advantages | Limits | Basis |
 |---|---|---|---|
@@ -122,13 +122,13 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 ![Korean scene diagram indication rules: crash point in the center, at-fault vehicle direction of travel up, movement as a dotted line, rest position as a solid line, point symbols, scale and direction](../../fig41_diagram_rules.svg)
 
 - The following must be photographed: the shape of the scene and the initial collision point and items left behind, vehicle damage, damage, forward sight distance to left and right, vehicle shape, skid marks and yaw marks, and blood, paint, glass fragments, and accessories (Investigation Rules, Article 15(1)) [1].
-- Because a scene is spread out widely, photograph it as a panorama (paragraph (2) of the same Article) [1]. Preserve digital photographs as unaltered originals and record the storage location [2]. For photography in general, see [Chapter 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) of the Crime Scene Investigation Handbook.
+- Because a scene is spread out widely, photograph it as a panorama (paragraph (2) of the same Article) [1]. Preserve digital photographs as unaltered originals and record the storage location [2]. For photography in general, see [Chapter 14](https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) of the Crime Scene Examination Handbook.
 
 ### Step 7 — Evidence
 
 - Items left behind are evidence that establishes the cause of the crash, so collect and store them. If seizure is necessary, follow criminal procedure (Investigation Rules, Article 16(1)) [1].
 - When seizing evidence, photograph where the item was and in what condition, and have a witness present (paragraph (3) of the same Article) [1].
-- To identify the at-fault vehicle from items left behind, obtain expert examination of vehicle marks left on the victim's body and clothing (paragraph (2) of the same Article) [1]. For collection of paint and glass, see [Chapter 19](https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html) of the Crime Scene Investigation Handbook and Chapter 4.
+- To identify the at-fault vehicle from items left behind, obtain expert examination of vehicle marks left on the victim's body and clothing (paragraph (2) of the same Article) [1]. For collection of paint and glass, see [Chapter 19](https://ekfxhr.github.io/csr-handbook/book/19-trace-evidence.html) of the Crime Scene Examination Handbook and Chapter 4.
 - Write the collector, time, location, and contents on the label, and as far as possible do not mark the evidence itself [2].
 
 ### Practical exercise — Tire mark record sheet
@@ -159,7 +159,7 @@ Korean regulations prescribe the matters the traffic accident investigator must 
 
 | Item | Korea | United States (California) | United Kingdom |
 |---|---|---|---|
-| Scene investigation items | Investigation Rules, Article 10 [1] | ⟦BT [2]: police basic course LD29: types of evidence, prevention of contamination, recording⟧ [2] | ⟦BT [4]: primer for courts: tire marks, debris, pedestrian scuff marks⟧ [4] |
+| Scene investigation items | Investigation Rules, Article 10 [1] | ⟦BT [2]: police basic course LD29: types of evidence, prevention of contamination, recording⟧ [2] | primer for courts: tire marks, debris, pedestrian scuff marks [4] |
 | Point determination | Two-point and three-point methods (Article 11) [1] | Coordinate, baseline, and triangulation methods [2] | Total station, laser scanning, GPS, drones [4] |
 | Diagram | 1/400 in principle, direction indicated (Article 14) [1] | Scale diagram from measurement results | — |
 | Measurement technology | No public Korean standard | Federal Highway Administration report: cost and training hours by tool [3] | — |
