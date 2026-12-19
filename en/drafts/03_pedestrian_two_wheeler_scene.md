@@ -410,12 +410,6 @@ In large-vehicle crashes, the key points are problems arising from the long, hig
 - Personal mobility device crashes are often at night, single-vehicle, and involving road-surface defects. Obtain road-surface and rental records quickly.
 - For large vehicles, preserve the digital tachograph, rear-wheel paths, blind spots, and cargo; for night and wet roads, light and wetness as of the time of the crash.
 
-## Further reading
-
-- Royal Society and RSE (2022) [4], Sections 2.2.2, 3.5.3, and 4.2–4.7 — pedestrian and motorcycle marks and limitations of calculations.
-- Kwon Seon-min and Jang Hyeon-bong (2017) [5] — collision position and throw-distance critical points.
-- Jo Jeong-il et al. (2007) [6] — errors of reconstruction models seen in Korean pedestrian crash data.
-
 ## Exercises
 
 1. A person pushing a bicycle across a crosswalk and a person riding across were each struck by a passenger car and injured. Write how application of Article 27(1) of the Road Traffic Act and proviso subparagraph 6 of Article 3(2) of the Act on Special Cases Concerning the Settlement of Traffic Accidents differs in the two cases, and give three items of scene evidence to distinguish whether the bicycle was ridden.
@@ -427,6 +421,12 @@ In large-vehicle crashes, the key points are problems arising from the long, hig
 7. There is a photograph of motorcycle marks (a long continuous scuff mark after scuff marks broken at intervals). Write which section can be used in speed calculation and how the result should be written.
 8. A 25-ton truck turning right at an intersection struck a pedestrian on a crosswalk. The driver states, "I did not see the pedestrian." Write the records to obtain and vehicle specifications to measure at the scene, and the items to check in the digital tachograph records.
 9. There is a proposal to conduct a friction test the next morning after the rain has stopped. Explain, using the dry and wet values of Kim Min-tae et al. (2010) [9] as an example, whether this test result can be used as friction at the time of the crash.
+
+## Further reading
+
+- Royal Society and RSE (2022) [4], Sections 2.2.2, 3.5.3, and 4.2–4.7 — pedestrian and motorcycle marks and limitations of calculations.
+- Kwon Seon-min and Jang Hyeon-bong (2017) [5] — collision position and throw-distance critical points.
+- Jo Jeong-il et al. (2007) [6] — errors of reconstruction models seen in Korean pedestrian crash data.
 
 ## References
 

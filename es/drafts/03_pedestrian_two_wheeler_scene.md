@@ -410,12 +410,6 @@ En los accidentes con vehículos pesados, los puntos clave son los problemas der
 - Los accidentes con dispositivos de movilidad personal ocurren con frecuencia de noche, involucran a un solo vehículo y presentan defectos viales. Obtenga rápidamente los registros de la superficie vial y de alquiler.
 - Para vehículos pesados, preserve el tacógrafo digital, trayectorias de ruedas traseras, puntos ciegos y carga; para noche y calzada mojada, iluminación y humedad al momento del accidente.
 
-## Lecturas adicionales
-
-- Royal Society y RSE (2022) [4], Secciones 2.2.2, 3.5.3 y 4.2–4.7 — huellas de peatones y motocicletas y limitaciones de los cálculos.
-- Kwon Seon-min y Jang Hyeon-bong (2017) [5] — posición de colisión y puntos críticos de la distancia de proyección.
-- Jo Jeong-il et al. (2007) [6] — errores de modelos de reconstrucción observados en datos coreanos de accidentes con peatones.
-
 ## Ejercicios
 
 1. Una persona que empujaba una bicicleta por un cruce peatonal y otra que la montaba al cruzar fueron golpeadas por un automóvil de pasajeros y lesionadas. Redacte cómo difiere la aplicación del Artículo 27(1) de la Ley de Tráfico Vial (Corea) y del inciso 6 de la salvedad del Artículo 3(2) de la Ley de Casos Especiales Relativos a la Resolución de Accidentes de Tránsito en ambos casos, y señale tres indicios del lugar de los hechos para distinguir si la bicicleta iba montada.
@@ -427,6 +421,12 @@ En los accidentes con vehículos pesados, los puntos clave son los problemas der
 7. Existe una fotografía de huellas de motocicleta (una marca de raspadura larga y continua tras marcas interrumpidas a intervalos). Indique qué tramo puede usarse en el cálculo de velocidad y cómo debe redactarse el resultado.
 8. Un camión de 25 toneladas que giraba a la derecha en una intersección atropelló a un peatón en un cruce peatonal. El conductor declara: «No vi al peatón». Redacte qué registros obtener y qué especificaciones del vehículo medir en el lugar de los hechos, y qué puntos verificar en los registros del tacógrafo digital.
 9. Existe la propuesta de realizar una prueba de fricción a la mañana siguiente tras cesar la lluvia. Explique, usando como ejemplo los valores en seco y mojado de Kim Min-tae et al. (2010) [9], si este resultado puede utilizarse como fricción al momento del accidente.
+
+## Lecturas adicionales
+
+- Royal Society y RSE (2022) [4], Secciones 2.2.2, 3.5.3 y 4.2–4.7 — huellas de peatones y motocicletas y limitaciones de los cálculos.
+- Kwon Seon-min y Jang Hyeon-bong (2017) [5] — posición de colisión y puntos críticos de la distancia de proyección.
+- Jo Jeong-il et al. (2007) [6] — errores de modelos de reconstrucción observados en datos coreanos de accidentes con peatones.
 
 ## Referencias
 

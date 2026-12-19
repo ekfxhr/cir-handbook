@@ -16,7 +16,7 @@ draft: 외부 초안 1차(2026-12-19)
 | Title | Crash/Collision Investigation and Reconstruction Handbook — From the Scene to Reconstruction and the Courtroom (working title) |
 | English title | Crash/Collision Investigation and Reconstruction Handbook |
 | Series | MoM (Manual of Manuals) |
-| Companion volumes | MoM · Crime Scene Examination Handbook, MoM · Handbook of Reagents for Latent Fingermark and Blood Enhancement, MoM · Digital Forensic Investigation Handbook |
+| Companion volumes | MoM · Crime Scene Examination Handbook, MoM · Handbook of Reagents for Latent Fingermark and Blood Enhancement, MoM · Digital Forensic Investigation Handbook, MoM · Behavioral Science and Criminal Profiling Handbook |
 | Author | Ikjoon Oh (former Head of Behavioral Science Unit and Head of Forensic Science Unit, Seoul Metropolitan Police Agency) |
 | Edition and printing | [To be determined] |
 | Publisher | [To be determined] |
@@ -48,18 +48,19 @@ This book takes the traffic crash investigation part of the Crime Scene Examinat
 
 ### Chapter structure
 
-Every chapter is organized in the same order.
+Every chapter is organized in the order below. Items that do not apply to a chapter are omitted.
 
 | Item | What it contains |
 |---|---|
 | Learning objectives | What the reader should be able to do after finishing the chapter |
 | Key principles | Principles common across agencies |
 | Procedure | The order of work at the scene. The source agency is given for each step |
-| In property-damage crashes | What differs in a crash in which only property is damaged |
+| In property-damage crashes | What differs in a crash in which only property is damaged (only where applicable) |
 | Comparison by country | Differences among Korea, the United States, the United Kingdom, and other countries, in tables |
 | Common mistakes | Errors often seen in training and at scenes |
 | Checklist | A checklist to use as is at the scene |
 | Exercises | Case problems and practice. Linked to the practice lab programs |
+| Further reading | Original sources for deeper reading (only where applicable) |
 | References | The list for the numbers [n] in the chapter |
 
 ### Level indicators

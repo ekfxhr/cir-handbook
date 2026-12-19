@@ -56,7 +56,7 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 1. Confirm the basis for obtaining the vehicle (seizure or voluntary submission) and the scope of extraction (Chapter 20 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
 2. Before extraction, photograph the vehicle condition, ignition state, instrument panel, and battery connection.
 3. Decide with the extraction specialist how power cutoff and battery disconnection affect the record. Record the vehicle before manipulating it.
-4. Record the extraction tool, version, vehicle identification number, extraction time, and extractor, and preserve the original extraction file and report. Leave a hash value (Chapter 14 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
+4. Record the extraction tool, version, vehicle identification number, extraction time, and extractor, and preserve the original extraction file and report. Leave a hash value (Chapter 16 of the Digital Forensic Investigation Handbook, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html).
 5. Check the interpretation against vehicle damage, tire marks and road-surface marks, and video. Do not draw a conclusion from a single record alone.
 
 - Overseas training institutions offer EDR use as separate courses. IPTM in the United States runs Event Data Recorder Use in Traffic Crash Reconstruction - Level I and Level II (40 hours each) and a CDR tool technician course (16 hours; 8 hours for some vehicle models) [8].
@@ -78,7 +78,7 @@ In a traffic crash today, more of the circumstances remain in recording devices 
 
 - Check at the scene right away the locations and retention periods of the crash vehicle, nearby vehicles, and building and road CCTV. Many devices have short retention periods.
 - Obtain the original file. Re-recording a monitor screen with a mobile phone greatly reduces resolution, loses metadata, and can throw off the frame rate [4].
-- Keep the original unchanged and review and process a copy. Leave a hash value each time it is copied (Chapter 14 of the Crime Scene Examination Handbook, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) [10].
+- Keep the original unchanged and review and process a copy. Leave a hash value each time it is copied (Chapter 16 of the Digital Forensic Investigation Handbook, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html) [10].
 
 ### Time and frames
 

@@ -265,12 +265,6 @@ This example was created for this book.
 - [ ] Combined Type A and Type B uncertainty and wrote the result as a range
 - [ ] Separated test conclusion and calculation conclusion in the report and wrote limits
 
-## Further reading
-
-- 한인환·박승범 (2010) [8] — Korean research measuring variability in traffic crash measurement through repeated tests.
-- 김길배 et al. (2012) [9] — Design and results of Korean real-vehicle braking tests.
-- JCGM 100:2008 (GUM) [13] — International guide to expression of measurement uncertainty.
-
 ## Exercises
 
 1. In one recent case, write all input values filled with literature values and write the Step 1 "question" for the one that changes the conclusion most.
@@ -280,6 +274,12 @@ This example was created for this book.
 5. Design a nighttime pedestrian visibility test. Write what will not be told to observers, what will be measured, and what conditions will inevitably differ from the crash.
 6. The crash point is a four-lane two-way urban road. When a test must be conducted on that road surface, write step by step who must do what under Road Traffic Act, Article 6.
 7. Discussion: Write, using Step 3 of this chapter and Chapter 13, the problem with the claim "because mean participant reaction time in the test was 1.2 seconds, the defendant also should have reacted within 1.2 seconds."
+
+## Further reading
+
+- 한인환·박승범 (2010) [8] — Korean research measuring variability in traffic crash measurement through repeated tests.
+- 김길배 et al. (2012) [9] — Design and results of Korean real-vehicle braking tests.
+- JCGM 100:2008 (GUM) [13] — International guide to expression of measurement uncertainty.
 
 ## References
 

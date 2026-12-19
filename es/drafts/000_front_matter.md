@@ -16,7 +16,7 @@ draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 �
 | Título | Crash/Collision Investigation and Reconstruction Handbook — From the Scene to Reconstruction and the Courtroom (título provisional) |
 | Título en inglés | Crash/Collision Investigation and Reconstruction Handbook |
 | Serie | MoM — Manual de manuales |
-| Volúmenes complementarios | MoM · Crime Scene Examination Handbook, MoM · Handbook of Reagents for Latent Fingermark and Blood Enhancement, MoM · Digital Forensic Investigation Handbook |
+| Volúmenes complementarios | MoM · Crime Scene Examination Handbook, MoM · Handbook of Reagents for Latent Fingermark and Blood Enhancement, MoM · Digital Forensic Investigation Handbook, MoM · Manual de Ciencias del Comportamiento y Perfilación Criminal |
 | Autor | Ikjoon Oh (exjefe de la Unidad de Ciencias del Comportamiento y de la Unidad de Criminalística, Agencia de Policía Metropolitana de Seúl) |
 | Edición e impresión | [Por determinar] |
 | Editorial | [Por determinar] |
@@ -48,18 +48,19 @@ Este libro toma la parte de investigación de accidentes de tránsito del *Crime
 
 ### Estructura de los capítulos
 
-Cada capítulo está organizado en el mismo orden.
+Cada capítulo está organizado en el orden siguiente. Se omiten los apartados que no corresponden a un capítulo.
 
 | Elemento | Contenido |
 |---|---|
 | Objetivos de aprendizaje | Lo que el lector debe ser capaz de hacer al terminar el capítulo |
 | Principios clave | Principios comunes entre los organismos |
 | Procedimiento | El orden de trabajo en el lugar de los hechos. Se indica el organismo fuente para cada paso |
-| En accidentes con solo daños materiales | Qué cambia en un accidente en el que solo se producen daños materiales |
+| En accidentes con solo daños materiales | Qué cambia en un accidente en el que solo se producen daños materiales (solo donde corresponde) |
 | Comparación por país | Diferencias entre Corea, Estados Unidos, el Reino Unido y otros países, en tablas |
 | Errores frecuentes | Errores que suelen observarse en la capacitación y en el lugar de los hechos |
 | Lista de verificación | Lista de verificación para usar directamente en el lugar de los hechos |
 | Ejercicios | Problemas de casos y práctica. Vinculados a los programas del laboratorio de práctica |
+| Lecturas adicionales | Fuentes originales para profundizar (solo donde corresponde) |
 | Referencias | Lista correspondiente a los números [n] del capítulo |
 
 ### Indicadores de nivel

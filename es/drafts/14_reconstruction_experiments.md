@@ -265,12 +265,6 @@ Este ejemplo fue creado para este libro.
 - [ ] Combinó la incertidumbre Tipo A y Tipo B y expresó el resultado como un rango
 - [ ] Separó la conclusión del ensayo de la conclusión del cálculo en el informe y registró las limitaciones
 
-## Lecturas adicionales
-
-- 한인환·박승범 (2010) [8] — Investigación coreana que mide la variabilidad en la medición de accidentes de tránsito mediante ensayos repetidos.
-- 김길배 et al. (2012) [9] — Diseño y resultados de ensayos de frenado con vehículos reales en Corea.
-- JCGM 100:2008 (GUM) [13] — Guía internacional para la expresión de la incertidumbre de medida.
-
 ## Ejercicios
 
 1. En un caso reciente, enumere todos los valores de entrada completados con valores de la literatura y redacte la «pregunta» del Paso 1 para aquel que más modifique la conclusión.
@@ -280,6 +274,12 @@ Este ejemplo fue creado para este libro.
 5. Diseñe un ensayo nocturno de visibilidad de peatones. Escriba qué no se les dirá a los observadores, qué se medirá y qué condiciones diferirán inevitablemente del accidente.
 6. El punto del accidente es una vía urbana de cuatro carriles en ambos sentidos. Si debe realizarse un ensayo en esa superficie de la vía, indique paso a paso quién debe hacer qué conforme al artículo 6 de la Ley de Tráfico Vial (Corea).
 7. Discusión: Con base en el Paso 3 de este capítulo y en el Capítulo 13, redacte el problema de la afirmación «como el tiempo de reacción promedio de los participantes en el ensayo fue de 1.2 segundos, el acusado también debió haber reaccionado en 1.2 segundos».
+
+## Lecturas adicionales
+
+- 한인환·박승범 (2010) [8] — Investigación coreana que mide la variabilidad en la medición de accidentes de tránsito mediante ensayos repetidos.
+- 김길배 et al. (2012) [9] — Diseño y resultados de ensayos de frenado con vehículos reales en Corea.
+- JCGM 100:2008 (GUM) [13] — Guía internacional para la expresión de la incertidumbre de medida.
 
 ## Referencias
 

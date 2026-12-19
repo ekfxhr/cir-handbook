@@ -56,7 +56,7 @@ En un accidente de tránsito actual quedan más circunstancias en los dispositiv
 1. Confirme el fundamento para obtener el vehículo (incautación o entrega voluntaria) y el alcance de la extracción (Capítulo 20 del *Crime Scene Examination Handbook*, https://ekfxhr.github.io/csr-handbook/book/20-packaging-custody.html).
 2. Antes de la extracción, fotografíe el estado del vehículo, estado de encendido, tablero de instrumentos y conexión de la batería.
 3. Defina con el especialista en extracción cómo el corte de energía y la desconexión de la batería afectan el registro. Registre el vehículo antes de manipularlo.
-4. Anote la herramienta de extracción, versión, número de identificación vehicular, hora de extracción y responsable, y conserve el archivo de extracción original y el informe. Deje un valor hash (Capítulo 14 del *Crime Scene Examination Handbook*, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html).
+4. Anote la herramienta de extracción, versión, número de identificación vehicular, hora de extracción y responsable, y conserve el archivo de extracción original y el informe. Deje un valor hash (Capítulo 16 del *Digital Forensic Investigation Handbook*, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html).
 5. Contraste la interpretación con los daños del vehículo, huellas de neumáticos y marcas en la superficie vial, y video. No extraiga una conclusión de un único registro.
 
 - Las instituciones de capacitación en el extranjero ofrecen el uso de EDR como cursos separados. IPTM en Estados Unidos imparte *Event Data Recorder Use in Traffic Crash Reconstruction - Level I y Level II* (40 horas cada uno) y un curso de técnico de herramienta CDR (16 horas; 8 horas para algunos modelos) [8].
@@ -78,7 +78,7 @@ En un accidente de tránsito actual quedan más circunstancias en los dispositiv
 
 - Verifique de inmediato en el lugar de los hechos las ubicaciones y períodos de retención de las cámaras del vehículo accidentado, vehículos cercanos y CCTV de edificios y vías. Muchos dispositivos tienen períodos de retención breves.
 - Obtenga el archivo original. Regrabar la pantalla de un monitor con un teléfono móvil reduce drásticamente la resolución, pierde metadatos y puede alterar la tasa de fotogramas [4].
-- Conserve el original sin cambios y revise y procese una copia. Deje un valor hash cada vez que se copie (Capítulo 14 del *Crime Scene Examination Handbook*, https://ekfxhr.github.io/csr-handbook/book/14-scene-photography.html) [10].
+- Conserve el original sin cambios y revise y procese una copia. Deje un valor hash cada vez que se copie (Capítulo 16 del *Digital Forensic Investigation Handbook*, https://ekfxhr.github.io/dfi-handbook/book/16-hash.html) [10].
 
 ### Tiempo y fotogramas
 
