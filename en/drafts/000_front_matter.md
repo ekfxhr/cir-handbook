@@ -68,6 +68,8 @@ draft: 외부 초안 1차(2026-12-19)
 | Example / worked example | Numbers made up to show a principle; not values from an actual case |
 | Author's note | The author's judgment or experience, not a source |
 
+Reference date for statutes in this book: December 19, 2026. At first mention in the text a statute is cited by article; the source entry gives its number and effective date. Provisions not yet in force are marked "(to take effect)" and set beside the current text.
+
 ## How to use this book
 
 ### This book and the Crime Scene Examination Handbook

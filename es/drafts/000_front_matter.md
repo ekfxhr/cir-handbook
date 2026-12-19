@@ -68,6 +68,8 @@ draft: 외부 초안 1차(2026-12-19), 두 벌 비교 후 G안 채택·용어 �
 | Ejemplo / ejemplo de cálculo | Números creados para mostrar un principio; no son valores de un caso real |
 | Nota del autor | Juicio o experiencia del autor, no una fuente |
 
+Fecha de referencia de las normas de este libro: 19 de diciembre de 2026. En la primera mención del texto se cita el artículo; en la fuente se indican el número de la norma y su fecha de entrada en vigor. Las disposiciones que aún no están vigentes se marcan «(entrará en vigor)» y se ponen junto al texto vigente.
+
 ## Cómo usar este libro
 
 ### Este libro y el Crime Scene Examination Handbook
