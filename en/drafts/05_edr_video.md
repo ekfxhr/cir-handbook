@@ -125,6 +125,17 @@ The UK FSR notification (2024) requires the following for video speed estimation
 
 - Example: 12.0 m between fixed points, 27 frames at an actual interval of 1/30 second → t = 0.90 seconds, v = 13.3 m/s (about 48 km/h). If the frame judgment is off by 1 frame either way, 26–28 frames → 12.9–13.8 m/s (about 46–50 km/h). Write the conclusion as a range.
 
+- Sensitivity example (author's calculation, assumed values): changing the inputs of the example above one at a time shows which input the conclusion is most sensitive to.
+
+| Input changed | Distance d | Frames | Frame interval | t | Speed |
+|---|---|---|---|---|---|
+| Baseline | 12.0 m | 27 | 1/30 s | 0.90 s | 13.3 m/s (about 48 km/h) |
+| Frame judgment ±1 | 12.0 m | 26–28 | 1/30 s | 0.87–0.93 s | 12.9–13.8 m/s (about 46–50 km/h) |
+| Distance ±0.3 m and frames ±1 together | 11.7–12.3 m | 28–26 | 1/30 s | 0.93–0.87 s | 12.5–14.2 m/s (about 45–51 km/h) |
+| Actual interval 1/25 s, calculated as 1/30 s | 12.0 m | 27 | 1/25 s | 1.08 s | 11.1 m/s (about 40 km/h) |
+
+- In this example, a wrong frame interval causes a larger error than distance or frame-judgment errors. That is why the frame rate in the file information is not used as is, and the actual recording interval is checked first [4].
+
 ## In property-damage-only crashes
 
 - Disputes in property-damage-only crashes are mostly resolved by dashcam video. Receive the original files from the parties and witness vehicles, and check and note the difference between the recording time and actual time.

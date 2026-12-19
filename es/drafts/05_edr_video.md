@@ -125,6 +125,17 @@ La notificación del FSR del Reino Unido (2024) exige lo siguiente para la estim
 
 - Ejemplo: 12.0 m entre puntos fijos, 27 fotogramas a un intervalo real de 1/30 segundo → t = 0.90 segundos, v = 13.3 m/s (unos 48 km/h). Si la lectura de fotograma varía en 1 fotograma en cada sentido, 26–28 fotogramas → 12.9–13.8 m/s (unos 46–50 km/h). Redacte la conclusión como rango.
 
+- Ejemplo de sensibilidad (cálculo del autor, valores supuestos): al cambiar uno por uno los datos de entrada del ejemplo anterior se ve a cuál es más sensible la conclusión.
+
+| Dato cambiado | Distancia d | Fotogramas | Intervalo entre fotogramas | t | Velocidad |
+|---|---|---|---|---|---|
+| Base | 12.0 m | 27 | 1/30 s | 0.90 s | 13.3 m/s (unos 48 km/h) |
+| Lectura de fotograma ±1 | 12.0 m | 26–28 | 1/30 s | 0.87–0.93 s | 12.9–13.8 m/s (unos 46–50 km/h) |
+| Distancia ±0.3 m y fotogramas ±1 a la vez | 11.7–12.3 m | 28–26 | 1/30 s | 0.93–0.87 s | 12.5–14.2 m/s (unos 45–51 km/h) |
+| Intervalo real de 1/25 s, calculado como 1/30 s | 12.0 m | 27 | 1/25 s | 1.08 s | 11.1 m/s (unos 40 km/h) |
+
+- En este ejemplo, un intervalo entre fotogramas mal conocido produce un error mayor que los errores de distancia o de lectura de fotograma. Por eso no se usa tal cual la frecuencia de fotogramas de la información del archivo y primero se verifica el intervalo real de grabación [4].
+
 ## En accidentes con solo daños materiales
 
 - Las controversias en accidentes con solo daños materiales se resuelven mayoritariamente con video de cámara de tablero. Reciba los archivos originales de las partes y vehículos testigos, y verifique y anote la diferencia entre la hora grabada y la hora real.
